@@ -2,4 +2,5 @@
 
 A narrative tabletop RPG by Friendly Flagon Games.
 
-Everything here so far is in [`archive/`](archive/README.md): the text of the 2021 playtest site, and the rules documents the game was originally worked out in. It's kept as it was written, for reference. New and updated content for the site will go in its own folder outside the archive.
+- [`rulebook/`](rulebook/README.md) is the new version of the rules, rebuilt one mechanic at a time. It's a work in progress.
+- [`archive/`](archive/README.md) is the original material: the text of the 2021 playtest site, and the rules documents the game was originally worked out in. It's kept as it was written, for reference.

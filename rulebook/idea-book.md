@@ -1,6 +1,6 @@
 # Idea book
 
-Everything we've got for each mechanic: what each version tried, what's settled and what isn't. "2020" is the first draft, "2021" is the Google site, and "2022" is the design notes and unfinished rulebook. All three are in the repo's `archive/` folder.
+Everything we've got for each mechanic: what each version tried, what's settled and what isn't. "2020" is the first draft, "2021" is the Google site, and "2022" is the design notes and unfinished rulebook. All three are in the [archive](../archive/README.md).
 
 Notes marked **Claude** are suggestions, and nobody has agreed to them.
 
