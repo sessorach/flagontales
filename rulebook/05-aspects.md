@@ -1,6 +1,6 @@
 # Aspects
 
-*Draft 1. Copied from the 2021 site with cards in place of Spirit. Three of them had to change, and those are marked "trying out".*
+*Draft 1. Copied from the 2021 site with cards in place of Spirit. Four of them had to change, and those are marked "trying out".*
 
 Aspects represent parts of your personality, goals, values, and what makes up your... well, character. They also serve a crucial function in helping you regain Agency, drawing strength from the things close to you whether you like them or not.
 
@@ -82,12 +82,6 @@ When you Excel at a Spotlight Action to defeat someone, you draw X cards. Can be
 
 For this, defeating someone can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them.
 
-### Cynicism *(needs a new trigger)*
-
-When you declare a Spotlight action in a Round when someone else in the party is also Spotlighting, you draw X cards. Can be used once per Scene.
-
-You draw these immediately, before the action is resolved, and they can be used for your Spotlight action.
-
 ### Heroism
 
 When you declare a Spotlight action in a round right after one where someone in the party failed a Spotlight action, you draw X cards. Can be used once per Scene.
@@ -97,6 +91,10 @@ You draw these immediately, before the action is resolved, and they can be used 
 ## How the Scene goes
 
 These depend on how things turn out for you and the party.
+
+### Cynicism *(trying out)*
+
+When you say the Spotlight's plan won't work, Support it anyway, and it fails, you draw X cards. Can be used once per Scene.
 
 ### Perfectionist *(trying out)*
 
@@ -111,5 +109,5 @@ If you end a Scene without gaining a Wound, draw 1 extra card at the start of th
 ## What changed
 
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
-- **Cynicism** can't happen anymore, since only one character Spotlights each Round. The text above is the old version.
+- **Cynicism** can't happen anymore, since it paid for Spotlighting in the same Round as someone else, and only one character can. It has a new trigger.
 - **Perfectionist** paid at the end of a Scene, and you'd discard those cards at the start of the next one. The same goes for half of **Survivor**.
