@@ -7,13 +7,13 @@ changing either one:
     python3 scripts/aspect_balance.py
 
 How the numbers work, for a 5-Round Scene:
-- Steady pays 1 card per trigger, up to X times per Scene. Each Round has an equal chance to trigger it.
-- Windfall pays X cards once per Scene. Times per Scene is the chance that it triggers at all.
-- Cost per Use is in cards. Burning a card cancels one Bad Luck, so a Bad Luck costs 1.
+- Steady pays 1 Agency per trigger, up to X times per Scene. Each Round has an equal chance to trigger it.
+- Windfall pays X Agency once per Scene. Times per Scene is the chance that it triggers at all.
+- Cost per Use is in Agency. Burning 1 cancels one Bad Luck, so a Bad Luck costs 1.
 - The Suggested columns try out a different type or trigger rate. They leave out any cost, and they're
   blank for Aspects that would stay as they are.
 - Aspects cap at Level 3 for now. Levels 4 and 5 are there to compare.
-- The target is 0.8 cards per Level per Scene, from the 2020 draft's balance notes.
+- The target is 0.8 Agency per Level per Scene, from the 2020 draft's balance notes.
 """
 import csv
 import re
@@ -27,12 +27,12 @@ CHAPTER = ROOT / "rulebook" / "05-aspects.md"
 ROUNDS = 5
 TARGET_PER_LEVEL = 0.8
 
-TEXT = ["Call This When", "Draw", "Details", "Counts", "Doesn't Count", "Suggested Change"]
+TEXT = ["Call This When", "Payoff", "Details", "Counts", "Doesn't Count", "Suggested Change"]
 INPUTS = ["Style", "Outlook", "Works When", "Controlled By", "Payout Type", "Times per Scene",
           "Cost per Use", "Flat Bonus", "Suggested Type", "Suggested Times per Scene"]
-NET = [f"Net Cards L{n}" for n in range(1, 6)]
+NET = [f"Net Agency L{n}" for n in range(1, 6)]
 HEADER = ["ID", "Name", *INPUTS[:4], *TEXT, *INPUTS[4:8], *NET, "Target L3", "L3 vs Target", "Balance",
-          *INPUTS[8:], "Suggested Net Cards L3", "Decision", "Notes"]
+          *INPUTS[8:], "Suggested Net Agency L3", "Decision", "Notes"]
 
 
 def expected_uses(times, level):
@@ -42,7 +42,7 @@ def expected_uses(times, level):
                for k in range(ROUNDS + 1))
 
 
-def net_cards(payout, times, level, cost=0.0, flat=0.0):
+def net_agency(payout, times, level, cost=0.0, flat=0.0):
     if payout == "Windfall":
         return times * (level - cost) + flat
     if payout != "Steady":
@@ -51,7 +51,7 @@ def net_cards(payout, times, level, cost=0.0, flat=0.0):
 
 
 def current(row, level):
-    return net_cards(row["Payout Type"], float(row["Times per Scene"]), level,
+    return net_agency(row["Payout Type"], float(row["Times per Scene"]), level,
                      float(row["Cost per Use"] or 0), float(row["Flat Bonus"] or 0))
 
 
@@ -71,8 +71,8 @@ def chapter_text():
                 cols["Counts"] = yes.split(":* ", 1)[1]
                 cols["Doesn't Count"] = no.split(":* ", 1)[1]
             elif para.startswith("Call this when "):
-                when, draw = re.fullmatch(r"Call this when (.*?)\. (Draw .*)", para, re.S).groups()
-                cols["Call This When"], cols["Draw"] = when, draw
+                when, payoff = re.fullmatch(r"Call this when (.*?)\. (Gain .*)", para, re.S).groups()
+                cols["Call This When"], cols["Payoff"] = when, payoff
             else:
                 details.append(para)
         cols["Details"] = " ".join(details)
@@ -95,8 +95,8 @@ def main():
         ratio = current(row, 3) / target
         row["Target L3"] = f"{target:.1f}"
         row["L3 vs Target"] = f"{ratio:.0%}"
-        row["Suggested Net Cards L3"] = (
-            f"{net_cards(row['Suggested Type'], float(row['Suggested Times per Scene']), 3):.1f}"
+        row["Suggested Net Agency L3"] = (
+            f"{net_agency(row['Suggested Type'], float(row['Suggested Times per Scene']), 3):.1f}"
             if row["Suggested Type"] else "")
         row["Balance"] = "Low" if ratio < 0.75 else "High" if ratio > 1.25 else "OK"
     with CSV_PATH.open("w", encoding="utf-8", newline="") as f:
@@ -105,7 +105,7 @@ def main():
         out.writerows(rows)
     for row in rows:
         print(f"{row['Name']:15} {row['Payout Type']:8}", *(row[c] for c in NET), row["L3 vs Target"], row["Balance"],
-              row["Suggested Type"], row["Suggested Net Cards L3"])
+              row["Suggested Type"], row["Suggested Net Agency L3"])
 
 
 if __name__ == "__main__":

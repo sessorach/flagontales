@@ -2,9 +2,9 @@
 
 *Draft 2. Mostly the 2021 text, with the 2020 draft's rule for Calling an Aspect. The bottom of the page says what changed.*
 
-Aspects represent parts of your personality, goals, values, and what makes up your... well, character. They also serve a crucial function in helping you regain Agency, drawing strength from the things close to you whether you like them or not.
+Aspects represent parts of your personality, goals, values, and what makes up your... well, character. They also serve a crucial function in helping you gain Agency, drawing strength from the things close to you whether you like them or not.
 
-Each Aspect has a Level from 0 (for Aspects you don't have) to 3 (Aspects that are critical to you). *(Trying out: the cap was 5.)* Each Level is purchased with Experience. The higher the Level, the greater your ability to regain Agency from that Aspect; for Aspect descriptions, 'X' refers to your Level in that Aspect.
+Each Aspect has a Level from 0 (for Aspects you don't have) to 3 (Aspects that are critical to you). *(Trying out: the cap was 5.)* Each Level is purchased with Experience. The higher the Level, the greater your ability to gain Agency from that Aspect; for Aspect descriptions, 'X' refers to your Level in that Aspect.
 
 At the end of each Chapter, you may exchange one (1) Level in an Aspect for one in another. When you do so, describe to the group how you have changed and grown as a result of your recent adventures, as well as how this has contributed to the shift in your Aspects.
 
@@ -14,9 +14,9 @@ For Aspects where you choose something for them - a habit or catchphrase, for ex
 
 ## Calling an Aspect
 
-When an Aspect becomes relevant, you can **Call** that Aspect and explain how your character plays to it. Say it out loud when it happens, so everyone knows, then draw your cards.
+When an Aspect becomes relevant, you can **Call** that Aspect and explain how your character plays to it. Say it out loud when it happens, so everyone knows, then gain your Agency.
 
-The GM can say no if it really doesn't fit. If it's close, you get the card. This is a story you're all telling together, so don't spend longer arguing about a card than it would take to draw it.
+The GM can say no if it really doesn't fit. If it's close, you get the Agency. This is a story you're all telling together, so don't spend longer arguing about 1 Agency than it would take to draw the card.
 
 Feel free to take some creative liberties with incorporating them, but in general you should mix up your ideas; certainly, at least, not using the same explanation more than once a Scene. Do not, for example, put 3 Levels in "Afraid of Spiders" and spend every Round doing things because you think spiders might be there.
 
@@ -28,7 +28,7 @@ These work on any turn you take, including when you're Supporting.
 
 ### Catchphrase
 
-Call this when you get a chance to use your catchphrase. Draw a card, up to X times per Scene.
+Call this when you get a chance to use your catchphrase. Gain 1 Agency, up to X times per Scene.
 
 When chosen, pick your catchphrase and roughly what it relates to. This should be somewhat specific. That said, it doesn't need to be a literal catchphrase - it can be a distinct gesture you make, a tendency to quote facts about a subject you like, or any number of things. The main condition is that you must note when it's relevant, generally.
 
@@ -37,7 +37,7 @@ When chosen, pick your catchphrase and roughly what it relates to. This should b
 
 ### Flourish
 
-Call this when you succeed on an action intended, at least in part, to impress others, look flashy, or otherwise show off. Draw a card, up to X times per Scene.
+Call this when you succeed on an action intended, at least in part, to impress others, look flashy, or otherwise show off. Gain 1 Agency, up to X times per Scene.
 
 Describe the showing off before you flip. Somebody has to be there to see it.
 
@@ -46,7 +46,7 @@ Describe the showing off before you flip. Somebody has to be there to see it.
 
 ### Gambler
 
-Call this when you take an unnecessary risk and it pays off. Draw a card, up to X times per Scene.
+Call this when you take an unnecessary risk and it pays off. Gain 1 Agency, up to X times per Scene.
 
 'Unnecessary' means it isn't the only option with a realistic chance of success. Say what the risk is before you flip, and take Bad Luck for it. 'Pays off' means you succeed anyway.
 
@@ -55,7 +55,7 @@ Call this when you take an unnecessary risk and it pays off. Draw a card, up to 
 
 ### Dedication
 
-Call this when you follow someone else's plan or instructions, faithfully, without changing anything. Draw a card, up to X times per Scene.
+Call this when you follow someone else's plan or instructions, faithfully, without changing anything. Gain 1 Agency, up to X times per Scene.
 
 > **Suggested change:** only when you'd rather do something else. Say what your character wants to do, then do what you were told. Without this, it pays for almost any Support.
 >
@@ -64,7 +64,7 @@ Call this when you follow someone else's plan or instructions, faithfully, witho
 
 ### Rage
 
-Call this when you loudly vent your anger and frustration as part of your action. Draw a card, up to X times per Scene.
+Call this when you loudly vent your anger and frustration as part of your action. Gain 1 Agency, up to X times per Scene.
 
 This can be done almost any time, but often carries other consequences. In any situation involving the slightest amount of decorum or civility, this will usually at least give you Bad Luck to your action.
 
@@ -73,7 +73,7 @@ This can be done almost any time, but often carries other consequences. In any s
 
 ### Vice
 
-Call this when you indulge your vice in the middle of a Scene and it gets in your way. Draw a card, up to X times per Scene.
+Call this when you indulge your vice in the middle of a Scene and it gets in your way. Gain 1 Agency, up to X times per Scene.
 
 When you choose this Aspect, describe your vice. Getting in your way usually means at least Bad Luck to your action, unless the GM comes up with something better.
 
@@ -82,7 +82,7 @@ When you choose this Aspect, describe your vice. Getting in your way usually mea
 
 ### Distaste
 
-Call this when you encounter the object of your distaste, and blatantly express your opinion in its vicinity. Draw a card, up to X times per Scene.
+Call this when you encounter the object of your distaste, and blatantly express your opinion in its vicinity. Gain 1 Agency, up to X times per Scene.
 
 When you choose this Aspect, describe what you find distasteful. This can be a situation, a creature of some kind, food, or a type of person; all sorts of things, really. It has to actually be there, and if it can hear you, all the better.
 
@@ -91,7 +91,7 @@ When you choose this Aspect, describe what you find distasteful. This can be a s
 
 ### Jokester
 
-Call this when you make a silly joke or comment in a serious situation. Draw a card, up to X times per Scene.
+Call this when you make a silly joke or comment in a serious situation. Gain 1 Agency, up to X times per Scene.
 
 It's serious if somebody there would really rather you didn't, or at least gets rather irritated by your comedy.
 
@@ -100,7 +100,7 @@ It's serious if somebody there would really rather you didn't, or at least gets 
 
 ### Inquisitive
 
-Call this when your actions successfully take the party's efforts in a new direction or uncover new information. Draw a card, up to X times per Scene.
+Call this when your actions successfully take the party's efforts in a new direction or uncover new information. Gain 1 Agency, up to X times per Scene.
 
 If the GM just told the party something they didn't know, or the party is now going somewhere they weren't, it counts.
 
@@ -109,7 +109,7 @@ If the GM just told the party something they didn't know, or the party is now go
 
 ### Kind Heart
 
-Call this when you deliberately take a kind, compassionate action in a situation where being aggressive, confrontational, or violent would be easier or more appropriate. Draw a card, up to X times per Scene.
+Call this when you deliberately take a kind, compassionate action in a situation where being aggressive, confrontational, or violent would be easier or more appropriate. Gain 1 Agency, up to X times per Scene.
 
 - *Counts:* you bandage up the bandit before asking where the camp is.
 - *Doesn't count:* you're nice to a shopkeeper who's been nothing but nice to you.
@@ -120,7 +120,7 @@ These only work when you Spotlight, but they pay out all at once.
 
 ### Higher Purpose
 
-Call this when you declare a Spotlight Action that directly supports your higher purpose. Draw X cards, once per Scene.
+Call this when you declare a Spotlight Action that directly supports your higher purpose. Gain X Agency, once per Scene.
 
 When you choose this Aspect, describe your higher purpose - this can be a code of honor, a driving goal for your life, or anything similar that guides your life in a substantial way. 'Directly' means you can explain it in one sentence, without the word "eventually".
 
@@ -129,7 +129,7 @@ When you choose this Aspect, describe your higher purpose - this can be a code o
 
 ### Bravado
 
-Call this when you Excel at a Spotlight Action to defeat someone. Draw X cards, once per Scene.
+Call this when you Excel at a Spotlight Action to defeat someone. Gain X Agency, once per Scene.
 
 For this, defeating someone can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them. Say who you're beating before you flip. They don't have to know it's a contest.
 
@@ -138,9 +138,9 @@ For this, defeating someone can be in any kind of challenge, negotiation, game o
 
 ### Heroism
 
-Call this when you declare a Spotlight action in a round right after one where someone in the party failed a Spotlight action. Draw X cards, once per Scene.
+Call this when you declare a Spotlight action in a round right after one where someone in the party failed a Spotlight action. Gain X Agency, once per Scene.
 
-You draw these immediately, before the action is resolved, and they can be used for your Spotlight action.
+You gain this immediately, before the action is resolved, and it can be used for your Spotlight action.
 
 - *Counts:* Browndog's flexing didn't work, so now you're stepping in.
 - *Doesn't count:* you're the one who failed last Round, and you'd like another go.
@@ -151,7 +151,7 @@ These depend on how things turn out for you and the party.
 
 ### Cynicism
 
-Call this when you said the Spotlight's plan wouldn't work, Supported it anyway, and it failed. Draw X cards, once per Scene.
+Call this when you said the Spotlight's plan wouldn't work, Supported it anyway, and it failed. Gain X Agency, once per Scene.
 
 You have to say it before the Spotlight flips. Say "I told you so" afterwards if you want to, and you probably do.
 
@@ -160,18 +160,18 @@ You have to say it before the Spotlight flips. Say "I told you so" afterwards if
 
 ### Perfectionist
 
-Call this when you finish a Scene without failing an action. Draw X extra cards at the start of the next one.
+Call this when you finish a Scene without failing an action. Gain X extra Agency at the start of the next one.
 
-> **Suggested change:** call this when you fail an action and can't let it go. Say how you're still fixing it, muttering about it, or doing it again properly while everyone else moves on. Draw a card, up to X times per Scene. The current version rewards playing it safe.
+> **Suggested change:** call this when you fail an action and can't let it go. Say how you're still fixing it, muttering about it, or doing it again properly while everyone else moves on. Gain 1 Agency, up to X times per Scene. The current version rewards playing it safe.
 >
 > - *Counts:* the trap is sprung and the guards are coming, and you're explaining what the trap should have done.
 > - *Doesn't count:* you fail, shrug, and move on.
 
 ### Survivor
 
-Call this when someone else in your party gains a Wound. Draw a card, up to X times per Scene.
+Call this when someone else in your party gains a Wound. Gain 1 Agency, up to X times per Scene.
 
-If you end a Scene without gaining a Wound, draw 1 extra card at the start of the next one.
+If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of the next one.
 
 ## What changed
 
@@ -180,4 +180,4 @@ If you end a Scene without gaining a Wound, draw 1 extra card at the start of th
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now.
 - **Heroism** has to be for somebody else's failure. The old text could be read either way.
-- **Perfectionist** paid at the end of a Scene, and you'd discard those cards at the start of the next one. The same goes for half of **Survivor**.
+- **Perfectionist** paid at the end of a Scene, and you'd lose that Agency at the start of the next one. The same goes for half of **Survivor**.

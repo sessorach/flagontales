@@ -218,6 +218,13 @@ Every Aspect should still trigger in most Scenes, including the Windfalls. Other
 
 We're going through all 16 one at a time, and the chapter changes as each one gets decided. The Decision column in the table keeps track.
 
+**How to word things** (settled 2026-12-27): each card in your hand is 1 Agency. You gain Agency by drawing and spend it by discarding, and the rules only say "card" when it matters which one it is. Aspects all go in the same order:
+
+1. *Call this when* [what happens].
+2. The payoff. Steady is *Gain 1 Agency, up to X times per Scene.* Windfall is *Gain X Agency, once per Scene.*
+3. What you choose, if anything.
+4. Any details, then one that counts and one that doesn't.
+
 **Catchphrase is the gold standard**, and the one to compare the others to. You can always tell when it fits, it's mostly up to you, you have to keep leaning into it, and it gets you about 3 cards a Scene if you do.
 
 **Claude:** Distaste, Inquisitive, Kind Heart and Gambler all wait on a moment, so I'd move them to Windfall. At Level 3 the first three would pay about 2.5 cards per Scene. Gambler would pay about 2.2 if it also drops the Bad Luck.

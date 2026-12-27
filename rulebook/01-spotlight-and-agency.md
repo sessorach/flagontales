@@ -54,7 +54,7 @@ Agency is the single most important thing for a character - their ability to aff
 
 At the start of each Scene, your current Agency becomes 3. In order to Spotlight for a Round, you must spend 3 Agency. In addition, whenever you would make a flip, you may spend any amount of Agency to gain Good Luck that many times on the flip.
 
-During a Scene, your **Aspects** will help you regain Agency. These represent your quirks, tendencies, and aspirations that all combine to push you forward to success. Other effects may cause you to regain Agency as well. There is no limit on how much Agency you can have, but it still resets to 3 at the start of each Scene.
+During a Scene, your **Aspects** will help you gain Agency. These represent your quirks, tendencies, and aspirations that all combine to push you forward to success. Other effects may cause you to gain Agency as well. There is no limit on how much Agency you can have, but it still resets to 3 at the start of each Scene.
 
 ## Catch Your Breath
 
