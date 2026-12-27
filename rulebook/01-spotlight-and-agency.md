@@ -1,53 +1,62 @@
 # The Spotlight and Agency
 
-*Draft 1. This is the 2020 version with its holes filled in. Anything that isn't from 2020 is listed at the bottom.*
+*Draft 1. This is the 2020 version with its holes filled in. The bottom of the page says where each rule came from.*
 
 In most tabletop games you're supposed to share the spotlight, and it's mostly up to everyone at the table to be polite about it. Some people jump in on everything, some people are happy to hang back, and the quiet ones can go a whole evening without deciding much of anything. In Flagon Tales, sharing the spotlight is how you play. Taking charge of the story costs **Agency**, you only have so much of it, and while you're getting it back it's somebody else's turn to run the show.
 
-## Rounds
+## What's in a Round?
 
-When the party is up against something tricky, you play it out in **Rounds**. A handful of Rounds make up a **Scene**, usually around five, and the Scene is over once its main question is answered: you got past the guards, or you very much didn't.
+Each Round, the party works together to achieve their goals. One or more characters act directly to do this, while the rest of the party helps out in other ways to make it happen. This requires a bit of coordination, but allows parties to defy the odds and accomplish staggering feats!
 
-At the start of each Round, the GM describes what's going on and sets the **Difficulty**. Then the party agrees on who takes the **Spotlight**, and everyone else picks how they're helping. Supporting characters go first, the Spotlight goes last, and the GM describes how it all turned out.
+First, the party decides who is **Spotlighting**. Multiple characters may Spotlight, but at least one has to each round or else the party can't make any progress. Spotlighting characters describe their plan, and other characters can **Support** these to help them succeed. Characters take turns Spotlighting, allowing the party to take full advantage of everyone's strengths.
 
-## Taking the Spotlight
+While the Spotlight has a key role in moving the story forward, everyone is important in making sure the party succeeds. This model doesn't restrict what actions you're allowed to take, but instead gives an understanding of how they impact the world around you.
 
-The Spotlight decides what the party is doing this Round. Whoever takes it says what the plan is and leads it, and how well they do is how well the party does.
+When a handful of Rounds take place, and determine whether the party succeeds or fails at a smaller-scale objective, the entire process is called a **Scene**.
 
-To take the Spotlight, spend 3 Agency. If you don't have 3, you can't take it this Round.
+## Spotlight
 
-More than one character may Spotlight in the same Round, as long as each of them pays for it.
+An action that directly moves the story forward in a direction of your choosing, pushing to accomplish an objective in a particular way. To Spotlight, a character must spend 3 Agency. The results of Spotlight actions are the ones that determine how much a party accomplishes each Round, and what consequences there might be for the party.
 
-## Supporting
+Spotlight actions must directly explain how the character accomplishes their stated goals for the Scene.
 
-Supporting is what you'll do in most Rounds, basically any time you're not in the Spotlight. Say what your character does and how it helps, then make a flip for it. If you succeed, the Spotlight has Good Luck on their action. If you Excel, they have Good Luck twice.
+## Support
 
-Supporting doesn't cost any Agency, and it doesn't earn you any by itself. Your Aspects still work while you do it, though, so a good Support can also be how you save up for your next turn in the Spotlight.
+An action that assists a Spotlighting character. This is what you'll be doing in most Rounds, basically any time you're not Spotlighting. The results of Support actions give Spotlighting characters Good Luck on their actions this round if successful, or Good Luck twice if the Support action Excels. Supporting costs no Agency, and depending on your Aspects you can gain some while you do it.
 
-## Flips
+Support actions must explain how they help the Spotlight action, but a wider range of Skills and tactics can be applicable. Where a certain Spotlight action might only be able to use one or two Skills, perhaps several different ones might have ways of explaining how they could Support that action.
 
-Name the Skill you're using, flip the top card of the deck, and add your ranks in that Skill. If the total meets the Difficulty, you succeed. If you beat it by 3 or more, you **Excel**, and something extra goes your way.
+Support actions are resolved first, then Spotlight actions.
 
-For each **Good Luck** you have, flip one more card and use the best of them. For each **Bad Luck**, flip one more card and use the worst. They cancel out one for one.
+## Cards and Flips
+
+To determine the outcome of these actions, you will need a deck of playing cards. When you **flip** a card, turn over the top card of your deck, note the result, then put it in your discard pile. Once your deck runs out of cards, shuffle your discard pile back into your deck (yeah your deck is empty but you know what I mean).
+
+Once the GM describes the scene, they will announce the **Difficulty** of the round. This is how hard it is for the characters to make progress.
+
+After a player describes what their character is trying to do and how, the player notes which Skill they want to use (and hopefully the GM agrees with the logic). The player flips a card and adds their character's ranks in the Skill to it. If the total meets or exceeds the Difficulty, they succeed. If they beat the Difficulty by 3 or more, they **Excel**, which carries a higher degree of success - progressing more along the scene, avoiding negative effects, or something like that.
+
+Different things can make you more or less likely to succeed on an action. These usually do so by giving you **Good or Bad Luck**.
+
+For each time you have Good Luck on a flip, you flip an extra card and may choose which one to use for your result. For each time you have Bad Luck, you flip an extra card but must use the lowest card from the bunch. If you have Good Luck and Bad Luck on the same flip, one of each cancel out until you just have one kind (or none) left.
 
 ## Agency
 
-At the start of each Scene, your Agency becomes 3. It doesn't matter if you ended the last Scene with none or with six, so there's no point in saving it for later.
+Agency is the single most important thing for a character - their ability to affect the story.
 
-There are two things you can spend it on:
+At the start of each Scene, your current Agency becomes 3. In order to Spotlight for a Round, you must spend 3 Agency. In addition, whenever you would make a flip, you may spend any amount of Agency to gain Good Luck that many times on the flip.
 
-- 3 Agency to take the Spotlight for a Round
-- 1 Agency for Good Luck on any flip you're about to make, as many times as you like
+During a Scene, your **Aspects** will help you regain Agency. These represent your quirks, tendencies, and aspirations that all combine to push you forward to success. Other effects may cause you to regain Agency as well. There is no limit on how much Agency you can have, but it still resets to 3 at the start of each Scene.
 
-You get it back from your **Aspects**, which are the quirks, goals and bad habits that make your character who they are. When you play into one, it gives you Agency. Plenty of them work while you're Supporting.
+## Catch Your Breath
 
-There's no limit on how much Agency you can have during a Scene.
+This is the backup plan, for when you've run dry. Instead of Spotlighting or Supporting, you may spend your turn Catching Your Breath. When you Catch Your Breath, you do not make any flips or affect the Scene as usual. In exchange, you gain 1 Agency.
 
-## Catching Your Breath
+Feel free to describe this however you choose. This doesn't have to be literally catching your breath: while poring over books for a night, you might need to rest your eyes for a minute; while searching a haunted house for clues, you might need to retrieve more lantern oil from the wagon.
 
-This is the backup plan for when you've run dry. You sit the Round out, without a flip and without helping anyone, and you gain 1 Agency.
+*(And no, you can't just spend your spare time Catching Your Breath to always have infinite Agency. You have to be in the middle of some kind of trouble - if you're not working hard, you don't have any breath to catch!)*
 
-If nobody in the party has enough Agency to take the Spotlight, everyone has to Catch Their Breath, and the Round goes as badly as if the Spotlight had failed.
+If nobody in the party can take a Spotlight action in a given Round, instead everyone must Catch Their Breath. When this happens, the party suffers the results of not having succeeded on a Spotlight action that Round.
 
 ## Example: one Scene, four Rounds
 
@@ -77,3 +86,5 @@ Borrowed from the 2021 site, because the 2020 draft didn't say: what a successfu
 Settled since then: Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry.
 
 From the 2022 rulebook: meeting the Difficulty exactly counts as a success. The site says it both ways.
+
+The wording is mostly copied from the 2021 site and the 2020 draft, with Agency and GM swapped in. The introduction and the example Scene are new.
