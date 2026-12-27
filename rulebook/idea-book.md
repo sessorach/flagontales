@@ -84,11 +84,13 @@ The 2022 idea: your hand is your Agency, and all the cards are real cards from t
 - Suits help you lead: each card you spend on the Spotlight that matches your Skill's suit gives +1.
 - Values help when a flip goes badly: play a card from your hand to replace the one you flipped.
 - Throwing extra cards from your hand at a flip is good, and should happen.
+- When two people want the same Spotlight, they can outbid each other. The winner has to spend the cards they bid as Good Luck on their own flip.
 
 ### Up in the air
 
 - Burning cards for Good Luck.
-- Outbidding each other when two people want the same Spotlight. **Claude:** the winner's bid should go to the loser. No cards leave the party, and the pushy player ends up funding the next person's turn.
+- Whether you start a Scene with 3 cards or 4.
+- Whether the loser of a bid keeps their cards. The draft says yes.
 - The Card Pool from 2022 waits for step 4.
 
 ### Spending against recovery
@@ -104,13 +106,25 @@ The Agency budget for a party of 4 over a 5-Round Scene looks like this. It come
 | Start with 3, both | 37% | 3 |
 | Start with 4, replacing only | 2% | 4 |
 | Start with 4, both | 8% | 6 |
-| Start with 4, both, and outbidding where the bid is discarded | 15% | 6 |
-| Start with 4, both, and outbidding where the loser gets the bid | 9% | 6 or 7 |
+| Start with 4, both, and outbidding | 14% | 6 |
 
 - Starting with 4 is what makes room for extra spending. With 3, the budget is mostly gone after paying for the Spotlight.
 - If people spend whenever it would help, without holding 3 back, nearly every Scene runs dry at either hand size. No starting hand fixes that. It's a real choice for the players, but the rules should warn them.
 - Longer Scenes break it. At 7 Rounds, careful players starting with 4 run dry in 93% of Scenes. Either Scenes stay around 5 Rounds, or long ones need a refill partway through.
 - It still leans on Aspects. If they come up in a quarter of the Rounds, starting with 4 and spending both ways runs dry in 54% of Scenes.
+
+Everything above gives each character 3 Levels of Aspects that come up in half of the Rounds, which works out to a bit over 2 cards each per Scene. This is what changes with more or less than that, with Burning, replacing and outbidding all in play:
+
+| Aspects for each character | Cards back per Scene, each | Dry Scenes, starting with 3 | Dry Scenes, starting with 4 |
+|---|---|---|---|
+| None | 0 | 100% | 100% |
+| 2 Levels, half of the Rounds | 1.8 | 100% | 59% |
+| 3 Levels, half of the Rounds | 2.3 | 46% | 14% |
+| 3 Levels, three quarters of the Rounds | 2.9 | 32% | 1% |
+| 4 Levels, three quarters of the Rounds | 3.5 | 2% | 0% |
+
+So starting with 3 cards works if everyone gets 3 or 4 back per Scene, and starting with 4 works if they get 2 or 3. Four Levels of Aspects cost 20 of your 50 starting Experience.
+
 - A party of 5 can start with 3 and never run dry. A party of 3 starting with 5 cards still runs dry in 64% of Scenes. Letting them Spotlight for 2 cards works better, at 18% with a starting hand of 3.
 
 Replacing is a lot stronger than Burning, card for card. With 5 ranks against Difficulty 12 you succeed 54% of the time. Burning one card first makes it 79%. Holding a 7 or better makes it 100%, and you only spend it when you miss. They can still live together, because low cards are only good for Burning.

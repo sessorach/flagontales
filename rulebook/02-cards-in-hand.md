@@ -34,11 +34,11 @@ There are two ways to use a card from your hand on your own flip, whether you're
 
 If you're Spotlighting, the 3 cards you spent on that are already gone, so these have to come from whatever you have left.
 
-## Outbidding *(trying out)*
+## Outbidding
 
-Usually the party just agrees on who Spotlights. If two characters both want it and neither will back down, they bid cards from their hands, going back and forth until somebody stops. You still need 3 cards left to Spotlight, so you can't bid those.
+Usually the party just agrees on who Spotlights. If two characters both want it and neither will back down, they bid extra cards from their hands, going back and forth until somebody stops. These are on top of the 3 you need to Spotlight.
 
-The winner takes the Spotlight and gives the cards they bid to the character they outbid. The loser keeps their own cards. If you shove your way to the front, you're paying for the other person's next turn.
+The winner takes the Spotlight and has to Burn every card they bid, gaining Good Luck on their Spotlight flip for each one. The loser keeps their cards. *(Trying out: the loser keeping theirs.)*
 
 ## Jokers *(trying out)*
 
@@ -54,4 +54,4 @@ Ashley still has the Jack, and discards it to replace the 5. Now it's 4 + 2 + 11
 
 ## Where these rules came from
 
-Shared deck, suits, drawing, and wild jokers: the 2022 rulebook, with the wording mostly copied. In 2022 you spend a card to flip a new one, and here you use the card itself. Burning for Good Luck works like spending Spirit did in 2020 and 2021. Outbidding is a new idea, and so is giving the bid to the other player.
+Shared deck, suits, drawing, and wild jokers: the 2022 rulebook, with the wording mostly copied. In 2022 you spend a card to flip a new one, and here you use the card itself. Burning for Good Luck works like spending Spirit did in 2020 and 2021. Outbidding is new.
