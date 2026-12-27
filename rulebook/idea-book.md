@@ -204,6 +204,17 @@ The [Aspects table](aspects.csv) has a guess for how often each one triggers in 
 
 The target is 0.8 cards per Level per Scene. The 2020 balance notes say a Level is worth about one Good Luck per Scene at 80%, and it lands close to the 2.3 cards at 3 Levels that step 2 was tested with.
 
+There are two kinds of payout, and they should be earned differently:
+
+- **Steady** pays 1 card per trigger, up to X times per Scene. These are the reliable ones that you have to lean into constantly.
+- **Windfall** pays X cards, once per Scene. These have exacting criteria, and reward you all at once when the moment comes.
+
+| Steady | Windfall |
+|---|---|
+| Catchphrase, Dedication, Distaste, Flourish, Gambler, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Heroism, Higher Purpose, Perfectionist |
+
+**Claude:** Distaste, Inquisitive, Kind Heart and Gambler all wait on a moment, so I'd move them to Windfall. At Level 3 the first three would pay about 2.5 cards per Scene. Gambler would pay about 2.2 if it also drops the Bad Luck.
+
 **Claude:** what I see at Level 3, where the target is 2.4:
 
 - Catchphrase, Jokester, Dedication, Flourish and Higher Purpose are about right.

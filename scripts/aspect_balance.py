@@ -7,9 +7,11 @@ changing either one:
     python3 scripts/aspect_balance.py
 
 How the numbers work, for a 5-Round Scene:
-- Payout "1 at a time": each Round has an equal chance to trigger it, and you stop at X.
-- Payout "X at once": Times per Scene is the chance that it triggers at all.
+- Steady pays 1 card per trigger, up to X times per Scene. Each Round has an equal chance to trigger it.
+- Windfall pays X cards once per Scene. Times per Scene is the chance that it triggers at all.
 - Cost per Use is in cards. Burning a card cancels one Bad Luck, so a Bad Luck costs 1.
+- The Suggested columns try out a different type or trigger rate. They leave out any cost, and they're
+  blank for Aspects that would stay as they are.
 - The target is 0.8 cards per Level per Scene, from the 2020 draft's balance notes.
 """
 import csv
@@ -25,11 +27,11 @@ ROUNDS = 5
 TARGET_PER_LEVEL = 0.8
 
 TEXT = ["Call This When", "Draw", "Details", "Counts", "Doesn't Count", "Suggested Change"]
-INPUTS = ["Style", "Outlook", "Works When", "Controlled By", "Payout", "Times per Scene",
-          "Cost per Use", "Flat Bonus"]
+INPUTS = ["Style", "Outlook", "Works When", "Controlled By", "Payout Type", "Times per Scene",
+          "Cost per Use", "Flat Bonus", "Suggested Type", "Suggested Times per Scene"]
 NET = [f"Net Cards L{n}" for n in range(1, 6)]
-HEADER = ["ID", "Name", *INPUTS[:4], *TEXT, *INPUTS[4:], *NET, "Target L3", "L3 vs Target", "Balance",
-          "Notes"]
+HEADER = ["ID", "Name", *INPUTS[:4], *TEXT, *INPUTS[4:8], *NET, "Target L3", "L3 vs Target", "Balance",
+          *INPUTS[8:], "Suggested Net Cards L3", "Notes"]
 
 
 def expected_uses(times, level):
@@ -39,11 +41,17 @@ def expected_uses(times, level):
                for k in range(ROUNDS + 1))
 
 
-def net_cards(row, level):
-    times, cost, flat = (float(row[c] or 0) for c in ("Times per Scene", "Cost per Use", "Flat Bonus"))
-    if row["Payout"] == "X at once":
+def net_cards(payout, times, level, cost=0.0, flat=0.0):
+    if payout == "Windfall":
         return times * (level - cost) + flat
+    if payout != "Steady":
+        raise SystemExit(f"Payout Type has to be Steady or Windfall, not {payout!r}")
     return expected_uses(times, level) * (1 - cost) + flat
+
+
+def current(row, level):
+    return net_cards(row["Payout Type"], float(row["Times per Scene"]), level,
+                     float(row["Cost per Use"] or 0), float(row["Flat Bonus"] or 0))
 
 
 def chapter_text():
@@ -81,18 +89,22 @@ def main():
     for row in rows:
         row.update(text[row["Name"]])
         for level, col in enumerate(NET, 1):
-            row[col] = f"{net_cards(row, level):.1f}"
+            row[col] = f"{current(row, level):.1f}"
         target = 3 * TARGET_PER_LEVEL
-        ratio = net_cards(row, 3) / target
+        ratio = current(row, 3) / target
         row["Target L3"] = f"{target:.1f}"
         row["L3 vs Target"] = f"{ratio:.0%}"
+        row["Suggested Net Cards L3"] = (
+            f"{net_cards(row['Suggested Type'], float(row['Suggested Times per Scene']), 3):.1f}"
+            if row["Suggested Type"] else "")
         row["Balance"] = "Low" if ratio < 0.75 else "High" if ratio > 1.25 else "OK"
     with CSV_PATH.open("w", encoding="utf-8", newline="") as f:
         out = csv.DictWriter(f, HEADER, lineterminator="\n")
         out.writeheader()
         out.writerows(rows)
     for row in rows:
-        print(f"{row['Name']:15}", *(row[c] for c in NET), row["L3 vs Target"], row["Balance"])
+        print(f"{row['Name']:15} {row['Payout Type']:8}", *(row[c] for c in NET), row["L3 vs Target"], row["Balance"],
+              row["Suggested Type"], row["Suggested Net Cards L3"])
 
 
 if __name__ == "__main__":
