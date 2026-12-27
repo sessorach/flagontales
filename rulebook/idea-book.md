@@ -21,7 +21,7 @@ What that asks of Agency:
 2. **Agency as cards in hand.** Drafted.
 3. **Suits and Skills.** Drafted, with the names penciled in.
 4. **How well a Round went.** Drafted, without the Card Pool.
-5. **Aspects.**
+5. **Aspects.** Drafted.
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
 7. **Quests and Experience.**
 8. **Techniques and items.**
@@ -192,8 +192,18 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 - The 2020 draft sorts them into Expression and Purpose, positive and negative. The site keeps the Aspects and drops the grid.
 - The 16 written Aspects are nearly the same in 2021 and 2022, with cards swapped in for Spirit.
-- Since Aspects are the main way to get Agency back and most Rounds are spent Supporting, most of them should work while you Support. Four of the 16 only pay when you Spotlight: Higher Purpose, Bravado, Cynicism and Heroism. They pay out all at once, so that may be fine for a few of them.
-- Vice only pays when you Catch Your Breath, which doesn't fit now that the breather is a backup plan. **Claude:** let it work any time you indulge, and have it make trouble for you.
+- Since Aspects are the main way to get Agency back and most Rounds are spent Supporting, most of them should work while you Support. 10 of the 16 do. Survivor and Perfectionist depend on how the Scene goes, and Higher Purpose, Bravado, Cynicism and Heroism only work when you Spotlight.
+- Chapter 5 sorts them by when they work, which matters more to a player than the 2020 grid does.
+
+### Trying out
+
+- **Claude:** Vice works any time you indulge, and it has to get in your way.
+- **Claude:** Perfectionist, and half of Survivor, pay you at the start of the next Scene. They used to pay at the end, right before you'd lose the cards.
+
+### Open
+
+- Heroism needs a Spotlight to have failed in the Round before, and helping someone else's flip makes that rare. It could also count when somebody had to be helped.
+- Dedication pays for following someone else's plan without changing anything, and that's what most Supporting is. It could turn into a free card every Round, which is a lot like paying people for Supporting. **Claude:** only count it when you'd rather do something else, and say so.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
 
