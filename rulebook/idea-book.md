@@ -179,6 +179,20 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - The lists in 2021 and 2022 are mostly the same.
 - The 2020 draft and the 2022 design notes both end with a pile of goblin Techniques (Scatapult, Chow Pals, Caster's Crater) that use different Skills and look like they're from another game.
 
+### Open: what makes a fighter?
+
+**Claude:** your Skill says how you fight, and your Techniques say that you're a fighter. All of these are already on the 2021 and 2022 lists:
+
+- A bruiser uses Strength, with Skin of Stone, Bones of Iron (one Technique, Level 4).
+- A duelist uses Agility, with Weapon Master (Level 5) or Lightning Reflexes (Level 4).
+- A dirty fighter uses Scheming, with Lethal Repertoire (Level 2).
+
+Things to watch for:
+
+- Strength could turn into the answer to every fight.
+- A strong character has the same numbers as a trained fighter, so a fighter should probably start with at least one Technique.
+- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 4 more for Tough It Out, which it requires. A cheaper fighting Technique or two would help.
+
 ## Names
 
 | What it is | Names so far |
