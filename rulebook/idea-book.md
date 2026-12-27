@@ -233,7 +233,7 @@ We're going through all 16 one at a time, and the chapter changes as each one ge
 **Claude:** what I see at Level 3, where the target is 2.4:
 
 - Catchphrase, Jokester, Dedication, Flourish, Gambler and Higher Purpose are about right.
-- Bad Luck costs about 1 Agency when you Spotlight, because burning 1 is what cancels it. On a throwaway Support it costs very little: you spike your own action, embarrass everybody, and get the Agency anyway. I count it as about a quarter of an Agency, which puts Rage and Vice close to the target.
+- Bad Luck costs about 1 Agency when you Spotlight, because burning 1 is what cancels it. On a throwaway Support it costs very little: you spike your own action, embarrass everybody, and get the Agency anyway. I count it as about a quarter of an Agency, which puts Rage on target and Vice a bit under.
 - Distaste, Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
 - Bravado, Heroism and Cynicism only happen in about a third of Scenes. They need easier triggers, like Bravado needing a success and not an Excel.
 - Perfectionist almost never pays as written, because Supports fail almost half the time. That's one more reason for the suggested change.
