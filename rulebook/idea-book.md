@@ -209,9 +209,13 @@ There are two kinds of payout, and they should be earned differently:
 - **Steady** pays 1 card per trigger, up to X times per Scene. These are the reliable ones that you have to lean into constantly.
 - **Windfall** pays X cards, once per Scene. These have exacting criteria, and reward you all at once when the moment comes.
 
+Every Aspect should still trigger in most Scenes, including the Windfalls. Otherwise some characters hardly get any Agency. If one is too rare, make the trigger easier before making it pay more.
+
 | Steady | Windfall |
 |---|---|
 | Catchphrase, Dedication, Distaste, Flourish, Gambler, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Heroism, Higher Purpose, Perfectionist |
+
+We're going through all 16 one at a time, and the chapter changes as each one gets decided.
 
 **Claude:** Distaste, Inquisitive, Kind Heart and Gambler all wait on a moment, so I'd move them to Windfall. At Level 3 the first three would pay about 2.5 cards per Scene. Gambler would pay about 2.2 if it also drops the Bad Luck.
 
@@ -220,7 +224,7 @@ There are two kinds of payout, and they should be earned differently:
 - Catchphrase, Jokester, Dedication, Flourish and Higher Purpose are about right.
 - Bad Luck costs about as much as a card is worth, because burning a card is what cancels it. Vice breaks even and never gets ahead, Rage gets about half, and the new Gambler loses cards.
 - Distaste, Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
-- Bravado, Heroism and Cynicism only happen in about a third of Scenes. They'd need to pay about twice as much, or come up more often.
+- Bravado, Heroism and Cynicism only happen in about a third of Scenes. They need easier triggers, like Bravado needing a success and not an Excel.
 - Perfectionist almost never pays as written, because Supports fail almost half the time. That's one more reason for the suggested change.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
