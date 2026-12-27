@@ -10,7 +10,7 @@ At the end of each Chapter, you may exchange one (1) Level in an Aspect for one 
 
 There are no limits to how many Aspects you can use in a particular Round, except as listed for each individual Aspect.
 
-For Aspects where you choose something for them - a habit or catchphrase, for example - you may choose multiple versions of the same Aspect. These are then treated as separate Aspects, each with its own Level.
+For Aspects where you choose something for them - a habit or catchphrase, for example - you may choose multiple versions of the same Aspect. These are then treated as separate Aspects, each with its own Level. The GM should work with you to make sure that whatever you choose is going to be relevant enough to the game.
 
 ## Calling an Aspect
 
@@ -84,9 +84,11 @@ When you choose this Aspect, describe your vice. Getting in your way usually mea
 
 ### Distaste
 
-Call this when you encounter the object of your distaste, and blatantly express your opinion in its vicinity. Gain 1 Agency, up to X times per Scene.
+Call this when you encounter the object of your distaste, and blatantly express your opinion in its vicinity. Gain X Agency, once per Scene.
 
 When you choose this Aspect, describe what you find distasteful. This can be a situation, a creature of some kind, food, or a type of person; all sorts of things, really. It has to actually be there, and if it can hear you, all the better.
+
+The GM should work with you to pick something that'll come up in most Scenes. Wet socks are awful, but they might not be in this story.
 
 - *Counts:* you can't stand nobles, and you tell the Duke what you think of the wallpaper.
 - *Doesn't count:* you complain about nobles in a cave, to your friends, who have heard it.
@@ -179,6 +181,7 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 
 - **Calling** is from the 2020 draft. Letting the GM say no, giving close calls to the player, and agreeing on examples up front are new.
 - **Gambler** pays X Agency once per Scene, and used to pay 1 at a time.
+- **Distaste** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now.
 - **Heroism** has to be for somebody else's failure. The old text could be read either way.

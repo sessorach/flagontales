@@ -215,7 +215,7 @@ It's fine if some of them are swingy. The table has the average for each one, an
 
 | Steady | Windfall |
 |---|---|
-| Catchphrase, Dedication, Distaste, Flourish, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Gambler, Heroism, Higher Purpose, Perfectionist |
+| Catchphrase, Dedication, Flourish, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Distaste, Gambler, Heroism, Higher Purpose, Perfectionist |
 
 We're going through all 16 one at a time, and the chapter changes as each one gets decided. The Decision column in the table keeps track.
 
@@ -236,13 +236,13 @@ It's also fine if a couple of them are the same rule with a different flavor, li
 
 **Catchphrase is the gold standard**, and the one to compare the others to. You can always tell when it fits, it's mostly up to you, you have to keep leaning into it, and it gets you about 3 cards a Scene if you do.
 
-**Claude:** Distaste, Inquisitive and Kind Heart all wait on a moment, so I'd move them to Windfall. At Level 3 they'd pay about 2.5 Agency per Scene.
+**Claude:** Inquisitive and Kind Heart both wait on a moment, so I'd move them to Windfall. At Level 3 they'd pay about 2.5 Agency per Scene.
 
 **Claude:** what I see at Level 3, where the target is 2.4:
 
-- Catchphrase, Jokester, Dedication, Flourish, Gambler and Higher Purpose are about right.
+- Catchphrase, Jokester, Dedication, Flourish, Gambler, Distaste and Higher Purpose are about right.
 - Bad Luck costs about 1 Agency when you Spotlight, because burning 1 is what cancels it. On a throwaway Support it costs very little: you spike your own action, embarrass everybody, and get the Agency anyway. I count it as about a quarter of an Agency, which puts Rage on target and Vice a bit under.
-- Distaste, Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
+- Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
 - Bravado, Heroism and Cynicism only happen in about a third of Scenes. They need easier triggers, like Bravado needing a success and not an Excel.
 - Perfectionist almost never pays as written, because Supports fail almost half the time. That's one more reason for the suggested change.
 
