@@ -188,6 +188,7 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 ### Open
 
+- New Aspects to pick from are in [Aspect ideas](aspect-ideas.md). The negative side of the 2020 grid is the thinnest.
 - Dedication pays for following someone else's plan without changing anything, and that's what most Supporting is. It could turn into a free card every Round, which is a lot like paying people for Supporting. **Claude:** only count it when you'd rather do something else, and say so.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
