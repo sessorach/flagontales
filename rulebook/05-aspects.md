@@ -1,6 +1,6 @@
 # Aspects
 
-*Draft 1. Copied from the 2021 site with cards in place of Spirit. Four of them had to change, and those are marked "trying out".*
+*Draft 2. Mostly the 2021 text, with the 2020 draft's rule for Calling an Aspect. The bottom of the page says what changed.*
 
 Aspects represent parts of your personality, goals, values, and what makes up your... well, character. They also serve a crucial function in helping you regain Agency, drawing strength from the things close to you whether you like them or not.
 
@@ -12,59 +12,107 @@ There are no limits to how many Aspects you can use in a particular Round, excep
 
 For Aspects where you choose something for them - a habit or catchphrase, for example - you may choose multiple versions of the same Aspect. These are then treated as separate Aspects, each with its own Level.
 
+## Calling an Aspect
+
+When an Aspect becomes relevant, you can **Call** that Aspect and explain how your character plays to it. Say it out loud when it happens, so everyone knows, then draw your cards.
+
+The GM can say no if it really doesn't fit. If it's close, you get the card. This is a story you're all telling together, so don't spend longer arguing about a card than it would take to draw it.
+
+Feel free to take some creative liberties with incorporating them, but in general you should mix up your ideas; certainly, at least, not using the same explanation more than once a Scene. Do not, for example, put 5 Levels in "Afraid of Spiders" and spend every Round doing things because you think spiders might be there.
+
+When you choose an Aspect, come up with one thing that counts and one thing that doesn't, and check them with the GM. The examples below are there to get you started. They're not the only things that count.
+
 ## Any Round
 
 These work on any turn you take, including when you're Supporting.
 
 ### Catchphrase
 
-When you get a chance to use your catchphrase, draw a card. Can be used up to X times per Scene.
+Call this when you get a chance to use your catchphrase. Draw a card, up to X times per Scene.
 
-When chosen, pick your catchphrase and roughly what it relates to. This should be somewhat specific, and the GM will ultimately decide if it’s relevant enough for any given situation. That said, it doesn't need to be a literal catchphrase - it can be a distinct gesture you make, a tendency to quote facts about a subject you like, or any number of things. The main condition is that you must note when it's relevant, generally.
+When chosen, pick your catchphrase and roughly what it relates to. This should be somewhat specific. That said, it doesn't need to be a literal catchphrase - it can be a distinct gesture you make, a tendency to quote facts about a subject you like, or any number of things. The main condition is that you must note when it's relevant, generally.
+
+- *Counts:* you always say "I've had worse" about injuries, and somebody just got thrown through a table.
+- *Doesn't count:* saying it because it's been a while since you said it.
 
 ### Flourish
 
-Draw a card when you succeed on an action intended, at least in part, to impress others, look flashy, or otherwise show off. Can be used up to X times per Scene.
+Call this when you succeed on an action intended, at least in part, to impress others, look flashy, or otherwise show off. Draw a card, up to X times per Scene.
+
+Describe the showing off before you flip. Somebody has to be there to see it.
+
+- *Counts:* you pick the lock with one hand, behind your back, while looking the prisoner in the eye.
+- *Doesn't count:* you pick the lock, then mention that it was a hard one.
 
 ### Gambler
 
-When you take an unnecessary risk and it pays off, draw a card. Can be used up to X times per Scene.
+Call this when you take an unnecessary risk and it pays off. Draw a card, up to X times per Scene.
 
-'Unnecessary' means it isn't the only option with a realistic chance of success. 'Pays off' means the risk's direct outcome puts you in a better situation than before.
+'Unnecessary' means it isn't the only option with a realistic chance of success. Say what the risk is before you flip, and take Bad Luck for it. 'Pays off' means you succeed anyway.
+
+- *Counts:* there are stairs, but you swing down on the chandelier.
+- *Doesn't count:* the stairs are on fire and the chandelier is the only way down. That's just a bad day.
 
 ### Dedication
 
-Draw a card when you follow someone else's plan or instructions, faithfully, without changing anything. Can be used up to X times per Scene.
+Call this when you follow someone else's plan or instructions, faithfully, without changing anything. Draw a card, up to X times per Scene.
+
+> **Suggested change:** only when you'd rather do something else. Say what your character wants to do, then do what you were told. Without this, it pays for almost any Support.
+>
+> - *Counts:* you say you could take all three of them, then wait by the horses like you were asked.
+> - *Doesn't count:* the plan was already your favorite thing to do.
 
 ### Rage
 
-Draw a card when you loudly vent your anger and frustration as part of your action. Can be used up to X times per Scene.
+Call this when you loudly vent your anger and frustration as part of your action. Draw a card, up to X times per Scene.
 
 This can be done almost any time, but often carries other consequences. In any situation involving the slightest amount of decorum or civility, this will usually at least give you Bad Luck to your action.
 
-### Vice *(trying out)*
+- *Counts:* you scream at the lock while you're picking it.
+- *Doesn't count:* you're quietly furious about the lock.
 
-When you indulge your vice in the middle of a Scene, draw a card. Can be used up to X times per Scene.
+### Vice
 
-When you choose this Aspect, describe your vice. This can be done almost any time, but it has to get in your way somehow. Usually it will at least give you Bad Luck to your action.
+Call this when you indulge your vice in the middle of a Scene and it gets in your way. Draw a card, up to X times per Scene.
+
+When you choose this Aspect, describe your vice. Getting in your way usually means at least Bad Luck to your action, unless the GM comes up with something better.
+
+- *Counts:* you finish the bottle before climbing the wall.
+- *Doesn't count:* you have a drink at the inn after everything's settled.
 
 ### Distaste
 
-Draw a card when you encounter the object of your distaste, and blatantly express your opinion in its vicinity. Can be used up to X times per Scene.
+Call this when you encounter the object of your distaste, and blatantly express your opinion in its vicinity. Draw a card, up to X times per Scene.
 
-When you choose this Aspect, describe what you find distasteful. This can be a situation, a creature of some kind, food, or a type of person; all sorts of things, really.
+When you choose this Aspect, describe what you find distasteful. This can be a situation, a creature of some kind, food, or a type of person; all sorts of things, really. It has to actually be there, and if it can hear you, all the better.
+
+- *Counts:* you can't stand nobles, and you tell the Duke what you think of the wallpaper.
+- *Doesn't count:* you complain about nobles in a cave, to your friends, who have heard it.
 
 ### The Jokester
 
-When you make a silly joke or comment in a serious situation, you draw a card. Can be used up to X times per Scene.
+Call this when you make a silly joke or comment in a serious situation. Draw a card, up to X times per Scene.
+
+It's serious if somebody there would really rather you didn't.
+
+- *Counts:* a pun at the funeral.
+- *Doesn't count:* a pun at the bar.
 
 ### Inquisitive
 
-When your actions successfully take the party's efforts in a new direction or uncover new information, you draw a card. Can be used up to X times per Scene.
+Call this when your actions successfully take the party's efforts in a new direction or uncover new information. Draw a card, up to X times per Scene.
+
+If the GM just told the party something they didn't know, or the party is now going somewhere they weren't, it counts.
+
+- *Counts:* you go through the merchant's desk and find letters from the person who hired you.
+- *Doesn't count:* you go through the desk and find out that merchants own quills.
 
 ### Kind Heart
 
-When you deliberately take a kind, compassionate action in a situation where being aggressive, confrontational, or violent would be easier or more appropriate, you draw a card. Can be used up to X times per Scene.
+Call this when you deliberately take a kind, compassionate action in a situation where being aggressive, confrontational, or violent would be easier or more appropriate. Draw a card, up to X times per Scene.
+
+- *Counts:* you bandage up the bandit before asking where the camp is.
+- *Doesn't count:* you're nice to a shopkeeper who's been nothing but nice to you.
 
 ## Spotlight
 
@@ -72,42 +120,64 @@ These only work when you Spotlight, but they pay out all at once.
 
 ### Higher Purpose
 
-When you declare a Spotlight Action, if it directly supports your higher purpose, you draw X cards. Can be used once per Scene.
+Call this when you declare a Spotlight Action that directly supports your higher purpose. Draw X cards, once per Scene.
 
-When you choose this Aspect, describe your higher purpose - this can be a code of honor, a driving goal for your life, or anything similar that guides your life in a substantial way.
+When you choose this Aspect, describe your higher purpose - this can be a code of honor, a driving goal for your life, or anything similar that guides your life in a substantial way. 'Directly' means you can explain it in one sentence, without the word "eventually".
+
+- *Counts:* you swore to end the Five Eye Priesthood, and you're kicking in the door to their temple.
+- *Doesn't count:* you're haggling over rope, which you might someday use in a temple.
 
 ### Bravado
 
-When you Excel at a Spotlight Action to defeat someone, you draw X cards. Can be used once per Scene.
+Call this when you Excel at a Spotlight Action to defeat someone. Draw X cards, once per Scene.
 
-For this, defeating someone can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them.
+For this, defeating someone can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them. Say who you're beating before you flip. They don't have to know it's a contest.
+
+- *Counts:* you out-drink the sailor who said you couldn't.
+- *Doesn't count:* you beat a door.
 
 ### Heroism
 
-When you declare a Spotlight action in a round right after one where someone in the party failed a Spotlight action, you draw X cards. Can be used once per Scene.
+Call this when you declare a Spotlight action in a round right after one where someone in the party failed a Spotlight action. Draw X cards, once per Scene.
 
 You draw these immediately, before the action is resolved, and they can be used for your Spotlight action.
+
+- *Counts:* Browndog's flexing didn't work, so now you're stepping in.
+- *Doesn't count:* you're the one who failed last Round, and you'd like another go.
 
 ## How the Scene goes
 
 These depend on how things turn out for you and the party.
 
-### Cynicism *(trying out)*
+### Cynicism
 
-When you say the Spotlight's plan won't work, Support it anyway, and it fails, you draw X cards. Can be used once per Scene.
+Call this when you said the Spotlight's plan wouldn't work, Supported it anyway, and it failed. Draw X cards, once per Scene.
 
-### Perfectionist *(trying out)*
+You have to say it before the Spotlight flips. Say "I told you so" afterwards if you want to, and you probably do.
 
-When you finish a Scene without failing an action, draw X extra cards at the start of the next one. Can be used once per Scene.
+- *Counts:* you tell everyone the disguise won't fool anybody, put on the fake mustache, and it doesn't.
+- *Doesn't count:* it fails, and you mention that you'd had a feeling.
 
-### Survivor *(trying out)*
+### Perfectionist
 
-When someone else in your party gains a Wound, draw a card. Can be used up to X times per Scene.
+Call this when you finish a Scene without failing an action. Draw X extra cards at the start of the next one.
+
+> **Suggested change:** call this when you fail an action and can't let it go. Say how you're still fixing it, muttering about it, or doing it again properly while everyone else moves on. Draw a card, up to X times per Scene. The current version rewards playing it safe.
+>
+> - *Counts:* the trap is sprung and the guards are coming, and you're explaining what the trap should have done.
+> - *Doesn't count:* you fail, shrug, and move on.
+
+### Survivor
+
+Call this when someone else in your party gains a Wound. Draw a card, up to X times per Scene.
 
 If you end a Scene without gaining a Wound, draw 1 extra card at the start of the next one.
 
 ## What changed
 
+- **Calling** is from the 2020 draft. Letting the GM say no, giving close calls to the player, and agreeing on examples up front are new.
+- **Gambler** now asks you to take Bad Luck for the risk.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
-- **Cynicism** can't happen anymore, since it paid for Spotlighting in the same Round as someone else, and only one character can. It has a new trigger.
+- **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now.
+- **Heroism** has to be for somebody else's failure. The old text could be read either way.
 - **Perfectionist** paid at the end of a Scene, and you'd discard those cards at the start of the next one. The same goes for half of **Survivor**.

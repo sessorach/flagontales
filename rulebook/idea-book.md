@@ -180,8 +180,14 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - Since Aspects are the main way to get Agency back and most Rounds are spent Supporting, most of them should work while you Support. 10 of the 16 do. Survivor, Perfectionist and Cynicism depend on how things turn out, and Higher Purpose, Bravado and Heroism only work when you Spotlight.
 - Chapter 5 sorts them by when they work, which matters more to a player than the 2020 grid does.
 
+### Settled (2026-12-27)
+
+- You Call an Aspect out loud and explain how it fits, like in the 2020 draft. The triggers should be as clear as we can make them, and some gray area is fine. A fun Aspect doesn't get cut or watered down because it's hard to write a rule for.
+
 ### Trying out
 
+- The GM can say no to a Call, and close ones go to the player.
+- Gambler asks you to take Bad Luck for the risk.
 - Cynicism pays when you say the plan won't work, Support it anyway, and it fails. Paying for a lost bid would have been easy to fake, and this is up to the cards. It's also the first Aspect that softens a failure.
 - **Claude:** Vice works any time you indulge, and it has to get in your way.
 - **Claude:** Perfectionist, and half of Survivor, pay you at the start of the next Scene. They used to pay at the end, right before you'd lose the cards.
@@ -189,7 +195,8 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 ### Open
 
 - New Aspects to pick from are in [Aspect ideas](aspect-ideas.md). The negative side of the 2020 grid is the thinnest.
-- Dedication pays for following someone else's plan without changing anything, and that's what most Supporting is. It could turn into a free card every Round, which is a lot like paying people for Supporting. **Claude:** only count it when you'd rather do something else, and say so.
+- Two suggested changes are written into chapter 5 next to the current text. Dedication would only count when you'd rather do something else, and Perfectionist would pay when you fail and can't let it go.
+- Should each Aspect only work once per Round?
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
 
