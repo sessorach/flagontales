@@ -39,9 +39,9 @@ Jokers are special wild cards. While in your hand, they count as any card you'd 
 
 ## Example
 
-Ashley is Spotlighting to sneak up on a guard. Stealth is a Spades Skill, Ashley has 4 ranks in it, and the Difficulty is 12. Ashley's hand is the 4 and 9 of Spades, the 2 of Hearts, and the Jack of Diamonds that Ashley's Rage earned last Round.
+Ashley is Spotlighting to sneak up on a guard. Stealth is a Diamonds Skill, Ashley has 4 ranks in it, and the Difficulty is 12. Ashley's hand is the 4 and 9 of Diamonds, the 2 of Hearts, and the Jack of Spades that Ashley's Rage earned last Round.
 
-Ashley spends both Spades and the 2 to Spotlight, which is good for +2. Beornhard Supports and succeeds, so Ashley has Good Luck, and flips a 3 and a 5. With the 5 that's 4 + 2 + 5 = 11, which is one short.
+Ashley spends both Diamonds and the 2 to Spotlight, which is good for +2. Beornhard Supports and succeeds, so Ashley has Good Luck, and flips a 3 and a 5. With the 5 that's 4 + 2 + 5 = 11, which is one short.
 
 Ashley still has the Jack, and discards it to replace the 5. Now it's 4 + 2 + 11 = 17, which Excels. Ashley's hand is empty, though, so the next Round is going to be somebody else's problem.
 

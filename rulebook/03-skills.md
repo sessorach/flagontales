@@ -1,6 +1,6 @@
 # Skills
 
-*Draft 1. The list and suits are from 2022, and the wording is from 2021 and 2022.*
+*Draft 1. The list is from 2022, with the suits for Subtle and Smart swapped, and the wording is from 2021 and 2022.*
 
 Skills are your bread and butter. They cover broad ranges of things, and there's a decent amount of overlap, but some will be particularly well-suited for certain tasks. You can very frequently get creative with the use of your Skills, but there are always limits to what you can accomplish, and certain specific actions might call for the use of a particular Skill.
 
@@ -36,7 +36,7 @@ How flexible and in-shape you are, as well as how trained you are at using your 
 
 *Example uses: avoid obstacles, balance, dance*
 
-## Spades: Subtle
+## Diamonds: Subtle
 
 ### Misdirection
 
@@ -88,7 +88,7 @@ Understanding the situation on an instinctual level, as well as maintaining a cl
 
 *Example uses: detect motives, sense danger*
 
-## Diamonds: Smart
+## Spades: Smart
 
 ### Arcana
 

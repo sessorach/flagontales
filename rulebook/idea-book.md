@@ -19,7 +19,7 @@ What that asks of Agency:
 
 1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
 2. **Agency as cards in hand.** Drafted.
-3. **Suits and Skills.** Drafted, with a couple of suggestions still open.
+3. **Suits and Skills.** Drafted, with a suggestion about Acuity still open.
 4. **The Card Pool**, or whatever decides how well a Round went.
 5. **Aspects.**
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
@@ -145,11 +145,11 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 ### Settled (2026-12-27)
 
 - There's no Skill for fighting. A fighter type uses Agility or Strength or cunning or something to get it done.
+- Subtle is Diamonds and Smart is Spades, the other way around from 2022. The 2022 notes describe Spades as "curious, logical, disciplined", which is Smart.
 
 ### Open
 
 - How to make a fighter still feel well-defined without a fighting Skill. That's for later, probably along with Techniques.
-- **Claude:** swap the suits for Subtle and Smart, so Subtle is Diamonds and Smart is Spades. The 2022 notes describe Spades as "curious, logical, disciplined", which is Smart.
 - **Claude:** replace Acuity. It's a thinking Skill in the suit of energy and passion, and it overlaps with Scheming and Intuition. One option is Daring: acting on nerve, taking the leap before you've thought it through.
 
 ## 4. The Card Pool
