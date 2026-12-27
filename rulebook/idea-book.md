@@ -187,6 +187,7 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 ### Trying out
 
 - The GM can say no to a Call, and close ones go to the player.
+- Aspects cap at Level 3 and not 5, so people spread their Levels out over a few Aspects.
 - Gambler asks you to take Bad Luck for the risk.
 - Cynicism pays when you say the plan won't work, Support it anyway, and it fails. Paying for a lost bid would have been easy to fake, and this is up to the cards. It's also the first Aspect that softens a failure.
 - **Claude:** Vice works any time you indulge, and it has to get in your way.
@@ -215,7 +216,9 @@ Every Aspect should still trigger in most Scenes, including the Windfalls. Other
 |---|---|
 | Catchphrase, Dedication, Distaste, Flourish, Gambler, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Heroism, Higher Purpose, Perfectionist |
 
-We're going through all 16 one at a time, and the chapter changes as each one gets decided.
+We're going through all 16 one at a time, and the chapter changes as each one gets decided. The Decision column in the table keeps track.
+
+**Catchphrase is the gold standard**, and the one to compare the others to. You can always tell when it fits, it's mostly up to you, you have to keep leaning into it, and it gets you about 3 cards a Scene if you do.
 
 **Claude:** Distaste, Inquisitive, Kind Heart and Gambler all wait on a moment, so I'd move them to Windfall. At Level 3 the first three would pay about 2.5 cards per Scene. Gambler would pay about 2.2 if it also drops the Bad Luck.
 

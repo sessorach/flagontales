@@ -4,7 +4,7 @@
 
 Aspects represent parts of your personality, goals, values, and what makes up your... well, character. They also serve a crucial function in helping you regain Agency, drawing strength from the things close to you whether you like them or not.
 
-Each Aspect has a Level from 0 (for Aspects you don't have) to 5 (Aspects that are critical to you). Each Level is purchased with Experience. The higher the Level, the greater your ability to regain Agency from that Aspect; for Aspect descriptions, 'X' refers to your Level in that Aspect.
+Each Aspect has a Level from 0 (for Aspects you don't have) to 3 (Aspects that are critical to you). *(Trying out: the cap was 5.)* Each Level is purchased with Experience. The higher the Level, the greater your ability to regain Agency from that Aspect; for Aspect descriptions, 'X' refers to your Level in that Aspect.
 
 At the end of each Chapter, you may exchange one (1) Level in an Aspect for one in another. When you do so, describe to the group how you have changed and grown as a result of your recent adventures, as well as how this has contributed to the shift in your Aspects.
 
@@ -18,7 +18,7 @@ When an Aspect becomes relevant, you can **Call** that Aspect and explain how yo
 
 The GM can say no if it really doesn't fit. If it's close, you get the card. This is a story you're all telling together, so don't spend longer arguing about a card than it would take to draw it.
 
-Feel free to take some creative liberties with incorporating them, but in general you should mix up your ideas; certainly, at least, not using the same explanation more than once a Scene. Do not, for example, put 5 Levels in "Afraid of Spiders" and spend every Round doing things because you think spiders might be there.
+Feel free to take some creative liberties with incorporating them, but in general you should mix up your ideas; certainly, at least, not using the same explanation more than once a Scene. Do not, for example, put 3 Levels in "Afraid of Spiders" and spend every Round doing things because you think spiders might be there.
 
 When you choose an Aspect, come up with one thing that counts and one thing that doesn't, and check them with the GM. The examples below are there to get you started. They're not the only things that count.
 

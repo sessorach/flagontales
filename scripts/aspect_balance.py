@@ -12,6 +12,7 @@ How the numbers work, for a 5-Round Scene:
 - Cost per Use is in cards. Burning a card cancels one Bad Luck, so a Bad Luck costs 1.
 - The Suggested columns try out a different type or trigger rate. They leave out any cost, and they're
   blank for Aspects that would stay as they are.
+- Aspects cap at Level 3 for now. Levels 4 and 5 are there to compare.
 - The target is 0.8 cards per Level per Scene, from the 2020 draft's balance notes.
 """
 import csv
@@ -31,7 +32,7 @@ INPUTS = ["Style", "Outlook", "Works When", "Controlled By", "Payout Type", "Tim
           "Cost per Use", "Flat Bonus", "Suggested Type", "Suggested Times per Scene"]
 NET = [f"Net Cards L{n}" for n in range(1, 6)]
 HEADER = ["ID", "Name", *INPUTS[:4], *TEXT, *INPUTS[4:8], *NET, "Target L3", "L3 vs Target", "Balance",
-          *INPUTS[8:], "Suggested Net Cards L3", "Notes"]
+          *INPUTS[8:], "Suggested Net Cards L3", "Decision", "Notes"]
 
 
 def expected_uses(times, level):
