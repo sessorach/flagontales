@@ -177,7 +177,7 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 - The 2020 draft sorts them into Expression and Purpose, positive and negative. The site keeps the Aspects and drops the grid.
 - The 16 written Aspects are nearly the same in 2021 and 2022, with cards swapped in for Spirit.
-- Since Aspects are the main way to get Agency back and most Rounds are spent Supporting, most of them should work while you Support. 10 of the 16 do. Survivor, Perfectionist and Cynicism depend on how things turn out, and Higher Purpose, Bravado and Heroism only work when you Spotlight.
+- Since Aspects are the main way to get Agency back and most Rounds are spent Supporting, most of them should work while you Support. 11 of the 16 do. Survivor and Cynicism depend on how things turn out, and Higher Purpose, Bravado and Heroism only work when you Spotlight.
 - Chapter 5 sorts them by when they work, which matters more to a player than the 2020 grid does.
 
 ### Settled (2026-12-27)
@@ -190,12 +190,12 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - Aspects cap at Level 3 and not 5, so people spread their Levels out over a few Aspects.
 - Cynicism pays when you say the plan won't work, Support it anyway, and it fails. Paying for a lost bid would have been easy to fake, and this is up to the cards. It's also the first Aspect that softens a failure.
 - **Claude:** Calling an Aspect never uses up your turn, and one action can set off several at once.
-- **Claude:** Perfectionist, and half of Survivor, pay you at the start of the next Scene. They used to pay at the end, right before you'd lose the cards.
+- **Claude:** half of Survivor pays you at the start of the next Scene. It used to pay at the end, right before you'd lose the cards.
 
 ### Open
 
 - New Aspects to pick from are in [Aspect ideas](aspect-ideas.md). The negative side of the 2020 grid is the thinnest.
-- Two suggested changes are written into chapter 5 next to the current text. Dedication would only count when you'd rather do something else, and Perfectionist would pay when you fail and can't let it go.
+- One suggested change is written into chapter 5 next to the current text. Dedication would only count when you'd rather do something else.
 - Should each Aspect only work once per Round?
 
 ### Balancing them
@@ -223,7 +223,7 @@ A Scene is only about 5 Rounds, so players can run out of turns to Call their As
 
 | Takes your action | Overlaps with any action | Passive |
 |---|---|---|
-| Bravado, Dedication, Gambler, Heroism, Higher Purpose, Inquisitive, Kind Heart | Catchphrase, Cynicism, Distaste, Flourish, Jokester, Rage, Vice | Perfectionist, Survivor |
+| Bravado, Dedication, Gambler, Heroism, Higher Purpose, Inquisitive, Kind Heart | Catchphrase, Cynicism, Distaste, Flourish, Jokester, Perfectionist, Rage, Vice | Survivor |
 
 It's also fine if a couple of them are the same rule with a different flavor, like Rage and Vice.
 
@@ -240,11 +240,10 @@ It's also fine if a couple of them are the same rule with a different flavor, li
 
 **Claude:** what I see at Level 3, where the target is 2.4:
 
-- Catchphrase, Jokester, Dedication, Flourish, Gambler, Distaste and Higher Purpose are about right.
+- Catchphrase, Jokester, Dedication, Flourish, Gambler, Distaste, Perfectionist and Higher Purpose are about right.
 - Bad Luck costs about 1 Agency when you Spotlight, because burning 1 is what cancels it. On a throwaway Support it costs very little: you spike your own action, embarrass everybody, and get the Agency anyway. I count it as about a quarter of an Agency, which puts Rage on target and Vice a bit under.
 - Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
 - Bravado, Heroism and Cynicism only happen in about a third of Scenes. They need easier triggers, like Bravado needing a success and not an Excel.
-- Perfectionist almost never pays as written, because Supports fail almost half the time. That's one more reason for the suggested change.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
 

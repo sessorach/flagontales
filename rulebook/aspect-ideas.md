@@ -94,6 +94,17 @@ Call this when you fail an action and take it badly in front of everyone. Gain 1
 
 *How often: 1 or 2 times. From: the Short Fuse flaw.*
 
+### Can't Let It Go
+
+Call this when you fail an action and can't let it go. Gain 1 Agency, up to X times per Scene.
+
+Say how you're still fixing it, muttering about it, or doing it again properly while everyone else moves on.
+
+- *Counts:* the trap is sprung and the guards are coming, and you're explaining what the trap should have done.
+- *Doesn't count:* you fail, shrug, and move on.
+
+*How often: about 2 times. From: another take on Perfectionist.*
+
 ### Afraid of Spiders
 
 Call this when the thing you're afraid of turns up and gets the better of you. Gain 1 Agency, up to X times per Scene.

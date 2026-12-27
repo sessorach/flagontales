@@ -118,6 +118,15 @@ Call this when you deliberately take a kind, compassionate action in a situation
 - *Counts:* you bandage up the bandit before asking where the camp is.
 - *Doesn't count:* you're nice to a shopkeeper who's been nothing but nice to you.
 
+### Perfectionist
+
+Call this when you succeed on two actions in a row in the same Scene. Gain X Agency, once per Scene.
+
+Tell everyone how it went exactly the way you planned it. Spending Agency to make sure of it still counts, and is probably what you'd do anyway.
+
+- *Counts:* you scouted the wall perfectly, and now you've climbed it perfectly, and you'd like that noted.
+- *Doesn't count:* you succeed, fail, then succeed again. That's a mess.
+
 ## Spotlight
 
 These only work when you Spotlight, but they pay out all at once.
@@ -162,15 +171,6 @@ You have to say it before the Spotlight flips. Say "I told you so" afterwards if
 - *Counts:* you tell everyone the disguise won't fool anybody, put on the fake mustache, and it doesn't.
 - *Doesn't count:* it fails, and you mention that you'd had a feeling.
 
-### Perfectionist
-
-Call this when you finish a Scene without failing an action. Gain X extra Agency at the start of the next one.
-
-> **Suggested change:** call this when you fail an action and can't let it go. Say how you're still fixing it, muttering about it, or doing it again properly while everyone else moves on. Gain 1 Agency, up to X times per Scene. The current version rewards playing it safe.
->
-> - *Counts:* the trap is sprung and the guards are coming, and you're explaining what the trap should have done.
-> - *Doesn't count:* you fail, shrug, and move on.
-
 ### Survivor
 
 Call this when someone else in your party gains a Wound. Gain 1 Agency, up to X times per Scene.
@@ -185,4 +185,5 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now.
 - **Heroism** has to be for somebody else's failure. The old text could be read either way.
-- **Perfectionist** paid at the end of a Scene, and you'd lose that Agency at the start of the next one. The same goes for half of **Survivor**.
+- **Perfectionist** paid for a whole Scene without failing, which almost never happens. Now it's two successes in a row.
+- Half of **Survivor** paid at the end of a Scene, and you'd lose that Agency at the start of the next one.
