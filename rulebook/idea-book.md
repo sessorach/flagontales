@@ -18,7 +18,7 @@ What that asks of Agency:
 ## The order we're building in
 
 1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
-2. **Agency as cards in hand.** The same rules, with cards in place of points.
+2. **Agency as cards in hand.** Drafted, and the numbers are still moving.
 3. **Suits and Skills.**
 4. **The Card Pool**, or whatever decides how well a Round went.
 5. **Aspects.**
@@ -69,7 +69,7 @@ Real tables talk to each other and plan ahead, so treat these as a comparison be
 
 ### Open
 
-- Small parties need help. **Claude:** starting with 4 Agency in a party of 3 is the simplest thing to try.
+- Small parties need help. **Claude:** letting a party of 3 Spotlight for 2 instead of 3 tested better than giving them a bigger start. See step 2.
 
 ## 2. Agency as cards in hand
 
@@ -79,19 +79,46 @@ The 2022 idea: your hand is your Agency, and all the cards are real cards from t
 - **Claude:** we can keep the word. "Your Agency is the cards in your hand" is still as on the nose as it was in 2020, and every number in chapter 1 carries over as is.
 - Points are all the same and cards aren't, so this is where it stops being a straight swap. If any 3 cards pay for the Spotlight, people will pay with their worst ones, unless the cards you pay with do something.
 
-### Open: what do the cards you Spotlight with do?
+### Settled (2026-12-27)
 
-- **Suits.** Each card you spend that matches the suit of your Skill gives you +1 on the flip. Three random cards are worth a bit under +1 on average, and a hand you've been saving up for can be worth +3. It also gives you a reason to take the lead when your hand fits the moment.
-- **Runs.** This is 2022's Card Pool. Everyone builds a run of values together, and its length decides how well the Round went.
-- **Nothing.** They're points you can hold, and any 3 will do.
+- Suits help you lead: each card you spend on the Spotlight that matches your Skill's suit gives +1.
+- Values help when a flip goes badly: play a card from your hand to replace the one you flipped.
+- Throwing extra cards from your hand at a flip is good, and should happen.
 
-**Claude:** start with suits. It's one small rule on top of chapter 1, and the Card Pool can still go on top of it in step 4.
+### Up in the air
+
+- Burning cards for Good Luck.
+- Outbidding each other when two people want the same Spotlight. **Claude:** the winner's bid should go to the loser. No cards leave the party, and the pushy player ends up funding the next person's turn.
+- The Card Pool from 2022 waits for step 4.
+
+### Spending against recovery
+
+The Agency budget for a party of 4 over a 5-Round Scene looks like this. It comes in from starting hands (12 cards at 3 each, 16 at 4 each) and from Aspects (about 9 or 10). Leading every Round costs 15. That leaves about 6 or 7 cards for everything else at a starting hand of 3, or 10 or 11 at a starting hand of 4, and they're never in exactly the right hands.
+
+**Claude:** I ran the card version with the same pushy and quiet players as before. Skills are 5 or 3, the Difficulty is 12, and people always Burn before they think about replacing. "Careful" players only spend cards beyond the 3 they need to lead.
+
+| Party of 4, careful players | Scenes with a dry Round | Extra cards spent per Scene |
+|---|---|---|
+| Start with 3, no extra spending | 6% | 0 |
+| Start with 3, replacing only | 22% | 2 |
+| Start with 3, both | 37% | 3 |
+| Start with 4, replacing only | 2% | 4 |
+| Start with 4, both | 8% | 6 |
+| Start with 4, both, and outbidding where the bid is discarded | 15% | 6 |
+| Start with 4, both, and outbidding where the loser gets the bid | 9% | 6 or 7 |
+
+- Starting with 4 is what makes room for extra spending. With 3, the budget is mostly gone after paying for the Spotlight.
+- If people spend whenever it would help, without holding 3 back, nearly every Scene runs dry at either hand size. No starting hand fixes that. It's a real choice for the players, but the rules should warn them.
+- Longer Scenes break it. At 7 Rounds, careful players starting with 4 run dry in 93% of Scenes. Either Scenes stay around 5 Rounds, or long ones need a refill partway through.
+- It still leans on Aspects. If they come up in a quarter of the Rounds, starting with 4 and spending both ways runs dry in 54% of Scenes.
+- A party of 5 can start with 3 and never run dry. A party of 3 starting with 5 cards still runs dry in 64% of Scenes. Letting them Spotlight for 2 cards works better, at 18% with a starting hand of 3.
+
+Replacing is a lot stronger than Burning, card for card. With 5 ranks against Difficulty 12 you succeed 54% of the time. Burning one card first makes it 79%. Holding a 7 or better makes it 100%, and you only spend it when you miss. They can still live together, because low cards are only good for Burning.
 
 ### Open: smaller things
 
-- Agency becomes 3 at the start of each Scene. The straight translation is to discard your hand and draw 3 cards.
-- Good Luck costs 1 card before you flip, same as chapter 1. 2022 has you spend it after the flip to flip a replacement, which is stronger because you only spend it when you need it.
-- Aspects draw a card wherever they used to give you 1 Agency.
+- Does the card you flip count for suits too? 2022 says yes, and this draft only counts the 3 you spend.
+- Can you spend cards on somebody else's flip?
 
 ## 3. Suits and Skills
 
