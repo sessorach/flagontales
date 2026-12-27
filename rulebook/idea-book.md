@@ -19,7 +19,7 @@ What that asks of Agency:
 
 1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
 2. **Agency as cards in hand.** Drafted.
-3. **Suits and Skills.** Drafted, with one open question below.
+3. **Suits and Skills.** Drafted, with a couple of suggestions still open.
 4. **The Card Pool**, or whatever decides how well a Round went.
 5. **Aspects.**
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
@@ -142,11 +142,15 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - A few uses show up twice: climbing and jumping are in both Strength and Agility, and sleight of hand is in both Misdirection and Stealth. That's fine if overlap is the point.
 - Your hand is random, so having Skills in two or three suits gives you more chances for it to match. Sticking to one suit makes it all or nothing.
 
-### Open: is there a Skill for fighting?
+### Settled (2026-12-27)
 
-- 2020 and 2021 have Martial Arts. 2022 doesn't, so you fight with whatever fits: Strength to swing an axe, Agility to fence, Stealth for a knife in the back.
-- **Claude:** leave it out. With Martial Arts there's one right answer in every fight, and without it more people have a good reason to take the Spotlight.
-- Acuity took its place, and it overlaps with Scheming and Intuition. If Martial Arts comes back, that's the one to drop.
+- There's no Skill for fighting. A fighter type uses Agility or Strength or cunning or something to get it done.
+
+### Open
+
+- How to make a fighter still feel well-defined without a fighting Skill. That's for later, probably along with Techniques.
+- **Claude:** swap the suits for Subtle and Smart, so Subtle is Diamonds and Smart is Spades. The 2022 notes describe Spades as "curious, logical, disciplined", which is Smart.
+- **Claude:** replace Acuity. It's a thinking Skill in the suit of energy and passion, and it overlaps with Scheming and Intuition. One option is Daring: acting on nerve, taking the leap before you've thought it through.
 
 ## 4. The Card Pool
 
