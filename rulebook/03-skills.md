@@ -1,6 +1,6 @@
 # Skills
 
-*Draft 1. The list is from 2022, with the suits for Subtle and Smart swapped, and the wording is from 2021 and 2022.*
+*Draft 1. The list is from 2022, with the suits for Subtle and Smart swapped and Daring in place of Acuity, and the wording is from 2021 and 2022.*
 
 Skills are your bread and butter. They cover broad ranges of things, and there's a decent amount of overlap, but some will be particularly well-suited for certain tasks. You can very frequently get creative with the use of your Skills, but there are always limits to what you can accomplish, and certain specific actions might call for the use of a particular Skill.
 
@@ -18,11 +18,11 @@ Determination and resolve.
 
 *Example uses: overcome fear, push through pain*
 
-### Acuity
+### Daring
 
-Mental agility and deftness.
+Nerve and boldness, for when the hard part is being willing to try it at all. Use it in moments where hesitating is what would make you fail. If it's just a hard jump, that's still Agility.
 
-*Example uses: outwit and outsmart, multi-task*
+*Example uses: leap onto a moving carriage, bluff with nothing in your hand, charge something much bigger than you*
 
 ### Strength
 
