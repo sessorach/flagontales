@@ -17,7 +17,7 @@ What that asks of Agency:
 
 ## The order we're building in
 
-1. **Agency and the Spotlight.** Drafted, with one open question below.
+1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
 2. **Agency as cards in hand.** The same rules, with cards in place of points.
 3. **Suits and Skills.**
 4. **The Card Pool**, or whatever decides how well a Round went.
@@ -61,9 +61,14 @@ An even share would be 25%.
 
 Real tables talk to each other and plan ahead, so treat these as a comparison between versions and not a prediction.
 
+### Settled
+
+- Aspects are the main way to get Agency back. (2026-12-27)
+- Supporting is the default action. It doesn't pay by itself, but your Aspects can pay you while you do it.
+- Catching Your Breath gets you 1 Agency, and it's the backup plan for when the party runs dry.
+
 ### Open
 
-- What does a turn off get you? Right now it's 1 Agency for sitting the Round out completely, and nothing for Supporting.
 - Small parties need help. **Claude:** starting with 4 Agency in a party of 3 is the simplest thing to try.
 
 ## 2. Agency as cards in hand
@@ -73,6 +78,20 @@ The 2022 idea: your hand is your Agency, and all the cards are real cards from t
 - 2022 has you put 3 cards from your hand into the Card Pool when you Spotlight.
 - **Claude:** we can keep the word. "Your Agency is the cards in your hand" is still as on the nose as it was in 2020, and every number in chapter 1 carries over as is.
 - Points are all the same and cards aren't, so this is where it stops being a straight swap. If any 3 cards pay for the Spotlight, people will pay with their worst ones, unless the cards you pay with do something.
+
+### Open: what do the cards you Spotlight with do?
+
+- **Suits.** Each card you spend that matches the suit of your Skill gives you +1 on the flip. Three random cards are worth a bit under +1 on average, and a hand you've been saving up for can be worth +3. It also gives you a reason to take the lead when your hand fits the moment.
+- **Runs.** This is 2022's Card Pool. Everyone builds a run of values together, and its length decides how well the Round went.
+- **Nothing.** They're points you can hold, and any 3 will do.
+
+**Claude:** start with suits. It's one small rule on top of chapter 1, and the Card Pool can still go on top of it in step 4.
+
+### Open: smaller things
+
+- Agency becomes 3 at the start of each Scene. The straight translation is to discard your hand and draw 3 cards.
+- Good Luck costs 1 card before you flip, same as chapter 1. 2022 has you spend it after the flip to flip a replacement, which is stronger because you only spend it when you need it.
+- Aspects draw a card wherever they used to give you 1 Agency.
 
 ## 3. Suits and Skills
 
@@ -89,6 +108,8 @@ The 2022 idea: your hand is your Agency, and all the cards are real cards from t
 
 - The 2020 draft sorts them into Expression and Purpose, positive and negative. The site keeps the Aspects and drops the grid.
 - The 16 written Aspects are nearly the same in 2021 and 2022, with cards swapped in for Spirit.
+- Since Aspects are the main way to get Agency back and most Rounds are spent Supporting, most of them should work while you Support. Four of the 16 only pay when you Spotlight: Higher Purpose, Bravado, Cynicism and Heroism. They pay out all at once, so that may be fine for a few of them.
+- Vice only pays when you Catch Your Breath, which doesn't fit now that the breather is a backup plan. **Claude:** let it work any time you indulge, and have it make trouble for you.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
 
