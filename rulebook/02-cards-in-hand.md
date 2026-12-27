@@ -20,10 +20,11 @@ When you spend 3 cards to Spotlight, you get an extra +1 to the result for each 
 
 ## Spending Cards on a Flip
 
-There are two ways to use a card from your hand on your own flip, whether you're Spotlighting or Supporting.
+There are two ways to use a card from your hand on your own flip, whether you're Spotlighting or Supporting, and one way to use it on somebody else's.
 
 - **Burn a card for Good Luck.** Before you flip, discard any number of cards to gain Good Luck that many times. It doesn't matter what the cards are, so this is a fine use for a 2.
 - **Replace your flip.** After you flip, and before resolving the action, you may discard a card from your hand and use its value in place of the one you flipped. You can do this once per flip.
+- **Help someone else.** After another character flips, and before resolving the action, you may discard a card from your hand to replace their flip with its value. The whole party can only do this once per Round, and a flip can't be replaced twice.
 
 If you're Spotlighting, the 3 cards you spent on that are already gone, so these have to come from whatever you have left.
 
@@ -45,6 +46,8 @@ Ashley spends both Diamonds and the 2 to Spotlight, which is good for +2. Beornh
 
 Ashley still has the Jack, and discards it to replace the 5. Now it's 4 + 2 + 11 = 17, which Excels. Ashley's hand is empty, though, so the next Round is going to be somebody else's problem.
 
+If Ashley hadn't kept the Jack, Jackal could have thrown in her 10 instead. That still gets there at 4 + 2 + 10 = 16, but it's Jackal's Agency, and nobody else can help for the rest of the Round.
+
 ## Where these rules came from
 
-Shared deck, suits, drawing, and wild jokers: the 2022 rulebook, with the wording mostly copied. In 2022 you spend a card to flip a new one, and here you use the card itself. Burning for Good Luck works like spending Spirit did in 2020 and 2021. Outbidding is new.
+Shared deck, suits, drawing, and wild jokers: the 2022 rulebook, with the wording mostly copied. In 2022 you spend a card to flip a new one, and here you use the card itself. Burning for Good Luck works like spending Spirit did in 2020 and 2021. Outbidding and helping someone else are new.

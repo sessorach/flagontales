@@ -20,7 +20,7 @@ What that asks of Agency:
 1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
 2. **Agency as cards in hand.** Drafted.
 3. **Suits and Skills.** Drafted, with the names penciled in.
-4. **The Card Pool**, or whatever decides how well a Round went. Drafted, with one open question below.
+4. **How well a Round went.** Drafted, without the Card Pool.
 5. **Aspects.**
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
 7. **Quests and Experience.**
@@ -90,7 +90,6 @@ The 2022 idea: your hand is your Agency, and all the cards are real cards from t
 ### Up in the air
 
 - Burning cards for Good Luck.
-- The Card Pool from 2022 waits for step 4.
 
 ### Spending against recovery
 
@@ -131,7 +130,6 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 ### Open: smaller things
 
 - Does the card you flip count for suits too? 2022 says yes, and this draft only counts the 3 you spend.
-- Can you spend cards on somebody else's flip?
 
 ## 3. Suits and Skills
 
@@ -160,20 +158,35 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - Academics is now Lore, and Arcana is now Magic. Knowing about magic is part of Magic.
 - Presence also covers performing, and Intuition also covers noticing things.
 
-## 4. The Card Pool
+## 4. How well a Round went
 
 - 2020 and 2021 only have succeed, fail and Excel.
-- 2022 has a shared pool. Successful Supports add the card they flipped, the Spotlight adds 3 from their hand, and the longest run of values decides how well the Round went. The design notes guess an average run of 3, and a Scene that takes about 15 in total.
+- 2022 has a shared Card Pool. Successful Supports add the card they flipped, the Spotlight adds 3 from their hand, and the longest run of values decides how well the Round went.
 
-### Is the run the result, or a bonus?
+### Settled (2026-12-27)
 
-**Claude:** I ran both with the same Skills and Difficulty as in step 2, for a party of 4. Nobody plans their cards around a run, and nobody spends extras.
+- Runs and the Card Pool are cut. They'd mostly happen by chance, and the suits are already the random bonus.
+- Instead, you can spend a card from your hand on someone else's flip, once per Round for the whole party.
 
-- When the Spotlight succeeds, the average run is 2.7, so the guess of 3 was close. Once you count the Rounds that fail, 5 Rounds only add up to 15 in about 14% of Scenes. A total of 10 is closer to a fair Scene, and the party makes it 72% of the time.
-- A run of 3 or more shows up in about 41% of Rounds. That's often enough to matter, and rare enough to be fun when it happens.
-- With 1 Headway for a success, 2 for Excelling and 1 more for a run, a party of 4 gets to 8 within 5 Rounds in 81% of Scenes. A party of 3 does it in 61% and a party of 5 in 92%, so the target should change with the size of the party.
+### What helping does to the numbers
 
-**Claude:** make it a bonus. As the whole result, the party has to solve a card puzzle every Round before they know how they did. As a bonus, you look down at the end and find out you got one.
+**Claude:** this is a party of 4 starting with 3 cards, with everything else from step 2 in play. Someone always helps if the Spotlight is about to fail and they have a card that would save it, even if that means they can't lead next.
+
+| Difficulty | Spotlight succeeds, without help | With help | Dry Scenes, without help | With help |
+|---|---|---|---|---|
+| 12 | 88% | nearly always | 46% | 54% |
+| 14 | 65% | 98% | 47% | 67% |
+| 16 | 34% | 85% | 46% | 75% |
+
+- One card per Round is a safe limit at Difficulty 12. It costs the party about 1 card every other Scene.
+- The harder the Scene, the more it costs, which is how it should be.
+- The problem is that the party almost never fails unless they choose to. Somebody nearly always has a card that's high enough. Heroism and a couple of the Quests only work when a Spotlight fails.
+- If that turns out to be dull at the table, the helper's card could buy the Spotlight one more flip instead of replacing it. At Difficulty 12 that succeeds 94% of the time.
+- Helping gets easier to afford with more Aspects. With 4 Levels that come up in three quarters of the Rounds, only 5% of Scenes run dry.
+
+### Trying out
+
+- 1 Headway for a success and 2 for Excelling. A party of 4 gets to 7 within 5 Rounds in 65% of Scenes without helping, and 81% with it.
 
 ## 5. Aspects
 

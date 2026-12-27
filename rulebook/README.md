@@ -7,6 +7,7 @@ This is the rebuild of Flagon Tales. It starts over from the 2020 first draft an
 - [Skills](03-skills.md) - what you're good at, and which suit goes with it
 - [Results of the Round](04-results-of-the-round.md) - how the party gets through a Scene
 - [Idea book](idea-book.md) - every version of each mechanic, what's settled, what isn't, and the order we're working through it
+- [Backlog](backlog.md) - ideas we're keeping for later
 
 These are all new documents. The originals stay as they are in `archive/`.
 
