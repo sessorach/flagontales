@@ -187,7 +187,7 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 ### Open
 
-- Cynicism needs a new trigger. It paid for Spotlighting in the same Round as someone else.
+- Cynicism needs a new trigger. It paid for Spotlighting in the same Round as someone else. Paying when you lose a bid for the Spotlight is one option, but players might start fake bidding wars to set it off. Whatever we pick shouldn't be worth jumping through hoops for.
 - Dedication pays for following someone else's plan without changing anything, and that's what most Supporting is. It could turn into a free card every Round, which is a lot like paying people for Supporting. **Claude:** only count it when you'd rather do something else, and say so.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
@@ -228,8 +228,8 @@ Things to watch for:
 |---|---|
 | The resource | Agency, Spirit, Anima, Cards |
 | Whoever's running the game | GM, Story Master, Talespinner (TS), Narrator |
-| A session's worth of Scenes | Act (2020), Chapter (2021 and 2022) |
-| The bigger arc | Plot (2020), Act (2021 and 2022) |
 | Small things you do on the side | Extra actions, Free actions |
 
 The chapters use Agency, because that one's been picked, and GM as a placeholder.
+
+The story structure is settled as Round, Scene, Chapter and Act, the way the 2022 rulebook has it. (2026-12-27)

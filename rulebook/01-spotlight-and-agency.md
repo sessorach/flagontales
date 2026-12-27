@@ -4,6 +4,16 @@
 
 In most tabletop games you're supposed to share the spotlight, and it's mostly up to everyone at the table to be polite about it. Some people jump in on everything, some people are happy to hang back, and the quiet ones can go a whole evening without deciding much of anything. In Flagon Tales, sharing the spotlight is how you play. Taking charge of the story costs **Agency**, you only have so much of it, and while you're getting it back it's somebody else's turn to run the show.
 
+## Game Structure
+
+**Round**: the entire party decides their actions and the GM resolves them, moving the story along based on the results.
+
+**Scene**: a series of Rounds that determines whether the party succeeds or fails at a smaller-scale objective. Usually around 5 Rounds.
+
+**Chapter**: several Scenes, telling the story of how a party tries to accomplish an overall goal. Usually separated by a chance for the heroes to rest and prepare for the next leg of their adventure (usually, a game session covers one Chapter).
+
+**Act**: a handful of Chapters, during which the party resolves a larger sub-plot. Usually punctuated by a bit of downtime for the heroes, letting them set some affairs in order before continuing on to the next step in their journey.
+
 ## What's in a Round?
 
 Each Round, the party works together to achieve their goals. One character acts directly to do this, while the rest of the party helps out in other ways to make it happen. This requires a bit of coordination, but allows parties to defy the odds and accomplish staggering feats!
@@ -11,8 +21,6 @@ Each Round, the party works together to achieve their goals. One character acts 
 First, the party decides one character to be the **Spotlight**, and the other characters **Support** them. The Spotlight describes their plan and is the focus of the action that Round, and the other characters offer their aid. Only one character can Spotlight each Round, and somebody has to or else the party can't make any progress. Characters take turns Spotlighting, allowing the party to take full advantage of everyone's strengths.
 
 While the Spotlight has a key role in moving the story forward, everyone is important in making sure the party succeeds. This model doesn't restrict what actions you're allowed to take, but instead gives an understanding of how they impact the world around you.
-
-When a handful of Rounds take place, and determine whether the party succeeds or fails at a smaller-scale objective, the entire process is called a **Scene**.
 
 ## Spotlight
 
@@ -85,6 +93,6 @@ Borrowed from the 2021 site, because the 2020 draft didn't say: what a successfu
 
 Settled since then: only one character Spotlights each Round, Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry.
 
-From the 2022 rulebook: meeting the Difficulty exactly counts as a success. The site says it both ways.
+From the 2022 rulebook: Rounds, Scenes, Chapters and Acts, and meeting the Difficulty exactly counting as a success. The site says it both ways.
 
 The wording is mostly copied from the 2021 site and the 2020 draft, with Agency and GM swapped in. The introduction and the example Scene are new.
