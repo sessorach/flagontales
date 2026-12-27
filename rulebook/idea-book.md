@@ -198,6 +198,20 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - Two suggested changes are written into chapter 5 next to the current text. Dedication would only count when you'd rather do something else, and Perfectionist would pay when you fail and can't let it go.
 - Should each Aspect only work once per Round?
 
+### Balancing them
+
+The [Aspects table](aspects.csv) has a guess for how often each one triggers in a 5-Round Scene, what it costs, and how many cards you get out of it at each Level. The wording is copied from chapter 5. Change a guess, run `python3 scripts/aspect_balance.py`, and the rest updates.
+
+The target is 0.8 cards per Level per Scene. The 2020 balance notes say a Level is worth about one Good Luck per Scene at 80%, and it lands close to the 2.3 cards at 3 Levels that step 2 was tested with.
+
+**Claude:** what I see at Level 3, where the target is 2.4:
+
+- Catchphrase, Jokester, Dedication, Flourish and Higher Purpose are about right.
+- Bad Luck costs about as much as a card is worth, because burning a card is what cancels it. Vice breaks even and never gets ahead, Rage gets about half, and the new Gambler loses cards.
+- Distaste, Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
+- Bravado, Heroism and Cynicism only happen in about a third of Scenes. They'd need to pay about twice as much, or come up more often.
+- Perfectionist almost never pays as written, because Supports fail almost half the time. That's one more reason for the suggested change.
+
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
 
 - This is the same in every version: 7 of each, with a Wound for every 3 you're missing.

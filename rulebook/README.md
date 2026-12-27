@@ -8,6 +8,7 @@ This is the rebuild of Flagon Tales. It starts over from the 2020 first draft an
 - [Results of the Round](04-results-of-the-round.md) - how the party gets through a Scene
 - [Aspects](05-aspects.md) - the parts of your character that get you Agency back
 - [Idea book](idea-book.md) - every version of each mechanic, what's settled, what isn't, and the order we're working through it
+- [Aspects table](aspects.csv) - the same Aspects as a spreadsheet, with estimates for how often they trigger and what they pay
 - [Aspect ideas](aspect-ideas.md) - new Aspects to pick from
 - [Backlog](backlog.md) - ideas we're keeping for later
 
