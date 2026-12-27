@@ -18,8 +18,8 @@ What that asks of Agency:
 ## The order we're building in
 
 1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
-2. **Agency as cards in hand.** Drafted, and the numbers are still moving.
-3. **Suits and Skills.**
+2. **Agency as cards in hand.** Drafted.
+3. **Suits and Skills.** Drafted, with one open question below.
 4. **The Card Pool**, or whatever decides how well a Round went.
 5. **Aspects.**
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
@@ -84,13 +84,12 @@ The 2022 idea: your hand is your Agency, and all the cards are real cards from t
 - Suits help you lead: each card you spend on the Spotlight that matches your Skill's suit gives +1.
 - Values help when a flip goes badly: play a card from your hand to replace the one you flipped.
 - Throwing extra cards from your hand at a flip is good, and should happen.
-- When two people want the same Spotlight, they can outbid each other. The winner has to spend the cards they bid as Good Luck on their own flip.
+- When two people want the same Spotlight, they can outbid each other. The winner has to spend the cards they bid as Good Luck on their own flip. The loser keeps theirs.
+- You start each Scene with 3 cards. New characters are supposed to be a bit rough, and can't boost or outbid as much. They get better at it by buying more Aspects as they level up.
 
 ### Up in the air
 
 - Burning cards for Good Luck.
-- Whether you start a Scene with 3 cards or 4.
-- Whether the loser of a bid keeps their cards. The draft says yes.
 - The Card Pool from 2022 waits for step 4.
 
 ### Spending against recovery
@@ -139,6 +138,15 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - 2020 and 2021 have 16 Skills and no suits.
 - 2022 gives each group of four a suit: Clubs are Strong, Spades are Subtle, Hearts are Social, Diamonds are Smart. You get +1 if the card you use matches your Skill's suit, and the Spotlight counts every matching card in the pool.
 - 2022 drops Martial Arts and adds Acuity. Charisma, Practical Lore and Magic Use turn into Presence, Survival and Arcana.
+- Chapter 3 uses the 2022 list. If a Skill kept its name, the description is from 2021, because those have more in them. Grit is the exception, since 2022 turned it from physical toughness into determination.
+- A few uses show up twice: climbing and jumping are in both Strength and Agility, and sleight of hand is in both Misdirection and Stealth. That's fine if overlap is the point.
+- Your hand is random, so having Skills in two or three suits gives you more chances for it to match. Sticking to one suit makes it all or nothing.
+
+### Open: is there a Skill for fighting?
+
+- 2020 and 2021 have Martial Arts. 2022 doesn't, so you fight with whatever fits: Strength to swing an axe, Agility to fence, Stealth for a knife in the back.
+- **Claude:** leave it out. With Martial Arts there's one right answer in every fight, and without it more people have a good reason to take the Spotlight.
+- Acuity took its place, and it overlaps with Scheming and Intuition. If Martial Arts comes back, that's the one to drop.
 
 ## 4. The Card Pool
 

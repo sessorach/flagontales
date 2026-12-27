@@ -4,6 +4,7 @@ This is the rebuild of Flagon Tales. It starts over from the 2020 first draft an
 
 - [The Spotlight and Agency](01-spotlight-and-agency.md) - who leads each Round, and what it costs
 - [Cards in Hand](02-cards-in-hand.md) - Agency as real cards, with suits and values
+- [Skills](03-skills.md) - what you're good at, and which suit goes with it
 - [Idea book](idea-book.md) - every version of each mechanic, what's settled, what isn't, and the order we're working through it
 
 A rule only goes in a chapter once it's been picked. Until then it stays in the idea book, or it's marked "trying out".

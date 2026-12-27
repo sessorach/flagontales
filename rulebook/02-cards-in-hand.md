@@ -10,18 +10,11 @@ The whole party shares a deck of playing cards. This should be a 54-card deck, w
 - **Flip**: turn over the top card of the deck, note the value of it, then put it in the discard pile.
 - **Discard Pile**: once the deck runs out, you shuffle the discard pile back into the deck.
 
-At the start of each Scene, discard your hand and draw 4 cards. *(Trying out: chapter 1 starts you with 3.)*
+At the start of each Scene, discard your hand and draw 3 cards.
 
 ## Suits
 
-Each Skill has a suit of card that matches it.
-
-| Suit | Skills |
-|---|---|
-| Clubs | Strong |
-| Spades | Subtle |
-| Hearts | Social |
-| Diamonds | Smart |
+Each Skill has a suit of card that matches it. They're all listed in [Skills](03-skills.md).
 
 When you spend 3 cards to Spotlight, you get an extra +1 to the result for each of those cards that matches the suit of the Skill you're using.
 
@@ -38,7 +31,7 @@ If you're Spotlighting, the 3 cards you spent on that are already gone, so these
 
 Usually the party just agrees on who Spotlights. If two characters both want it and neither will back down, they bid extra cards from their hands, going back and forth until somebody stops. These are on top of the 3 you need to Spotlight.
 
-The winner takes the Spotlight and has to Burn every card they bid, gaining Good Luck on their Spotlight flip for each one. The loser keeps their cards. *(Trying out: the loser keeping theirs.)*
+The winner takes the Spotlight and has to Burn every card they bid, gaining Good Luck on their Spotlight flip for each one. The loser keeps their cards.
 
 ## Jokers *(trying out)*
 
@@ -46,7 +39,7 @@ Jokers are special wild cards. While in your hand, they count as any card you'd 
 
 ## Example
 
-Ashley is Spotlighting to sneak up on a guard. Stealth is a Spades Skill, Ashley has 4 ranks in it, and the Difficulty is 12. Ashley's hand is the 4 and 9 of Spades, the 2 of Hearts and the Jack of Diamonds.
+Ashley is Spotlighting to sneak up on a guard. Stealth is a Spades Skill, Ashley has 4 ranks in it, and the Difficulty is 12. Ashley's hand is the 4 and 9 of Spades, the 2 of Hearts, and the Jack of Diamonds that Ashley's Rage earned last Round.
 
 Ashley spends both Spades and the 2 to Spotlight, which is good for +2. Beornhard Supports and succeeds, so Ashley has Good Luck, and flips a 3 and a 5. With the 5 that's 4 + 2 + 5 = 11, which is one short.
 
