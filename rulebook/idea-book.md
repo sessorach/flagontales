@@ -19,8 +19,8 @@ What that asks of Agency:
 
 1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
 2. **Agency as cards in hand.** Drafted.
-3. **Suits and Skills.** Drafted, and the names and identities are getting another look.
-4. **The Card Pool**, or whatever decides how well a Round went.
+3. **Suits and Skills.** Drafted, with the names penciled in.
+4. **The Card Pool**, or whatever decides how well a Round went. Drafted, with one open question below.
 5. **Aspects.**
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
 7. **Quests and Experience.**
@@ -146,17 +146,34 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 - There's no Skill for fighting. A fighter type uses Agility or Strength or cunning or something to get it done.
 - Subtle is Diamonds and Smart is Spades, the other way around from 2022. The 2022 notes describe Spades as "curious, logical, disciplined", which is Smart.
-- Daring replaces Acuity, which was a thinking Skill in the suit of energy and passion. Outwitting someone moves to Scheming, and reading them is Intuition. Nearly anything an adventurer does is daring, so it only counts when hesitating is what would make you fail.
+- Daring replaces Acuity, which was a thinking Skill in the suit of energy and passion. Outwitting someone moves to Cunning, and reading them is Intuition. Nearly anything an adventurer does is daring, so it only counts when hesitating is what would make you fail.
 
 ### Open
 
 - How to make a fighter still feel well-defined without a fighting Skill. That's for later, probably along with Techniques.
-- Whether any other Skill names or identities should change to round out the list.
+
+### Penciled in
+
+- Scheming is now Cunning, and picks up quick wits.
+- Etiquette is now Charm. Charm makes someone like you, and Persuasion changes their mind even if they can't stand you.
+- Misdirection is now Trickery. With Stealth they don't notice you, with Trickery they notice the wrong thing, and sleight of hand only counts as Trickery.
+- Academics is now Lore, and Arcana is now Magic. Knowing about magic is part of Magic.
+- Presence also covers performing, and Intuition also covers noticing things.
 
 ## 4. The Card Pool
 
 - 2020 and 2021 only have succeed, fail and Excel.
 - 2022 has a shared pool. Successful Supports add the card they flipped, the Spotlight adds 3 from their hand, and the longest run of values decides how well the Round went. The design notes guess an average run of 3, and a Scene that takes about 15 in total.
+
+### Is the run the result, or a bonus?
+
+**Claude:** I ran both with the same Skills and Difficulty as in step 2, for a party of 4. Nobody plans their cards around a run, and nobody spends extras.
+
+- When the Spotlight succeeds, the average run is 2.7, so the guess of 3 was close. Once you count the Rounds that fail, 5 Rounds only add up to 15 in about 14% of Scenes. A total of 10 is closer to a fair Scene, and the party makes it 72% of the time.
+- A run of 3 or more shows up in about 41% of Rounds. That's often enough to matter, and rare enough to be fun when it happens.
+- With 1 Headway for a success, 2 for Excelling and 1 more for a run, a party of 4 gets to 8 within 5 Rounds in 81% of Scenes. A party of 3 does it in 61% and a party of 5 in 92%, so the target should change with the size of the party.
+
+**Claude:** make it a bonus. As the whole result, the party has to solve a card puzzle every Round before they know how they did. As a bonus, you look down at the end and find out you got one.
 
 ## 5. Aspects
 
@@ -186,7 +203,7 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 - A bruiser uses Strength, with Skin of Stone, Bones of Iron (one Technique, Level 4).
 - A duelist uses Agility, with Weapon Master (Level 5) or Lightning Reflexes (Level 4).
-- A dirty fighter uses Scheming, with Lethal Repertoire (Level 2).
+- A dirty fighter uses Cunning, with Lethal Repertoire (Level 2).
 
 Things to watch for:
 
