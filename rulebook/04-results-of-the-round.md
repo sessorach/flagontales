@@ -8,7 +8,7 @@ Regardless of outcome, there is always some expenditure of effort. This usually 
 
 ## Headway *(trying out)*
 
-When a Scene starts, the GM decides what the party needs to do to finish it, and how much **Headway** that takes. 7 is a normal Scene for a party of 4, and should take about 5 Rounds.
+When a Scene starts, the GM decides what the party needs to do to finish it, and how much **Headway** that takes. 6 is a normal Scene for a party of 4, and should take about 5 Rounds.
 
 - If the Spotlight succeeds, the party makes 1 Headway.
 - If the Spotlight Excels, the party makes 2 Headway.

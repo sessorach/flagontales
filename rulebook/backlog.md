@@ -3,3 +3,4 @@
 Ideas we like and aren't using yet. Nothing here is a rule. When one gets picked up, it moves to the [idea book](idea-book.md) or a chapter.
 
 - **Abilities built around runs.** One character builds a run of card values on purpose and gets something for it. The 2022 version had the whole party do this every Round, with the longest run deciding how well it went. That was cut because it mostly happened by chance.
+- **Helping with someone else's flip.** Spend a card from your hand to replace another character's flip with its value. As a rule for everyone it meant the Spotlight almost never failed, but it could work as something one character is good at.

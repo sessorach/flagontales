@@ -166,27 +166,11 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 ### Settled (2026-12-27)
 
 - Runs and the Card Pool are cut. They'd mostly happen by chance, and the suits are already the random bonus.
-- Instead, you can spend a card from your hand on someone else's flip, once per Round for the whole party.
-
-### What helping does to the numbers
-
-**Claude:** this is a party of 4 starting with 3 cards, with everything else from step 2 in play. Someone always helps if the Spotlight is about to fail and they have a card that would save it, even if that means they can't lead next.
-
-| Difficulty | Spotlight succeeds, without help | With help | Dry Scenes, without help | With help |
-|---|---|---|---|---|
-| 12 | 88% | nearly always | 46% | 54% |
-| 14 | 65% | 98% | 47% | 67% |
-| 16 | 34% | 85% | 46% | 75% |
-
-- One card per Round is a safe limit at Difficulty 12. It costs the party about 1 card every other Scene.
-- The harder the Scene, the more it costs, which is how it should be.
-- The problem is that the party almost never fails unless they choose to. Somebody nearly always has a card that's high enough. Heroism and a couple of the Quests only work when a Spotlight fails.
-- If that turns out to be dull at the table, the helper's card could buy the Spotlight one more flip instead of replacing it. At Difficulty 12 that succeeds 94% of the time.
-- Helping gets easier to afford with more Aspects. With 4 Levels that come up in three quarters of the Rounds, only 5% of Scenes run dry.
+- You can only spend cards on your own flips. We tried letting the party spend one card per Round on someone else's, and the Spotlight went from succeeding 88% of the time to nearly always, because somebody usually has a high enough card. It's in the [backlog](backlog.md) as a possible ability.
 
 ### Trying out
 
-- 1 Headway for a success and 2 for Excelling. A party of 4 gets to 7 within 5 Rounds in 65% of Scenes without helping, and 81% with it.
+- 1 Headway for a success and 2 for Excelling. In step 2's simulation, a party of 4 gets to 6 within 5 Rounds in 85% of Scenes, and to 7 in 65%.
 
 ## 5. Aspects
 
@@ -202,7 +186,6 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 ### Open
 
-- Heroism needs a Spotlight to have failed in the Round before, and helping someone else's flip makes that rare. It could also count when somebody had to be helped.
 - Dedication pays for following someone else's plan without changing anything, and that's what most Supporting is. It could turn into a free card every Round, which is a lot like paying people for Supporting. **Claude:** only count it when you'd rather do something else, and say so.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
