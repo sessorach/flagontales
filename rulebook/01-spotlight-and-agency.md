@@ -70,9 +70,9 @@ If nobody in the party can take a Spotlight action in a given Round, instead eve
 
 Browndog, Ashley, Beornhard and Jackal have walked into the wrong tavern. Everyone starts with 3 Agency.
 
-**Round 1.** Browndog spends 3 Agency to Spotlight, and flexes at the ruffians until they reconsider. Everyone else Supports her. Jackal does it by juggling a couple of her grenades, which nobody asked for. It pays off, so she gains 1 Agency from Gambler.
+**Round 1.** Browndog spends 3 Agency to Spotlight, and flexes at the ruffians until they reconsider. Everyone else Supports her. Jackal does it by juggling a couple of her grenades, which nobody asked for. It pays off, so she gains 2 Agency from her 2 Levels in Gambler.
 
-**Round 2.** One of the ruffians won't let it go. Ashley has a temper, loses it, gains 1 Agency from Rage, then spends 3 to Spotlight and hits him over the head with a mug. Jackal Supports with a flashbang at very close range, and gets another 1 from Gambler.
+**Round 2.** One of the ruffians won't let it go. Ashley has a temper, loses it, gains 1 Agency from Rage, then spends 3 to Spotlight and hits him over the head with a mug. Jackal Supports with a flashbang at very close range. Gambler only pays once per Scene, so that one's just for fun.
 
 **Round 3.** Now the barkeep wants to know who's paying for the mug. Browndog has 0 Agency, Ashley has 1, Beornhard has 3 and Jackal has 5. Jackal spends 3 to Spotlight and her last 2 on Good Luck, because she'd really like this to work.
 
@@ -83,7 +83,7 @@ Browndog, Ashley, Beornhard and Jackal have walked into the wrong tavern. Everyo
 | Browndog | 3 | 0 | 0 | 0 |
 | Ashley | 3 | 3 | 1 | 1 |
 | Beornhard | 3 | 3 | 3 | 3 |
-| Jackal | 3 | 4 | 5 | 0 |
+| Jackal | 3 | 5 | 5 | 0 |
 
 ## Where these rules came from
 

@@ -30,7 +30,7 @@ These work on any turn you take, including when you're Supporting.
 
 Call this when you get a chance to use your catchphrase. Gain 1 Agency, up to X times per Scene.
 
-When chosen, pick your catchphrase and roughly what it relates to. This should be somewhat specific. That said, it doesn't need to be a literal catchphrase - it can be a distinct gesture you make, a tendency to quote facts about a subject you like, or any number of things. The main condition is that you must note when it's relevant, generally.
+When you choose this Aspect, pick your catchphrase and roughly what it relates to. This should be somewhat specific. That said, it doesn't need to be a literal catchphrase - it can be a distinct gesture you make, a tendency to quote facts about a subject you like, or any number of things. The main condition is that you must note when it's relevant, generally.
 
 - *Counts:* you always say "I've had worse" about injuries, and somebody just got thrown through a table.
 - *Doesn't count:* saying it because it's been a while since you said it.
@@ -46,9 +46,9 @@ Describe the showing off before you flip. Somebody has to be there to see it.
 
 ### Gambler
 
-Call this when you take an unnecessary risk and it pays off. Gain 1 Agency, up to X times per Scene.
+Call this when you take an unnecessary risk and it pays off. Gain X Agency, once per Scene.
 
-'Unnecessary' means it isn't the only option with a realistic chance of success. Say what the risk is before you flip, and take Bad Luck for it. 'Pays off' means you succeed anyway.
+'Unnecessary' means it isn't the only option with a realistic chance of success. Say what the risk is before you flip. 'Pays off' means you succeed anyway.
 
 - *Counts:* there are stairs, but you swing down on the chandelier.
 - *Doesn't count:* the stairs are on fire and the chandelier is the only way down. That's just a bad day.
@@ -176,7 +176,7 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 ## What changed
 
 - **Calling** is from the 2020 draft. Letting the GM say no, giving close calls to the player, and agreeing on examples up front are new.
-- **Gambler** now asks you to take Bad Luck for the risk.
+- **Gambler** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now.
 - **Heroism** has to be for somebody else's failure. The old text could be read either way.

@@ -188,7 +188,6 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 - The GM can say no to a Call, and close ones go to the player.
 - Aspects cap at Level 3 and not 5, so people spread their Levels out over a few Aspects.
-- Gambler asks you to take Bad Luck for the risk.
 - Cynicism pays when you say the plan won't work, Support it anyway, and it fails. Paying for a lost bid would have been easy to fake, and this is up to the cards. It's also the first Aspect that softens a failure.
 - **Claude:** Vice works any time you indulge, and it has to get in your way.
 - **Claude:** Perfectionist, and half of Survivor, pay you at the start of the next Scene. They used to pay at the end, right before you'd lose the cards.
@@ -212,9 +211,11 @@ There are two kinds of payout, and they should be earned differently:
 
 Every Aspect should still trigger in most Scenes, including the Windfalls. Otherwise some characters hardly get any Agency. If one is too rare, make the trigger easier before making it pay more.
 
+It's fine if some of them are swingy. The table has the average for each one, and that's what we balance around.
+
 | Steady | Windfall |
 |---|---|
-| Catchphrase, Dedication, Distaste, Flourish, Gambler, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Heroism, Higher Purpose, Perfectionist |
+| Catchphrase, Dedication, Distaste, Flourish, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Gambler, Heroism, Higher Purpose, Perfectionist |
 
 We're going through all 16 one at a time, and the chapter changes as each one gets decided. The Decision column in the table keeps track.
 
@@ -227,12 +228,12 @@ We're going through all 16 one at a time, and the chapter changes as each one ge
 
 **Catchphrase is the gold standard**, and the one to compare the others to. You can always tell when it fits, it's mostly up to you, you have to keep leaning into it, and it gets you about 3 cards a Scene if you do.
 
-**Claude:** Distaste, Inquisitive, Kind Heart and Gambler all wait on a moment, so I'd move them to Windfall. At Level 3 the first three would pay about 2.5 cards per Scene. Gambler would pay about 2.2 if it also drops the Bad Luck.
+**Claude:** Distaste, Inquisitive and Kind Heart all wait on a moment, so I'd move them to Windfall. At Level 3 they'd pay about 2.5 Agency per Scene.
 
 **Claude:** what I see at Level 3, where the target is 2.4:
 
-- Catchphrase, Jokester, Dedication, Flourish and Higher Purpose are about right.
-- Bad Luck costs about as much as a card is worth, because burning a card is what cancels it. Vice breaks even and never gets ahead, Rage gets about half, and the new Gambler loses cards.
+- Catchphrase, Jokester, Dedication, Flourish, Gambler and Higher Purpose are about right.
+- Bad Luck costs about as much as a card is worth, because burning a card is what cancels it. Vice breaks even and never gets ahead, and Rage gets about half.
 - Distaste, Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
 - Bravado, Heroism and Cynicism only happen in about a third of Scenes. They need easier triggers, like Bravado needing a success and not an Excel.
 - Perfectionist almost never pays as written, because Supports fail almost half the time. That's one more reason for the suggested change.
