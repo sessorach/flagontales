@@ -1,0 +1,278 @@
+# Design notes
+
+A running record of every choice we've made about the rules, and why. The [rulebook](../rulebook/README.md) says what the rules are. This page says how they got that way, so nobody has to work it out twice.
+
+"2020" is the first draft, "2021" is the Google site, and "2022" is the design notes and unfinished rulebook. All three are in the [archive](../archive/README.md). Every decision here is from 2026-12-27 unless it says otherwise.
+
+- **Settled** means it's been picked, and it's in the rulebook.
+- **Trying out** means it's in the rulebook, marked that way, and might not stay.
+- **Open** means nobody's decided yet.
+- Anything marked **Claude** is a suggestion that hasn't been agreed to.
+
+The other pages:
+
+- [Balance notes](balance.md): the simulations, and how the Aspects compare
+- [Backlog](backlog.md): ideas we like and aren't using yet
+- [Aspect ideas](../rulebook/aspect-ideas.md): new Aspects to pick from
+
+**Keeping this current:** every decision goes in here in the same commit that changes the rules, with the reason and what it replaced. When something gets cut, it moves to [Tried and dropped](#tried-and-dropped) instead of disappearing.
+
+## Principles
+
+What everything else gets checked against.
+
+### What the game is for
+
+1. **Sharing the spotlight is how you play.** Players don't always get equal time in a tabletop game, and most games leave that to an unwritten rule. Here the mechanics give the party a reason to trade the lead back and forth. Nobody is forced to.
+2. **Agency is scarce, and never gone.** One player can't run the show Round after Round, and people need turns off to recover. The party should hardly ever run totally dry.
+3. **Be on the nose.** You spend Agency to have agency. It's ham-fisted, and that's why it works: everyone can see what the mechanic is trying to do, so they can play along with it. Don't abstract it away, which is where the 2021 site went a little wrong.
+4. **It's a story you're telling together.** This is a lighter, more narrative game than FlagonQuest. The rules can be looser, and so can the jokes.
+
+### Making rules
+
+5. **Clear, with some gray area.** The GM and the players should read a rule the same way. If a fun idea is tough to nail down, keep the idea and do the best you can with the rule.
+6. **Don't reward jumping through hoops.** If players would do something artificial just to set off a rule, it needs a different trigger.
+7. **Random isn't the same as interesting.** One random bonus is enough, and the suits are already that. Anything else you do with cards should be a choice.
+8. **New characters can be a bit rough.** Getting better at boosting and outbidding is part of leveling up.
+
+### Aspects
+
+9. **Aspects are how you get Agency back.** Everything else is a backup plan.
+10. **Every Aspect should trigger in most Scenes.** Otherwise some characters hardly get any Agency. If one's too rare, make the trigger easier before making it pay more.
+11. **Reliable ones are Steady, exacting ones are Windfalls.** If you can lean into it constantly, it pays 1 at a time. If you have to wait for the moment, it pays all at once.
+12. **Balance around the average.** Swingy is fine.
+13. **Same rule, different flavor is fine.** Rage and Vice are nearly the same thing, and they're still different characters.
+14. **Mind the turns.** A Scene is only about 5 Rounds of checks. Some Aspects should happen passively, or overlap easily with whatever else you're doing.
+15. **Catchphrase is the gold standard.** You can tell when it fits, it's mostly up to you, and you have to keep leaning into it.
+
+### Writing it down
+
+16. **Copy the old wording when in doubt.** Only rewrite something when it helps in some way.
+17. **Say things one way.** The wording rules are [below](#how-to-word-things).
+18. **The archive stays as it was.** New rules go in new documents.
+
+## Where we are
+
+1. **Agency and the Spotlight.** Drafted, and small parties still need a fix.
+2. **Agency as cards in hand.** Drafted.
+3. **Suits and Skills.** Drafted, with the names penciled in.
+4. **How well a Round went.** Drafted.
+5. **Aspects.** Going through the 16 originals one at a time.
+6. **Stamina, Willpower, Wounds, and Death or Glory!**
+7. **Quests and Experience.**
+8. **Techniques and items.**
+
+This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
+
+## Story structure
+
+**Settled**
+
+- Round, Scene, Chapter and Act, the way the 2022 rulebook has it. A Chapter is usually one session. In 2020 a session was an Act and the bigger arc was a Plot.
+
+## Agency and the Spotlight
+
+| | 2020 | 2021 | 2022 | Now |
+|---|---|---|---|---|
+| Called | Agency, then Spirit | Spirit | Cards in hand | Agency, and it's the cards in your hand |
+| You start with | 3, reset every Scene | 3 per Chapter, plus 1 per Scene | 3 per Chapter, plus 1 per Scene | 3, reset every Scene |
+| To Spotlight | 3 | 3 | 3 | 3 |
+| Catching Your Breath | Mentioned, no number | 1 | 1 | 1 |
+| One Good Luck | 1 | 1 | 1 card, spent after you flip, to flip a replacement | 1, spent before you flip |
+
+**Settled**
+
+- **Aspects are the main way to get Agency back.**
+- **Supporting is the default action,** since it's what people do in every Round they aren't Spotlighting. It doesn't pay by itself, but your Aspects can pay you while you do it. Paying everyone for Supporting tested badly: the party never ran low, so nobody ever needed the quiet player.
+- **Catching Your Breath gets you 1 Agency,** and it's only the backup plan for when the party runs dry.
+- **One character Spotlights each Round.** The 2022 rulebook says this too. The site allowed more than one, and the 2020 draft goes back and forth. It broke Cynicism and one Quest, and none of the Techniques.
+
+**Open**
+
+- Small parties run dry a lot. **Claude:** letting a party of 3 Spotlight for 2 instead of 3 tested better than giving them a bigger start.
+
+## Cards in hand
+
+**Settled**
+
+- **Your hand is your Agency.** Points are all the same and cards aren't, so real cards give us more to play with. The cards should matter, and not just stand in for points.
+- **Suits help you lead.** Each card you spend on the Spotlight that matches your Skill's suit gives +1. You step up when your hand fits the moment.
+- **Values help when a flip goes badly.** You can play a card from your hand to replace the one you flipped, once per flip. High cards are worth saving for that.
+- **You can Burn Agency for Good Luck** before you flip. Low cards are good for this. Throwing extra cards at a flip is good, and should happen.
+- **You can only spend cards on your own flips.** See [Tried and dropped](#tried-and-dropped).
+- **Outbidding settles who gets the Spotlight.** The winner has to spend everything they bid as Good Luck on that flip, so it takes real commitment. The loser keeps theirs.
+- **You start each Scene with 3.** Starting with 4 tested safer. 3 won because Aspects are supposed to do the refilling, and characters buy more of them as they level up.
+
+**Trying out**
+
+- Jokers are wild, like in 2022.
+
+**Open**
+
+- Does the card you flip count for suits too? 2022 says yes, and right now only the 3 you spend count.
+- Long Scenes run dry. At 7 Rounds it's nearly all of them. **Claude:** they could use a refill partway through.
+
+## Skills and suits
+
+| Suit | Group | Skills |
+|---|---|---|
+| Clubs | Strong | Strength, Agility, Grit, Daring |
+| Hearts | Social | Persuasion, Charm, Presence, Intuition |
+| Diamonds | Subtle | Stealth, Cunning, Tinkering, Trickery |
+| Spades | Smart | Lore, Magic, Survival, Profession |
+
+2020 and 2021 have 16 Skills and no suits. 2022 gives each group of four a suit, drops Martial Arts and adds Acuity.
+
+**Settled**
+
+- **There's no Skill for fighting.** A fighter type uses Agility or Strength or cunning or something to get it done.
+- **Subtle is Diamonds and Smart is Spades,** the other way around from 2022. The 2022 notes describe Spades as "curious, logical, disciplined", which is Smart.
+- **Daring replaces Acuity,** which was a thinking Skill in the suit of energy and passion. Outwitting someone moves to Cunning, and reading them is Intuition. Nearly anything an adventurer does is daring, so it only counts when hesitating is what would make you fail.
+
+**Penciled in**
+
+- **Scheming is now Cunning,** and picks up quick wits.
+- **Etiquette is now Charm.** Knowing which fork to use is narrow for one of 16. Charm makes someone like you, and Persuasion changes their mind even if they can't stand you.
+- **Misdirection is now Trickery.** It was too close to Stealth. With Stealth they don't notice you, and with Trickery they notice the wrong thing. Sleight of hand only counts as Trickery.
+- **Academics is now Lore, and Arcana is now Magic,** so the names say what they do. Knowing about magic is part of Magic.
+- **Presence also covers performing, and Intuition also covers noticing things.** Nothing did after 2022 dropped Charisma.
+
+**Open**
+
+- How to make a fighter feel well-defined without a fighting Skill. See [Techniques and items](#techniques-and-items).
+- Climbing and jumping are in both Strength and Agility. That's fine if overlap is the point.
+
+## How well a Round went
+
+2020 and 2021 only have succeed, fail and Excel. 2022 builds it on runs of cards in a shared Card Pool.
+
+**Settled**
+
+- Succeed, fail or Excel, and nothing else to work out. The Card Pool is gone.
+
+**Trying out**
+
+- 1 Headway for a success and 2 for Excelling, with 6 for a normal Scene.
+
+## Aspects
+
+The 2020 draft sorts them into Expression and Purpose, positive and negative. The 16 written ones are nearly the same in 2021 and 2022.
+
+**Settled**
+
+- **You Call an Aspect out loud** and explain how it fits, like in 2020.
+- **Each one has an example that counts and one that doesn't,** so the GM and the player are on the same page.
+- **Steady or Windfall.** Steady gains 1 Agency, up to X times per Scene. Windfall gains X Agency, once per Scene.
+- **The GM helps you choose.** If an Aspect has you pick something, the GM works with you to make sure it's going to be relevant enough to the game.
+
+**Trying out**
+
+- The GM can say no to a Call, and close ones go to the player.
+- Calling an Aspect never uses up your turn, and one action can set off several at once.
+- Aspects cap at Level 3 and not 5, so people don't put all their eggs in one basket. A Level 5 Windfall would also be 5 Agency at once.
+
+**Open**
+
+- Which of the [new ideas](../rulebook/aspect-ideas.md) to add. The negative side of the 2020 grid is the thinnest.
+- Should each Aspect only work once per Round?
+
+### The 16 originals, one at a time
+
+| | Aspect | Decision | Why |
+|---|---|---|---|
+| 1 | Catchphrase | Keep | It's the model for the rest. |
+| 2 | Jokester | Keep, and it also counts if somebody gets irritated by your comedy | It fleshes out what "serious" means. |
+| 3 | Flourish | Keep | A little under the target, and it never costs you anything. |
+| 4 | Gambler | Windfall | One big bet should get one big payoff. Taking Bad Luck for the risk was tried, and it made Gambler lose Agency. |
+| 5 | Rage | Keep | You can do it on a throwaway Support: spike your action, embarrass everyone, get the Agency. That's a fine trade. |
+| 6 | Vice | Keep, at 1 Agency | It's Rage with a different flavor. It used to need Catching Your Breath, which is only a backup plan now. |
+| 7 | Distaste | Windfall, and the GM helps pick it | You can't control when it shows up, so it should pay off when it does. |
+| 8 | Perfectionist | Windfall, for two successes in a row | A whole Scene without failing was about 1 in 10, and the best way to get it was to not do anything. |
+| 9 | Higher Purpose | Keep, and it can pay for the Spotlight you Call it on | Stepping up with an empty hand because it matters to you is a great moment. |
+| 10 | Bravado | Not yet | **Claude:** it only comes up in a third of Scenes. It could need a success and not an Excel. |
+| 11 | Heroism | Not yet | **Claude:** too rare, and it needs an easier trigger. |
+| 12 | Cynicism | Trying out: it pays when you say the plan won't work, Support it anyway, and it fails | The old one needed two Spotlights. Paying for a lost bid would be easy to fake, and this is up to the cards. You can't really Support badly on purpose, so there's no rule against it. |
+| 13 | Inquisitive | Not yet | **Claude:** Windfall, since it waits on a moment. |
+| 14 | Kind Heart | Not yet | **Claude:** Windfall, for the same reason. |
+| 15 | Dedication | Not yet | **Claude:** only count it when you'd rather do something else. It pays for almost any Support right now. |
+| 16 | Survivor | Not yet | It needs the Wound rules. Half of it pays at the start of the next Scene for now, because it used to pay right before you'd lose it. |
+
+The numbers for each one are in the [Aspects table](../rulebook/aspects.csv).
+
+### Whose turn does it take?
+
+| Takes your action | Overlaps with any action | Passive |
+|---|---|---|
+| Bravado, Dedication, Gambler, Heroism, Higher Purpose, Inquisitive, Kind Heart | Catchphrase, Cynicism, Distaste, Flourish, Jokester, Perfectionist, Rage, Vice | Survivor |
+
+## How to word things
+
+- Each card in your hand is 1 Agency. You **gain Agency** by drawing and **spend Agency** by discarding.
+- Only say **card** when it matters which one it is, like matching a suit or replacing a flip.
+- Every Aspect goes in the same order:
+  1. *Call this when* [what happens].
+  2. *Gain 1 Agency, up to X times per Scene.* or *Gain X Agency, once per Scene.*
+  3. What you choose, if anything.
+  4. Any details, then one that counts and one that doesn't.
+
+## Stamina, Willpower, Wounds, and Death or Glory!
+
+Not started.
+
+- This is the same in every version: 7 of each, with a Wound for every 3 you're missing.
+- Death or Glory! is in 2020 and 2021, and in the 2022 design notes. It never made it into the 2022 rulebook.
+
+## Quests and Experience
+
+Not started.
+
+- Personal Quests come from flipping a card, and the chart that says which card gets you which Quest was never finished. The 2020 draft does group them by suit. The 2022 rulebook doesn't have Quests.
+- One Quest can't happen with a single Spotlight: Looks Like It's Time to Pull My Weight, which is the Quest version of Cynicism.
+- Wait 'Til the Others Get a Load of This! still works, but it gets harder. If only one friend Supports the Spotlight, everyone else has to sit the Round out.
+
+## Techniques and items
+
+Not started.
+
+- The lists in 2021 and 2022 are mostly the same.
+- The site has an unfinished example of a Round with two Spotlights, which we can skip.
+- The 2020 draft and the 2022 design notes both end with a pile of goblin Techniques (Scatapult, Chow Pals, Caster's Crater) that use different Skills and look like they're from another game.
+
+**Open: what makes a fighter?**
+
+**Claude:** your Skill says how you fight, and your Techniques say that you're a fighter. All of these are already on the 2021 and 2022 lists:
+
+- A bruiser uses Strength, with Skin of Stone, Bones of Iron (one Technique, Level 4).
+- A duelist uses Agility, with Weapon Master (Level 5) or Lightning Reflexes (Level 4).
+- A dirty fighter uses Cunning, with Lethal Repertoire (Level 2).
+
+Things to watch for:
+
+- Strength could turn into the answer to every fight.
+- A strong character has the same numbers as a trained fighter, so a fighter should probably start with at least one Technique.
+- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 4 more for Tough It Out, which it requires. A cheaper fighting Technique or two would help.
+
+## Names
+
+| What it is | Now | Also used |
+|---|---|---|
+| The resource | Agency, settled | Spirit, Anima, Cards |
+| Whoever's running the game | GM, as a placeholder | Story Master, Talespinner (TS), Narrator |
+| Small things you do on the side | Nothing yet | Extra actions, Free actions |
+| What a character can do that others can't | Techniques, until there's a better name | **Claude:** Knacks, Talents, Shticks, Specialties, Claims to Fame |
+
+Some of the names on the 2021 site have to go, and we haven't listed which ones yet.
+
+## Tried and dropped
+
+These got a real look. That doesn't mean they can never come back.
+
+- **Runs and the Card Pool** (2022). Everyone added cards to a pool, and the longest run of values decided how well the Round went. They'd mostly happen by chance, and the suits are already the random bonus. Building runs on purpose is in the [backlog](backlog.md) as an ability.
+- **Spending a card on someone else's flip.** The Spotlight almost never failed, because somebody usually had a high enough card. Also in the backlog as an ability.
+- **Starting each Scene with 4.** It ran dry less, but Aspects are supposed to do that job.
+- **Giving the winner's bid to the player they outbid.** The bid is supposed to be your own commitment, so it goes into your own flip.
+- **More than one Spotlight in a Round** (2020 and 2021).
+- **A fighting Skill** (Martial Arts, 2020 and 2021).
+- **Gambler taking Bad Luck for the risk.** You paid for every try and only got something when it worked.
+- **Cynicism paying when you lose a bid.** People would bid just to lose.
+- **Vice paying 2.** Bad Luck costs very little on a throwaway Support, so 2 would be way over the target.

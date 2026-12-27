@@ -21,4 +21,4 @@ Should everyone in the party be removed from the Scene, usually for losing all o
 
 ## Where these rules came from
 
-The results and the ending of a Scene are from the 2021 site, with the wording mostly copied. The 2022 Card Pool and its runs are cut, and the [backlog](backlog.md) has what's left of them. Putting numbers on Headway is new. The site calls it progress, but Quests already use that word.
+The results and the ending of a Scene are from the 2021 site, with the wording mostly copied. The 2022 Card Pool and its runs are cut, and the [backlog](../design/backlog.md) has what's left of them. Putting numbers on Headway is new. The site calls it progress, but Quests already use that word.

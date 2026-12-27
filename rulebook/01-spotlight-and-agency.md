@@ -24,7 +24,7 @@ While the Spotlight has a key role in moving the story forward, everyone is impo
 
 ## Spotlight
 
-An action that directly moves the story forward in a direction of your choosing, pushing to accomplish an objective in a particular way. To Spotlight, a character must spend 3 Agency. The result of the Spotlight action is the one that determines how much a party accomplishes each Round, and what consequences there might be for the party.
+An action that directly moves the story forward in a direction of your choosing, pushing to accomplish an objective in a particular way. To Spotlight, a character must spend 3 Agency. If an Aspect gives you Agency for declaring the Spotlight, like Higher Purpose does, you gain it first and can use it to pay. The result of the Spotlight action is the one that determines how much a party accomplishes each Round, and what consequences there might be for the party.
 
 Spotlight actions must directly explain how the character accomplishes their stated goals for the Scene.
 

@@ -137,6 +137,8 @@ Call this when you declare a Spotlight Action that directly supports your higher
 
 When you choose this Aspect, describe your higher purpose - this can be a code of honor, a driving goal for your life, or anything similar that guides your life in a substantial way. 'Directly' means you can explain it in one sentence, without the word "eventually".
 
+You gain this immediately, and can use it for this Spotlight action. Yes, that means you can step up with an empty hand if it matters to you enough.
+
 - *Counts:* you swore to end the Five Eye Priesthood, and you're kicking in the door to their temple.
 - *Doesn't count:* you're haggling over rope, which you might someday use in a temple.
 
