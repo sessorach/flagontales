@@ -16,6 +16,8 @@ For Aspects where you choose something for them - a habit or catchphrase, for ex
 
 When an Aspect becomes relevant, you can **Call** that Aspect and explain how your character plays to it. Say it out loud when it happens, so everyone knows, then gain your Agency.
 
+Calling an Aspect never uses up your turn, and one action can set off several Aspects at once. *(Trying out.)*
+
 The GM can say no if it really doesn't fit. If it's close, you get the Agency. This is a story you're all telling together, so don't spend longer arguing about 1 Agency than it would take to draw the card.
 
 Feel free to take some creative liberties with incorporating them, but in general you should mix up your ideas; certainly, at least, not using the same explanation more than once a Scene. Do not, for example, put 3 Levels in "Afraid of Spiders" and spend every Round doing things because you think spiders might be there.

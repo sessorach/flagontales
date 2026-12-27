@@ -12,6 +12,8 @@ How the numbers work, for a 5-Round Scene:
 - Cost per Use is in Agency. Bad Luck costs up to 1 when you Spotlight, since burning 1 cancels it.
   You'll mostly take it while Supporting, where it costs about 0.25: it takes a Support from succeeding
   about 55% of the time to 30%, and a successful Support is worth one Good Luck to the Spotlight.
+- Takes a Turn? says what it does to your turn: "Takes your action" means the action has to be about it,
+  "Overlaps" goes along with any action, and "Passive" happens without you doing anything.
 - The Suggested columns try out a different type or trigger rate. They leave out any cost, and they're
   blank for Aspects that would stay as they are.
 - Aspects cap at Level 3 for now. Levels 4 and 5 are there to compare.
@@ -30,11 +32,11 @@ ROUNDS = 5
 TARGET_PER_LEVEL = 0.8
 
 TEXT = ["Call This When", "Payoff", "Details", "Counts", "Doesn't Count", "Suggested Change"]
-INPUTS = ["Style", "Outlook", "Works When", "Controlled By", "Payout Type", "Times per Scene",
+INPUTS = ["Style", "Outlook", "Works When", "Controlled By", "Takes a Turn?", "Payout Type", "Times per Scene",
           "Cost per Use", "Flat Bonus", "Suggested Type", "Suggested Times per Scene"]
 NET = [f"Net Agency L{n}" for n in range(1, 6)]
-HEADER = ["ID", "Name", *INPUTS[:4], *TEXT, *INPUTS[4:8], *NET, "Target L3", "L3 vs Target", "Balance",
-          *INPUTS[8:], "Suggested Net Agency L3", "Decision", "Notes"]
+HEADER = ["ID", "Name", *INPUTS[:5], *TEXT, *INPUTS[5:9], *NET, "Target L3", "L3 vs Target", "Balance",
+          *INPUTS[9:], "Suggested Net Agency L3", "Decision", "Notes"]
 
 
 def expected_uses(times, level):

@@ -189,7 +189,7 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 - The GM can say no to a Call, and close ones go to the player.
 - Aspects cap at Level 3 and not 5, so people spread their Levels out over a few Aspects.
 - Cynicism pays when you say the plan won't work, Support it anyway, and it fails. Paying for a lost bid would have been easy to fake, and this is up to the cards. It's also the first Aspect that softens a failure.
-- **Claude:** Vice works any time you indulge, and it has to get in your way.
+- **Claude:** Calling an Aspect never uses up your turn, and one action can set off several at once.
 - **Claude:** Perfectionist, and half of Survivor, pay you at the start of the next Scene. They used to pay at the end, right before you'd lose the cards.
 
 ### Open
@@ -218,6 +218,14 @@ It's fine if some of them are swingy. The table has the average for each one, an
 | Catchphrase, Dedication, Distaste, Flourish, Inquisitive, Jokester, Kind Heart, Rage, Survivor, Vice | Bravado, Cynicism, Gambler, Heroism, Higher Purpose, Perfectionist |
 
 We're going through all 16 one at a time, and the chapter changes as each one gets decided. The Decision column in the table keeps track.
+
+A Scene is only about 5 Rounds, so players can run out of turns to Call their Aspects. Some should happen passively, or overlap easily with whatever else you're doing. The Takes a Turn? column sorts them:
+
+| Takes your action | Overlaps with any action | Passive |
+|---|---|---|
+| Bravado, Dedication, Gambler, Heroism, Higher Purpose, Inquisitive, Kind Heart | Catchphrase, Cynicism, Distaste, Flourish, Jokester, Rage, Vice | Perfectionist, Survivor |
+
+It's also fine if a couple of them are the same rule with a different flavor, like Rage and Vice.
 
 **How to word things** (settled 2026-12-27): each card in your hand is 1 Agency. You gain Agency by drawing and spend it by discarding, and the rules only say "card" when it matters which one it is. Aspects all go in the same order:
 
