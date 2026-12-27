@@ -9,7 +9,9 @@ changing either one:
 How the numbers work, for a 5-Round Scene:
 - Steady pays 1 Agency per trigger, up to X times per Scene. Each Round has an equal chance to trigger it.
 - Windfall pays X Agency once per Scene. Times per Scene is the chance that it triggers at all.
-- Cost per Use is in Agency. Burning 1 cancels one Bad Luck, so a Bad Luck costs 1.
+- Cost per Use is in Agency. Bad Luck costs up to 1 when you Spotlight, since burning 1 cancels it.
+  You'll mostly take it while Supporting, where it costs about 0.25: it takes a Support from succeeding
+  about 55% of the time to 30%, and a successful Support is worth one Good Luck to the Spotlight.
 - The Suggested columns try out a different type or trigger rate. They leave out any cost, and they're
   blank for Aspects that would stay as they are.
 - Aspects cap at Level 3 for now. Levels 4 and 5 are there to compare.
