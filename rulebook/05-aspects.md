@@ -89,11 +89,11 @@ When you choose this Aspect, describe what you find distasteful. This can be a s
 - *Counts:* you can't stand nobles, and you tell the Duke what you think of the wallpaper.
 - *Doesn't count:* you complain about nobles in a cave, to your friends, who have heard it.
 
-### The Jokester
+### Jokester
 
 Call this when you make a silly joke or comment in a serious situation. Draw a card, up to X times per Scene.
 
-It's serious if somebody there would really rather you didn't.
+It's serious if somebody there would really rather you didn't, or at least gets rather irritated by your comedy.
 
 - *Counts:* a pun at the funeral.
 - *Doesn't count:* a pun at the bar.
