@@ -82,7 +82,7 @@ When you Excel at a Spotlight Action to defeat someone, you draw X cards. Can be
 
 For this, defeating someone can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them.
 
-### Cynicism
+### Cynicism *(needs a new trigger)*
 
 When you declare a Spotlight action in a Round when someone else in the party is also Spotlighting, you draw X cards. Can be used once per Scene.
 
@@ -111,4 +111,5 @@ If you end a Scene without gaining a Wound, draw 1 extra card at the start of th
 ## What changed
 
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
+- **Cynicism** can't happen anymore, since only one character Spotlights each Round. The text above is the old version.
 - **Perfectionist** paid at the end of a Scene, and you'd discard those cards at the start of the next one. The same goes for half of **Survivor**.

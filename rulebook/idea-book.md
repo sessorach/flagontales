@@ -64,6 +64,7 @@ Real tables talk to each other and plan ahead, so treat these as a comparison be
 ### Settled
 
 - Aspects are the main way to get Agency back. (2026-12-27)
+- Only one character Spotlights each Round. The 2022 rulebook says this too. The site allowed more than one, and the 2020 draft goes back and forth.
 - Supporting is the default action. It doesn't pay by itself, but your Aspects can pay you while you do it.
 - Catching Your Breath gets you 1 Agency, and it's the backup plan for when the party runs dry.
 
@@ -186,6 +187,7 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 ### Open
 
+- Cynicism needs a new trigger. It paid for Spotlighting in the same Round as someone else.
 - Dedication pays for following someone else's plan without changing anything, and that's what most Supporting is. It could turn into a free card every Round, which is a lot like paying people for Supporting. **Claude:** only count it when you'd rather do something else, and say so.
 
 ## 6. Stamina, Willpower, Wounds, and Death or Glory!
@@ -197,10 +199,13 @@ Replacing is a lot stronger than Burning, card for card. With 5 ranks against Di
 
 - Personal Quests come from flipping a card, and the chart that says which card gets you which Quest was never finished. The 2020 draft does group them by suit.
 - The 2022 rulebook doesn't have Quests.
+- One Quest can't happen with a single Spotlight: Looks Like It's Time to Pull My Weight, which is the Quest version of Cynicism.
+- Wait 'Til the Others Get a Load of This! still works, but it gets harder. If only one friend Supports the Spotlight, everyone else has to sit the Round out.
 
 ## 8. Techniques and items
 
 - The lists in 2021 and 2022 are mostly the same.
+- None of the Techniques need two people Spotlighting at once. The site has an unfinished example of a Round with two Spotlights, which we can skip.
 - The 2020 draft and the 2022 design notes both end with a pile of goblin Techniques (Scatapult, Chow Pals, Caster's Crater) that use different Skills and look like they're from another game.
 
 ### Open: what makes a fighter?

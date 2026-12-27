@@ -6,9 +6,9 @@ In most tabletop games you're supposed to share the spotlight, and it's mostly u
 
 ## What's in a Round?
 
-Each Round, the party works together to achieve their goals. One or more characters act directly to do this, while the rest of the party helps out in other ways to make it happen. This requires a bit of coordination, but allows parties to defy the odds and accomplish staggering feats!
+Each Round, the party works together to achieve their goals. One character acts directly to do this, while the rest of the party helps out in other ways to make it happen. This requires a bit of coordination, but allows parties to defy the odds and accomplish staggering feats!
 
-First, the party decides who is **Spotlighting**. Multiple characters may Spotlight, but at least one has to each round or else the party can't make any progress. Spotlighting characters describe their plan, and other characters can **Support** these to help them succeed. Characters take turns Spotlighting, allowing the party to take full advantage of everyone's strengths.
+First, the party decides one character to be the **Spotlight**, and the other characters **Support** them. The Spotlight describes their plan and is the focus of the action that Round, and the other characters offer their aid. Only one character can Spotlight each Round, and somebody has to or else the party can't make any progress. Characters take turns Spotlighting, allowing the party to take full advantage of everyone's strengths.
 
 While the Spotlight has a key role in moving the story forward, everyone is important in making sure the party succeeds. This model doesn't restrict what actions you're allowed to take, but instead gives an understanding of how they impact the world around you.
 
@@ -16,17 +16,17 @@ When a handful of Rounds take place, and determine whether the party succeeds or
 
 ## Spotlight
 
-An action that directly moves the story forward in a direction of your choosing, pushing to accomplish an objective in a particular way. To Spotlight, a character must spend 3 Agency. The results of Spotlight actions are the ones that determine how much a party accomplishes each Round, and what consequences there might be for the party.
+An action that directly moves the story forward in a direction of your choosing, pushing to accomplish an objective in a particular way. To Spotlight, a character must spend 3 Agency. The result of the Spotlight action is the one that determines how much a party accomplishes each Round, and what consequences there might be for the party.
 
 Spotlight actions must directly explain how the character accomplishes their stated goals for the Scene.
 
 ## Support
 
-An action that assists a Spotlighting character. This is what you'll be doing in most Rounds, basically any time you're not Spotlighting. The results of Support actions give Spotlighting characters Good Luck on their actions this round if successful, or Good Luck twice if the Support action Excels. Supporting costs no Agency, and depending on your Aspects you can gain some while you do it.
+An action that assists the Spotlight. This is what you'll be doing in most Rounds, basically any time you're not Spotlighting. The results of Support actions give the Spotlight Good Luck on their action this round if successful, or Good Luck twice if the Support action Excels. Supporting costs no Agency, and depending on your Aspects you can gain some while you do it.
 
 Support actions must explain how they help the Spotlight action, but a wider range of Skills and tactics can be applicable. Where a certain Spotlight action might only be able to use one or two Skills, perhaps several different ones might have ways of explaining how they could Support that action.
 
-Support actions are resolved first, then Spotlight actions.
+Support actions are resolved first, then the Spotlight action.
 
 ## Cards and Flips
 
@@ -83,7 +83,7 @@ From the 2020 draft: Agency becoming 3 at the start of each Scene, 3 to Spotligh
 
 Borrowed from the 2021 site, because the 2020 draft didn't say: what a successful Support does, what happens when nobody can Spotlight, and Catching Your Breath being worth 1. The 2020 draft mentions Catching Your Breath, in the Vice Aspect, and never explains it.
 
-Settled since then: Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry.
+Settled since then: only one character Spotlights each Round, Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry.
 
 From the 2022 rulebook: meeting the Difficulty exactly counts as a success. The site says it both ways.
 

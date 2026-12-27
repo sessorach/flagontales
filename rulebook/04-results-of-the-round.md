@@ -2,9 +2,9 @@
 
 *Draft 1. The parts marked "trying out" aren't settled.*
 
-Depending on the results of each Spotlight action, the party may make progress towards their goal for the Scene. Excelling will grant extra progress, mitigate some of the consequences for the party, or something similar. If nobody succeeds on a Spotlight action in a Round, the results are worse.
+Depending on the result of the Spotlight action, the party may make progress towards their goal for the Scene. Excelling will grant extra progress, mitigate some of the consequences for the party, or something similar. If the Spotlight doesn't succeed, the results are worse.
 
-Regardless of outcome, there is always some expenditure of effort. This usually takes the form of Stamina or Willpower loss, often for the Spotlighting character. However, it's usually more manageable the better your results. *(How much gets worked out along with Stamina and Willpower.)*
+Regardless of outcome, there is always some expenditure of effort. This usually takes the form of Stamina or Willpower loss, often for the Spotlight. However, it's usually more manageable the better your results. *(How much gets worked out along with Stamina and Willpower.)*
 
 ## Headway *(trying out)*
 
