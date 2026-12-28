@@ -12,7 +12,7 @@ One entry per day, newest first. `git log` has the details.
 
 ### 2026-12-28 - Easier hero moments
 
-Opened up Bravado and Heroism so they'll come up in most Scenes, and sorted the Aspects into everyday flavor and big highlights. That's 11 of the 16 original Aspects done.
+Opened up Bravado and Heroism so they'll come up in most Scenes, and sorted the Aspects into everyday flavor and big highlights. Cynicism now pays for grumbling and helping anyway, which makes 12 of the 16 original Aspects done.
 
 ### 2026-12-27 - Starting the rebuild
 

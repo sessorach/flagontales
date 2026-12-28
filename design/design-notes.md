@@ -196,7 +196,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 | 9 | Higher Purpose | Keep, and it can pay for the Spotlight you Call it on | Stepping up with an empty hand because it matters to you is a great moment. |
 | 10 | Bravado | It takes a success, not an Excel, and proving someone wrong counts (2026-12-28) | It only works when you Spotlight, so the condition should be more open. |
 | 11 | Heroism | It's for getting someone else out of trouble (2026-12-28) | Waiting for a failed Spotlight made it rare, since they only fail about 1 time in 8. The GM can usually arrange for somebody to need saving. |
-| 12 | Cynicism | Trying out: it pays when you say the plan won't work, Support it anyway, and it fails | The old one needed two Spotlights. Paying for a lost bid would be easy to fake, and this is up to the cards. You can't really Support badly on purpose, so there's no rule against it. |
+| 12 | Cynicism | Steady, for pointing out what's wrong with the plan and Supporting it anyway (2026-12-28) | The old one needed two Spotlights. This one's up to you, and it gives people something to do while they Support. |
 | 13 | Inquisitive | Not yet | **Claude:** Windfall, since it waits on a moment. |
 | 14 | Kind Heart | Not yet | **Claude:** Windfall, for the same reason. |
 | 15 | Dedication | Not yet | **Claude:** only count it when you'd rather do something else. It pays for almost any Support right now. |
@@ -210,8 +210,8 @@ The names and the sorting are **Claude's** first pass. The Role column in the ta
 
 | | Any Round | Support only | Spotlight only |
 |---|---|---|---|
-| **Flavor** | Catchphrase, Dedication, Distaste, Flourish, Jokester, Rage, Survivor, Vice | | |
-| **Highlight** | Gambler, Inquisitive, Kind Heart, Perfectionist | Cynicism | Bravado, Heroism, Higher Purpose |
+| **Flavor** | Catchphrase, Dedication, Distaste, Flourish, Jokester, Rage, Survivor, Vice | Cynicism | |
+| **Highlight** | Gambler, Inquisitive, Kind Heart, Perfectionist | | Bravado, Heroism, Higher Purpose |
 
 - Distaste is the odd one out. It reads like flavor and pays like a highlight.
 - Survivor goes off when somebody else gets hurt, so it doesn't matter what you're doing.
@@ -293,4 +293,5 @@ These got a real look. That doesn't mean they can never come back.
 - **A fighting Skill** (Martial Arts, 2020 and 2021).
 - **Gambler taking Bad Luck for the risk.** You paid for every try and only got something when it worked.
 - **Cynicism paying when you lose a bid.** People would bid just to lose.
+- **Cynicism paying when a plan you doubted fails.** The Spotlight hardly ever fails, and it had you hoping your friends would.
 - **Vice paying 2.** Bad Luck costs very little on a throwaway Support, so 2 would be way over the target.

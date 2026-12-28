@@ -160,18 +160,22 @@ You gain this immediately, before the action is resolved, and it can be used for
 - *Counts:* Browndog's flexing didn't work and now the guards have her, so you swoop in.
 - *Doesn't count:* you're the one in trouble.
 
-## How the Scene goes
+## Support
 
-These depend on how things turn out for you and the party.
+This only works when you Support.
 
 ### Cynicism
 
-Call this when you said the Spotlight's plan wouldn't work, Supported it anyway, and it failed. Gain X Agency, once per Scene.
+Call this when you point out what's wrong with the plan, then Support it anyway. Gain 1 Agency, up to X times per Scene.
 
-You have to say it before the Spotlight flips. Say "I told you so" afterwards if you want to, and you probably do.
+Be specific about how it's going to go wrong. If it does, say "I told you so", and you probably will.
 
-- *Counts:* you tell everyone the disguise won't fool anybody, put on the fake mustache, and it doesn't.
-- *Doesn't count:* it fails, and you mention that you'd had a feeling.
+- *Counts:* you explain that the disguise won't fool anybody, while putting on the fake mustache.
+- *Doesn't count:* you say "this is a bad idea" and leave it at that.
+
+## How the Scene goes
+
+This depends on how things turn out for you and the party.
 
 ### Survivor
 
@@ -186,7 +190,7 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 - **Gambler** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Distaste** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
-- **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now.
+- **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now. It's for grumbling and helping anyway.
 - **Heroism** used to wait for a Spotlight action to fail in the Round before. Now somebody just has to need saving.
 - **Perfectionist** paid for a whole Scene without failing, which almost never happens. Now it's two successes in a row.
 - Half of **Survivor** paid at the end of a Scene, and you'd lose that Agency at the start of the next one.
