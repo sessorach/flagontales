@@ -144,21 +144,21 @@ You gain this immediately, and can use it for this Spotlight action. Yes, that m
 
 ### Bravado
 
-Call this when you succeed at a Spotlight action to defeat someone. Gain X Agency, once per Scene.
+Call this when you succeed at a Spotlight action to show someone up, or to prove someone wrong about you. Gain X Agency, once per Scene.
 
-For this, defeating someone can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them. Say who you're beating before you flip. They don't have to know it's a contest.
+For this, showing someone up can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them. Say who it's for before you flip. They don't have to know it's a contest.
 
-- *Counts:* you out-drink the sailor who said you couldn't.
+- *Counts:* you out-drink the sailor who said you couldn't, or the guard says nobody's ever climbed that wall, so you climb it.
 - *Doesn't count:* you beat a door.
 
 ### Heroism
 
-Call this when you declare a Spotlight action in a round right after one where someone in the party failed a Spotlight action. Gain X Agency, once per Scene.
+Call this when you declare a Spotlight action to get someone else out of trouble. Gain X Agency, once per Scene.
 
 You gain this immediately, before the action is resolved, and it can be used for your Spotlight action.
 
-- *Counts:* Browndog's flexing didn't work, so now you're stepping in.
-- *Doesn't count:* you're the one who failed last Round, and you'd like another go.
+- *Counts:* Browndog's flexing didn't work and now the guards have her, so you swoop in.
+- *Doesn't count:* you're the one in trouble.
 
 ## How the Scene goes
 
@@ -182,11 +182,11 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 ## What changed
 
 - **Calling** is from the 2020 draft. Letting the GM say no, giving close calls to the player, and agreeing on examples up front are new.
-- **Bravado** only needs a success. It used to need you to Excel.
+- **Bravado** used to need you to Excel, and to defeat someone. Now a success is enough, and so is proving someone wrong.
 - **Gambler** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Distaste** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now.
-- **Heroism** has to be for somebody else's failure. The old text could be read either way.
+- **Heroism** used to wait for a Spotlight action to fail in the Round before. Now somebody just has to need saving.
 - **Perfectionist** paid for a whole Scene without failing, which almost never happens. Now it's two successes in a row.
 - Half of **Survivor** paid at the end of a Scene, and you'd lose that Agency at the start of the next one.

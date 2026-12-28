@@ -39,20 +39,21 @@ What everything else gets checked against.
 
 ### Aspects
 
-9. **Aspects are how you get Agency back.** Everything else is a backup plan.
-10. **Every Aspect should trigger in most Scenes.** Otherwise some characters hardly get any Agency. If one's too rare, make the trigger easier before making it pay more.
-11. **Reliable ones are Steady, exacting ones are Windfalls.** If you can lean into it constantly, it pays 1 at a time. If you have to wait for the moment, it pays all at once.
-12. **Flavor or highlight.** Some Aspects are a steady trickle that colors everything you do. They should be easy to fulfill, and work while you Support or without you doing anything. They don't have to be who the character is: somebody who always smokes dramatically isn't primarily a smoker. Others are the big moment you look for every Scene, like swooping in to save somebody. Those are usually Windfalls, and often Spotlight only. **If an Aspect only works when you Spotlight, keep its condition a little more open,** because you don't get many chances.
-13. **Balance around the average.** Swingy is fine.
-14. **Same rule, different flavor is fine.** Rage and Vice are nearly the same thing, and they're still different characters.
-15. **Mind the turns.** A Scene is only about 5 Rounds of checks. Some Aspects should happen passively, or overlap easily with whatever else you're doing.
-16. **Catchphrase is the gold standard.** You can tell when it fits, it's mostly up to you, and you have to keep leaning into it.
+9. **Aspects reward you for playing your character.** They make it a natural part of the game, and give you something to look for. Don't gatekeep them. Define each one cleanly enough that doing it feels like a choice and an accomplishment, and no stricter than that.
+10. **Aspects are how you get Agency back.** Everything else is a backup plan.
+11. **Every Aspect should trigger in most Scenes.** Otherwise some characters hardly get any Agency. If one's too rare, make the trigger easier before making it pay more.
+12. **Reliable ones are Steady, exacting ones are Windfalls.** If you can lean into it constantly, it pays 1 at a time. If you have to wait for the moment, it pays all at once.
+13. **Flavor or highlight.** Some Aspects are a steady trickle that colors everything you do. They should be easy to fulfill, and work while you Support or without you doing anything. They don't have to be who the character is: somebody who always smokes dramatically isn't primarily a smoker. Others are the big moment you look for every Scene, like swooping in to save somebody. Those are usually Windfalls, and often Spotlight only. **If an Aspect only works when you Spotlight, keep its condition a little more open,** because you don't get many chances.
+14. **Balance around the average.** Swingy is fine.
+15. **Same rule, different flavor is fine.** Rage and Vice are nearly the same thing, and they're still different characters.
+16. **Mind the turns.** A Scene is only about 5 Rounds of checks. Some Aspects should happen passively, or overlap easily with whatever else you're doing.
+17. **Catchphrase is the gold standard.** You can tell when it fits, it's mostly up to you, and you have to keep leaning into it.
 
 ### Writing it down
 
-17. **Copy the old wording when in doubt.** Only rewrite something when it helps in some way.
-18. **Say things one way.** The wording rules are [below](#how-to-word-things).
-19. **The archive stays as it was.** New rules go in new documents.
+18. **Copy the old wording when in doubt.** Only rewrite something when it helps in some way.
+19. **Say things one way.** The wording rules are [below](#how-to-word-things).
+20. **The archive stays as it was.** New rules go in new documents.
 
 ## Where we are
 
@@ -193,8 +194,8 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 | 7 | Distaste | Windfall, and the GM helps pick it | You can't control when it shows up, so it should pay off when it does. |
 | 8 | Perfectionist | Windfall, for two successes in a row | A whole Scene without failing was about 1 in 10, and the best way to get it was to not do anything. |
 | 9 | Higher Purpose | Keep, and it can pay for the Spotlight you Call it on | Stepping up with an empty hand because it matters to you is a great moment. |
-| 10 | Bravado | It takes a success, not an Excel (2026-12-28) | Needing an Excel made it too rare. Make the trigger easier before making it pay more. |
-| 11 | Heroism | Not yet | **Claude:** too rare, and it needs an easier trigger. |
+| 10 | Bravado | It takes a success, not an Excel, and proving someone wrong counts (2026-12-28) | It only works when you Spotlight, so the condition should be more open. |
+| 11 | Heroism | It's for getting someone else out of trouble (2026-12-28) | Waiting for a failed Spotlight made it rare, since they only fail about 1 time in 8. The GM can usually arrange for somebody to need saving. |
 | 12 | Cynicism | Trying out: it pays when you say the plan won't work, Support it anyway, and it fails | The old one needed two Spotlights. Paying for a lost bid would be easy to fake, and this is up to the cards. You can't really Support badly on purpose, so there's no rule against it. |
 | 13 | Inquisitive | Not yet | **Claude:** Windfall, since it waits on a moment. |
 | 14 | Kind Heart | Not yet | **Claude:** Windfall, for the same reason. |
@@ -214,7 +215,7 @@ The names and the sorting are **Claude's** first pass. The Role column in the ta
 
 - Distaste is the odd one out. It reads like flavor and pays like a highlight.
 - Survivor goes off when somebody else gets hurt, so it doesn't matter what you're doing.
-- Bravado and Heroism are the two that need opening up. Higher Purpose already comes up enough.
+- A character only leads about once per Scene. A Spotlight-only Aspect has to fit most of the times you lead, or it won't come up in most Scenes.
 
 ### Whose turn does it take?
 

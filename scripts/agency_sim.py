@@ -32,6 +32,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
     rng = random.Random(seed)
     dry_scenes = led = successes = extra = gained = 0
     headway_per_scene = []
+    leads_per_character = []
 
     for _ in range(scenes):
         deck, discard = DECK[:], []
@@ -69,6 +70,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
 
         hands = [[draw() for _ in range(start)] for _ in range(party)]
         used = [0] * party
+        leads = [0] * party
         dry = False
         headway = 0
         for _ in range(rounds):
@@ -112,17 +114,20 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
             discard.extend(paid)
             total = flip(lead, ranks + matches, good_luck)
             led += 1
+            leads[lead] += 1
             successes += total >= difficulty
             headway += (total >= difficulty) + (total >= difficulty + EXCEL)
         dry_scenes += dry
         gained += sum(used) / party
         headway_per_scene.append(headway)
+        leads_per_character.extend(leads)
 
     return {
         "dry": dry_scenes / scenes,
         "success": successes / led,
         "extra": extra / scenes,
         "gained": gained / scenes,
+        "leads": {n: leads_per_character.count(n) / len(leads_per_character) for n in range(rounds + 1)},
         "headway": {goal: sum(h >= goal for h in headway_per_scene) / scenes for goal in (5, 6, 7, 8)},
     }
 
@@ -132,6 +137,17 @@ def show(label, **options):
     goals = " ".join(f"{goal}:{share:.0%}" for goal, share in s["headway"].items())
     print(f"{label:42} dry {s['dry']:4.0%}  Spotlight succeeds {s['success']:4.0%}  "
           f"extra spent {s['extra']:4.1f}  gained each {s['gained']:.1f}  Headway {goals}")
+
+
+def show_highlights():
+    """How often a Spotlight-only Aspect comes up, if it fits some share of the times you lead."""
+    leads = scene_stats()["leads"]
+    print("\nSpotlight-only Aspects, starting with 3")
+    print("  Times a character leads per Scene:", " ".join(f"{n}:{share:.0%}" for n, share in leads.items()))
+    for fits in (1, 2 / 3, 1 / 2, 1 / 3):
+        for succeeds, label in ((1, "declare it"), (0.88, "succeed at it")):
+            chance = 1 - sum(share * (1 - fits * succeeds) ** n for n, share in leads.items())
+            print(f"  Fits {fits:4.0%} of the time, {label:14} comes up in {chance:.0%} of Scenes")
 
 
 def main():
@@ -156,6 +172,7 @@ def main():
     show("Party of 3, Spotlight costs 2", party=3, cost=2)
     show("Party of 5", party=5)
     show("7 Rounds, start with 4", start=4, rounds=7)
+    show_highlights()
 
 
 if __name__ == "__main__":

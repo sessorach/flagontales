@@ -23,9 +23,9 @@ These are simulations, and people at a table talk to each other and plan ahead. 
 ## Aspects
 
 - **The target is 0.8 Agency per Level per Scene,** so 2.4 at Level 3. It comes from the 2020 balance notes.
-- **Close to the target:** Catchphrase, Jokester, Flourish, Gambler, Rage, Distaste, Perfectionist, Higher Purpose, Dedication.
-- **A bit under:** Vice, Inquisitive, Kind Heart, Survivor.
-- **Well under, even with an easier trigger:** Bravado. It pays in a bit under half of Scenes, or about 1.4 at Level 3.
-- **Way under, because they hardly ever trigger:** Heroism, Cynicism.
+- **Close to the target:** Catchphrase, Jokester, Flourish, Gambler, Rage, Distaste, Perfectionist, Higher Purpose, Heroism, Dedication.
+- **A bit under:** Bravado, Vice, Inquisitive, Kind Heart, Survivor.
+- **Way under, because it hardly ever triggers:** Cynicism.
+- **A character leads about once per Scene,** so a Spotlight-only Aspect comes up about as often as it fits what you're doing. Bravado and Heroism are counted as fitting 2 times out of 3.
 
 How often each one triggers is a guess until somebody plays it. Playtest numbers beat all of this.
