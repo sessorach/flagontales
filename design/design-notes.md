@@ -151,7 +151,7 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 **Settled**
 
 - Succeed, fail or Excel, and nothing else to work out. The Card Pool is gone.
-- **Excelling is the only step up.** Beat the Difficulty by 3 or more and you Excel, and beating it by more doesn't stack. FlagonQuest counts extra successes, and this is a lighter game. (2026-12-28)
+- **Excelling is the only step up.** Beat the Difficulty by 3 or more and you Excel, and beating it by more doesn't stack. FlagonQuest counts extra successes instead. (2026-12-28)
 
 **Trying out**
 
