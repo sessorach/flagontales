@@ -151,6 +151,7 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 **Settled**
 
 - Succeed, fail or Excel, and nothing else to work out. The Card Pool is gone.
+- **Excelling is the only step up.** Beat the Difficulty by 3 or more and you Excel, and beating it by more doesn't stack. FlagonQuest counts extra successes, and this is a lighter game. (2026-12-28)
 
 **Trying out**
 
@@ -191,7 +192,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 | 7 | Distaste | Windfall, and the GM helps pick it | You can't control when it shows up, so it should pay off when it does. |
 | 8 | Perfectionist | Windfall, for two successes in a row | A whole Scene without failing was about 1 in 10, and the best way to get it was to not do anything. |
 | 9 | Higher Purpose | Keep, and it can pay for the Spotlight you Call it on | Stepping up with an empty hand because it matters to you is a great moment. |
-| 10 | Bravado | Not yet | **Claude:** it only comes up in a third of Scenes. It could need a success and not an Excel. |
+| 10 | Bravado | It takes a success, not an Excel (2026-12-28) | Needing an Excel made it too rare. Make the trigger easier before making it pay more. |
 | 11 | Heroism | Not yet | **Claude:** too rare, and it needs an easier trigger. |
 | 12 | Cynicism | Trying out: it pays when you say the plan won't work, Support it anyway, and it fails | The old one needed two Spotlights. Paying for a lost bid would be easy to fake, and this is up to the cards. You can't really Support badly on purpose, so there's no rule against it. |
 | 13 | Inquisitive | Not yet | **Claude:** Windfall, since it waits on a moment. |

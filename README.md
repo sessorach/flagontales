@@ -10,6 +10,10 @@ A narrative tabletop RPG by Friendly Flagon Games.
 
 One entry per day, newest first. `git log` has the details.
 
+### 2026-12-28 - Bravado gets easier
+
+Bravado only needs a success now, and Excelling stays the only step up from one. That's ten of the 16 original Aspects done.
+
 ### 2026-12-27 - Starting the rebuild
 
 Moved all the old material into an archive, then started rebuilding the rules from the 2020 draft. There are first drafts of five chapters now: the Spotlight, cards in hand, Skills, results, and Aspects.

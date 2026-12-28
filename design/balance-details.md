@@ -77,4 +77,5 @@ The target is 0.8 Agency per Level per Scene. The 2020 balance notes say a Level
 - Catchphrase, Jokester, Dedication, Flourish, Gambler, Distaste, Perfectionist and Higher Purpose are about right.
 - Bad Luck costs about 1 Agency when you Spotlight, because burning 1 is what cancels it. On a throwaway Support it costs very little: you spike your own action, embarrass everybody, and get the Agency anyway. I count it as about a quarter of an Agency, which puts Rage on target and Vice a bit under.
 - Inquisitive and Kind Heart come up once or twice a Scene, so anything past Level 2 is mostly wasted. If they paid X cards once per Scene, they'd be right on target at every Level.
-- Bravado, Heroism and Cynicism only happen in about a third of Scenes. They need easier triggers, like Bravado needing a success and not an Excel.
+- Heroism and Cynicism only happen in about a third of Scenes or less. They need easier triggers.
+- Bravado assumes you lead against somebody in about half of Scenes, which is a guess. The Spotlight Excels 68% of the time and succeeds 88% of the time, so needing only a success takes it from 0.35 to about 0.45 of Scenes. How often you're up against somebody matters more than the flip does.

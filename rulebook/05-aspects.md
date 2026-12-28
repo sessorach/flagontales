@@ -144,7 +144,7 @@ You gain this immediately, and can use it for this Spotlight action. Yes, that m
 
 ### Bravado
 
-Call this when you Excel at a Spotlight Action to defeat someone. Gain X Agency, once per Scene.
+Call this when you succeed at a Spotlight action to defeat someone. Gain X Agency, once per Scene.
 
 For this, defeating someone can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them. Say who you're beating before you flip. They don't have to know it's a contest.
 
@@ -182,6 +182,7 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 ## What changed
 
 - **Calling** is from the 2020 draft. Letting the GM say no, giving close calls to the player, and agreeing on examples up front are new.
+- **Bravado** only needs a success. It used to need you to Excel.
 - **Gambler** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Distaste** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
