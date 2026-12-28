@@ -1,0 +1,34 @@
+# Review queue
+
+Rules text that Claude wrote or changed and Stephen hasn't read over yet, in the order it shows up in the rulebook. **Delete an entry once you've read it.** Git has the history.
+
+Text copied straight from the archive isn't listed, and neither is anything that was already shown and approved in chat.
+
+## [The Spotlight and Agency](../rulebook/01-spotlight-and-agency.md)
+
+- **The introduction.** New.
+- **Spotlight.** New line: Agency you gain for declaring the Spotlight can pay for it.
+- **Support.** New: it's what you do in most Rounds, and it costs nothing.
+- **Catch Your Breath.** New first line, calling it the backup plan.
+- **Example: one Scene, four Rounds.** New.
+
+## [Cards in Hand](../rulebook/02-cards-in-hand.md)
+
+- **The opening,** on each card being 1 Agency. New.
+- **Suits, Spending Agency on a Flip, and Outbidding.** New.
+- **Example.** New.
+
+## [Skills](../rulebook/03-skills.md)
+
+- **Daring, Charm and Lore.** New descriptions.
+- **Persuasion, Presence, Intuition, Cunning, Trickery and Magic.** Your text, with lines added to keep them apart.
+
+## [Results of the Round](../rulebook/04-results-of-the-round.md)
+
+- **Headway.** New.
+
+## [Aspects](../rulebook/05-aspects.md)
+
+- **Calling an Aspect.** Partly from 2020. New: the GM saying no, close ones going to the player, Calling not using up your turn, and agreeing on examples.
+- **Distaste.** New lines about picking something that'll come up.
+- **Dedication, Inquisitive, Kind Heart, Bravado, Heroism, Cynicism and Survivor.** Clearer triggers and new examples. We're getting to these one at a time.

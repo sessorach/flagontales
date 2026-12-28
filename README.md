@@ -3,5 +3,17 @@
 A narrative tabletop RPG by Friendly Flagon Games.
 
 - [`rulebook/`](rulebook/README.md) is the new version of the rules, rebuilt one mechanic at a time. It's a work in progress.
-- [`design/`](design/design-notes.md) is the running record of every choice we've made and why, plus the balance numbers and a backlog of ideas.
+- [`design/`](design/design-notes.md) is the running record of every choice we've made and why, plus balance notes, GM notes and a backlog of ideas.
 - [`archive/`](archive/README.md) is the original material: the text of the 2021 playtest site, and the rules documents the game was originally worked out in. It's kept as it was written, for reference.
+
+## Changelog
+
+One entry per day, newest first. `git log` has the details.
+
+### 2026-12-27 - Starting the rebuild
+
+Moved all the old material into an archive, then started rebuilding the rules from the 2020 draft. There are first drafts of five chapters now: the Spotlight, cards in hand, Skills, results, and Aspects.
+
+- Your Agency is the cards in your hand, and there's one Spotlight per Round.
+- The Skills got new names here and there, and each group has a suit.
+- We're going through the 16 original Aspects one at a time, with nine done.

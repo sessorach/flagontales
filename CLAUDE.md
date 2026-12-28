@@ -1,10 +1,74 @@
-# Flagon Tales
+# Working on Flagon Tales
 
-A light, narrative tabletop RPG, being rebuilt one mechanic at a time.
+A light, narrative tabletop RPG, being rebuilt one mechanic at a time from the 2020 draft. Read this at the start of a session, then `design/design-notes.md`. "The designer" is Stephen.
 
-- `rulebook/` is the current rules. A rule only goes in a chapter once it's been picked, or it's marked "trying out".
-- `design/design-notes.md` is why the rules are the way they are. Read it before changing any rule, especially the principles and "Tried and dropped". When a decision gets made, add it there in the same commit, with the reason.
-- `design/balance.md` has the simulations and numbers. `design/backlog.md` has ideas for later.
-- `rulebook/aspects.csv` gets its text from `rulebook/05-aspects.md`. Edit the chapter, then run `python3 scripts/aspect_balance.py`.
-- `archive/` is the original material. Never edit it. When a rule already has wording in there, copy it, and only rewrite it when that helps in some way.
-- Work goes straight to `main`. Use a branch for ideas that go off in a different direction.
+This file is for Claude: where things are, what to update, and habits to keep. Why a rule is the way it is belongs in the design notes, not here. The setup follows FlagonQuest's (`sessorach/flagonquest`, public), sized down for a smaller game.
+
+## Where things go
+
+| File | What it's for | Who reads it | Length |
+|---|---|---|---|
+| `rulebook/*.md` | The current rules | Players | As short as it can be |
+| `rulebook/aspects.csv` | Every Aspect with its numbers, for sorting and comparing | Both | One row each |
+| `rulebook/aspect-ideas.md` | New Aspects nobody has picked yet | Designer | Full drafts |
+| `design/design-notes.md` | Principles, every decision and why, what's open, what was dropped | Both | A line or two each |
+| `design/balance.md` | What the numbers say | Designer | Short bullets |
+| `design/balance-details.md` | Tables, assumptions and working | Claude | As long as it needs to be |
+| `design/gm-notes.md` | Advice for running the game, until there's a GM guide | Both | Short bullets |
+| `design/backlog.md` | Ideas to keep for later | Both | A line or two each |
+| `design/review-queue.md` | Rules text the designer hasn't read yet | Designer | One line each |
+| `README.md` changelog | What happened, by day | Anyone | 1-2 sentences |
+| `archive/` | The original material | Reference | Never edit it |
+
+If something is long because Claude will need it later, it goes in the details file with a short version where the designer looks.
+
+## When something changes, update together
+
+All in the same commit. A separate catch-up pass is how notes go stale.
+
+- **A decision gets made:** the rule, the design notes (what, why, and what it replaced), and the review queue if there's new wording the designer hasn't seen.
+- **An Aspect changes:** `05-aspects.md`, the inputs and Decision column in `aspects.csv`, the table in the design notes, and `balance.md` if it moved. Then run `python3 scripts/aspect_balance.py`, which copies the text into the CSV and stops if the names don't match.
+- **An Aspect idea gets picked:** move it from `aspect-ideas.md` to the chapter and add its CSV row. Don't leave a copy behind.
+- **Something gets dropped:** add it to "Tried and dropped" in the design notes, with the reason. Check that list before suggesting something new. Dropped doesn't mean never.
+- **A simulation gets run:** the short answer in `balance.md`, the table and assumptions in `balance-details.md`, and the code in `scripts/`. Don't leave a simulation in a temp folder.
+- **The designer approves or reads some text:** take it off the review queue.
+- **The designer uploads old material:** save a copy in `archive/` and don't just read it. Ask first if it's a big pile.
+- **A long session is about to be compacted or end:** get everything that's been settled into the design notes first.
+
+## Habits
+
+- **Do the math before saying the number.** Compute it, check it, then write it down. Say when something's a guess. The trigger rates for the Aspects all are.
+- **Check a cost from the player's side.** Bad Luck looked like it cost a full Agency until the designer pointed out that you can take it on a Support that doesn't matter. Ask when a player would actually choose to do the thing.
+- **Mark who said it.** Only the designer settles anything. Suggestions are marked **Claude** in the notes until then, and rules that aren't settled are marked "trying out".
+- **Don't put draft notes or review markers in the rulebook,** other than "trying out" and the suggested changes in the Aspects chapter. That's what the review queue is for.
+- **Refactoring a simulation:** run it before and after with the same seed. The numbers should be identical.
+- **Old names to translate on sight** when reading `archive/`: Spirit and Anima are Agency, Story Master and Talespinner are the GM, Scheming is Cunning, Etiquette is Charm, Misdirection is Trickery, Academics is Lore, Arcana and Magic Use are Magic, Practical Lore is Survival.
+
+## Writing rules text
+
+- Copy the designer's wording from `archive/` when there is some. Only rewrite it when that helps in some way.
+- It's a lighter game than FlagonQuest, so FlagonQuest's stricter rules voice doesn't apply. Jokes, asides and a bit of hedging are fine.
+- As short as it can be while still getting the point across.
+- General rules stay general. If one Aspect works differently, say so on that Aspect.
+- Wording for Agency, cards and Aspects is under "How to word things" in the design notes.
+- Say "twice", then "three times". Not "thrice".
+- Examples use the same characters: Browndog (she), Beornhard (he), Jackal (she), and Ashley (don't use a pronoun).
+- Hyphens with spaces for asides, no em dashes.
+
+## Writing for the designer
+
+- Plain, short, a little dry. Lead with the answer.
+- Skip "genuinely", "notably", "real" as an intensifier, and "gap" for anything that's missing.
+- Bullets and small tables for things to compare. Keep the working in the details file.
+
+## Git
+
+- Work goes straight to `main`. Use a branch for ideas that go off in a different direction. (FlagonQuest does this the other way around.)
+- Pull first, and check `git status` and `git diff --stat` before committing.
+- Commit messages say why, not just what.
+- **One changelog entry per day** in `README.md`, newest first: a date and short title, then 1-2 sentences. Add bullets only if the summary loses something, one sentence each. If today already has an entry, rewrite it to cover the new work and don't stack a second one under it. Skip housekeeping.
+
+## Considered and not done
+
+- **Patch tracking and version numbers,** like FlagonQuest's. There's no site or released version to track yet.
+- **Separate files for each decision.** The design notes are short enough to read in one go.

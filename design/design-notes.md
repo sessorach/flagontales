@@ -11,9 +11,11 @@ A running record of every choice we've made about the rules, and why. The [ruleb
 
 The other pages:
 
-- [Balance notes](balance.md): the simulations, and how the Aspects compare
+- [Balance notes](balance.md): what the numbers say, with the [long version](balance-details.md) separate
 - [Backlog](backlog.md): ideas we like and aren't using yet
 - [Aspect ideas](../rulebook/aspect-ideas.md): new Aspects to pick from
+- [GM notes](gm-notes.md): advice for running the game
+- [Review queue](review-queue.md): rules text Stephen hasn't read yet
 
 **Keeping this current:** every decision goes in here in the same commit that changes the rules, with the reason and what it replaced. When something gets cut, it moves to [Tried and dropped](#tried-and-dropped) instead of disappearing.
 
@@ -174,7 +176,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 **Open**
 
 - Which of the [new ideas](../rulebook/aspect-ideas.md) to add. The negative side of the 2020 grid is the thinnest.
-- Should each Aspect only work once per Round?
+- Should each Aspect only work once per Round? **Claude:** probably not. FlagonQuest avoids once-per-round limits, because they mostly add bookkeeping. "Up to X times per Scene" already caps it.
 
 ### The 16 originals, one at a time
 
