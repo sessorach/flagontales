@@ -1,6 +1,6 @@
 # Knacks
 
-*We're still going through these. The rest are still the 2022 text with the new names swapped in, so some of it won't fit the new rules.*
+*Most of these are done. We're still working on 13 of them, so some of those won't fit the new rules yet.*
 
 Special abilities you learn, do cool things.
 

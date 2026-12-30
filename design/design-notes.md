@@ -336,11 +336,12 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 We went through the first 5 Knacks one at a time. The other 42 are in batches: the ones to keep, then the ones that need a wording tweak, then the ones that need more work. Items aren't started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. That's what to edit.
 
 - **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
-- A lot of them use Free Actions, which we haven't rebuilt yet.
+- **If it fits our targets at a glance, keep it as is.** Stephen wrote all of these by hand. The narrative ones are eyeballed, and playtesting will tell us more. (2026-12-30)
+- **Free Actions are back,** in the first chapter. They don't use up your turn, and you can take as many as you like. (2026-12-30)
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 - **Niche, narrative Knacks are cheap.** Most people won't take one unless it fits their character, and it won't come up a ton. When it does, they get to be the one with the silver bullet. (2026-12-30)
 
-**Decided so far** (5 of 47)
+**Decided so far** (34 of 47)
 
 | Knack | Level | What changed |
 |---|---|---|
@@ -349,6 +350,22 @@ We went through the first 5 Knacks one at a time. The other 42 are in batches: t
 | **Covert Operative** | 2 | Was Level 1. Ignoring Bad Luck doesn't make you better at sneaking, it makes you reliable when things are stacked against you. So it's an investment for a proper rogue, and won't save a barbarian who wants to be a little sneakier. |
 | **Eat Anything** | 1 | Nothing. |
 | **Monkey Business** | 1 | Shorter, and it was called Monkey Aspect. "Aspect" already means something, and this name's funnier. |
+
+These 29 stay exactly how they are:
+
+| Level | Knacks |
+|---|---|
+| 1 | Lore Master, Trusty Follower, Vermin Piper, Parlor Magic, Power Word Magic |
+| 2 | Cold Open, Dazzling Droning Discourse, Lethal Repertoire, Mage Hunter, Prototype Creation, Trick Shot |
+| 3 | Always Prepared, Expert Expectoration, Grenadier, Master of Disguise, Pyromaniac, Rumormonger, Smuggler, Unshakeable Demeanor, Nature Magic, War Magic |
+| 4 | Racketeer, Vanish, Gravity Magic |
+| 5 | Assassin, Living Muse, One and a Hundred Faceless Faces, Weapon Master, Space-Warping Magic |
+
+**Still to do**
+
+- **Wording tweaks:** Workshop King, Animate Dead, Illusion Magic, Lightning Reflexes, and Skin of Stone, Bones of Iron.
+- **More work:** Bloody Power, Force of Will, Tough It Out, Hardened Resolve, Mind and Body, Medical Training, Enhancement Magic, and Erudite Contemplation. Most of these are priced wrong, now that we know what Stamina and Agency are worth.
+- Then ideas for what's missing.
 
 **From the old drafts**
 
@@ -376,7 +393,7 @@ Things to watch for:
 |---|---|---|
 | The resource | Agency, settled | Spirit, Anima, Cards |
 | Whoever's running the game | GM, as a placeholder | Story Master, Talespinner (TS), Narrator |
-| Small things you do on the side | Nothing yet | Extra actions, Free actions |
+| Small things you do on the side | Free Actions | Extra actions, Free actions |
 | What a character can do that others can't | Knacks, picked 2026-12-30 | Techniques |
 
 Some of the names on the 2021 site have to go, and we haven't listed which ones yet.

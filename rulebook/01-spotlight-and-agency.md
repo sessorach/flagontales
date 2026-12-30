@@ -66,6 +66,10 @@ Feel free to describe this however you choose. This doesn't have to be literally
 
 *(And no, you can't just spend your spare time Catching Your Breath to always have infinite Agency. You have to be in the middle of some kind of trouble - if you're not working hard, you don't have any breath to catch!)*
 
+## Free Actions
+
+Something minor that can be done as a small part of your turn. Free Actions don't use up your turn, and you can take as many as you like, although some of them have their own limits as to how often they can be used. Many items and Knacks work this way.
+
 ## When Nobody Can Spotlight
 
 If nobody in the party can Spotlight, everyone must Catch Their Breath, and the party makes no Headway that Round. Things get worse, and everyone loses 1 Stamina or Willpower.
@@ -103,6 +107,6 @@ Also from the site, because the 2020 draft didn't say: what a successful Support
 
 Settled since then: only one character Spotlights each Round, Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry. Losing 1 Stamina or Willpower when nobody can Spotlight is new, and so is picking somebody to go up to 3.
 
-From the 2022 rulebook: Rounds, Scenes, Chapters and Acts, and meeting the Difficulty exactly counting as a success. The site says it both ways.
+From the 2022 rulebook: Rounds, Scenes, Chapters and Acts, Free Actions, and meeting the Difficulty exactly counting as a success. The site says it both ways.
 
 The wording is mostly copied from the 2021 site and the 2020 draft, with Agency and GM swapped in. The introduction and the example Scene are new.
