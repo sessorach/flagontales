@@ -150,3 +150,27 @@ Tie it to whatever the party's already doing. If they're headed to the duke's pa
 - **Don't make them flip for it,** unless somebody outside the party's watching closely. The party not noticing is the hard part.
 - **It doesn't have to be stealing.** If they're playing somebody very honest, a pinecone from the duke's garden is fine.
 - **Keep a list of what they took.** One of those things should turn out to matter.
+
+### I'd Never Say It to Their Face
+
+*King of Hearts.* They pick somebody in the party, and do nice things for them without letting on why.
+
+- **Give them something to be nice about.** One dry blanket, the last piece of pie, a night watch nobody wants.
+- **Don't point it out.** If somebody asks why they're being so nice, let them squirm.
+- **An excuse is fine.** The other person can notice it happened, as long as they don't know the reason.
+
+### You Two Would Really Get Along
+
+*Queen of Hearts.* They get two other characters to work together, make up, or admit they like each other. At least one has to be in the party.
+
+- **Bring back somebody the party annoyed.** The guard from last week is on duty again, and still has the bruise.
+- **Put two people in a small space.** Cellars, rowboats and one-bed inns all work.
+- **Let your characters be talked into it.** If somebody's setting up a nice moment, don't make the guard too stubborn to have it.
+
+### No, No, Go On
+
+*Jack of Hearts.* They get somebody else in the party to say something about themselves that nobody knew.
+
+- **Leave some quiet.** Campfires, long wagon rides and waiting rooms are when people talk.
+- **Help them pick somebody who'd enjoy it.** The other player has to make something up on the spot. Most people love that, but if somebody doesn't, nudge them toward someone else.
+- **Write down the answers.** Jackal's grandmother should show up at some point.

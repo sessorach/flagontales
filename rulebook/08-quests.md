@@ -1,6 +1,6 @@
 # Quests
 
-*Draft 1. All of the numbers are "trying out", and so are secret Quests. We've only written the Diamonds ones so far, and there's no chart yet for which card gets you which Quest.*
+*Draft 1. All of the numbers are "trying out", and so are secret Quests. We've only written the Diamonds and Hearts ones so far, and there's no chart yet for which card gets you which Quest.*
 
 Quests are the way that you gain Experience, which helps you grow your abilities and become even stronger. They represent characters undertaking efforts to improve themselves, make friends, grow their influence as merchants, or increase their abilities in any of a number of ways.
 
@@ -229,6 +229,39 @@ Gain Progress on this when you pocket something that isn't yours, and nobody els
 
 - *Counts:* you slip the GM a note that says "I'm taking the spoon."
 - *Doesn't count:* you announce that you're taking the spoon.
+
+### I'd Never Say It to Their Face
+
+*King of Hearts, trying out*
+
+When you get this Quest, pick somebody else in the party. Gain Progress on this when you do something nice for them, and they don't know why.
+
+*Total Progress required: 3*
+
+- *Counts:* you give Beornhard the good bedroll, and say yours is just lumpy.
+- *Doesn't count:* you give Beornhard the good bedroll and tell him he's your best friend.
+
+### You Two Would Really Get Along
+
+*Queen of Hearts, trying out*
+
+Gain Progress on this when you get two other characters to work together, make up, or admit they like each other. At least one has to be in the party.
+
+*Total Progress required: 2*
+
+- *Counts:* you "accidentally" lock Ashley in the cellar with the guard Ashley hit with a mug.
+- *Doesn't count:* Ashley and Jackal were already friends.
+
+### No, No, Go On
+
+*Jack of Hearts, trying out*
+
+Gain Progress on this when you get somebody else in the party to tell you something about themselves that nobody knew.
+
+*Total Progress required: 2*
+
+- *Counts:* you ask Jackal who taught her to juggle grenades, and it turns out to be her grandmother.
+- *Doesn't count:* you ask Jackal her favorite color, and she says red.
 
 ## Where these rules came from
 
