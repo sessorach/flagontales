@@ -66,7 +66,7 @@ What everything else gets checked against.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
 8. **Quests.** The general rules and all 25 old Quests are drafted. So are 12 secret ones and the chart for which card gets you which. It all needs playtesting.
-9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
+9. **Knacks and items.** On the site as the 2022 text. We're going through the Knacks one at a time.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
 
@@ -332,12 +332,20 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 ## Knacks and items
 
-Not started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. When we go through them, that's what to edit.
+We're going through all 47 Knacks one at a time, in order. Items aren't started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. That's what to edit.
 
 - **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
-- On hold until Experience and Quests are done, since it's hard to say if a Knack is worth it without knowing what it costs.
-- They lean on rules we haven't rebuilt: Free Actions and Experience.
+- A lot of them use Free Actions, which we haven't rebuilt yet.
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
+- **Niche, narrative Knacks are cheap.** Most people won't take one unless it fits their character, and it won't come up a ton. When it does, they get to be the one with the silver bullet. (2026-12-30)
+
+**Decided so far** (1 of 47)
+
+| Knack | Level | What changed |
+|---|---|---|
+| **Beast-speaker** | 1 | Shorter. The old text hedged a lot, and now animals work like anybody else you'd talk to: they might need convincing, or want something for it. |
+
+**From the old drafts**
 
 - The lists in 2021 and 2022 are mostly the same.
 - The site has an unfinished example of a Round with two Spotlights, which we can skip.

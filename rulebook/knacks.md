@@ -1,6 +1,6 @@
 # Knacks
 
-*Not gone over yet. This is the 2022 text with the new names swapped in, so some of it won't fit the new rules.*
+*We're going through these one at a time. The rest are still the 2022 text with the new names swapped in, so some of it won't fit the new rules.*
 
 Special abilities you learn, do cool things.
 
@@ -16,7 +16,9 @@ Some Knacks list requirements that you must meet to learn them.
 
 *Level 1*
 
-You can communicate with animals; not by speaking to them, exactly, but well enough to relay simple questions and ideas, and understand their answers in turn. You can also, in theory, try to manipulate or recruit them to your aid. Any such actions are inherently limited by the animal's cunning, ability, or understanding of anything, which almost always foils anything except the most basic of questions or plans.
+You can communicate with animals through a mix of gestures and speech. They understand you to the best of their ability, and communicate back in a way you can understand. Treat them like anybody else you'd talk to: they might take some convincing to help you, or want something in return. You're limited by what the animal can understand and do.
+
+*Example:* you ask the guard dog if anybody came through here, and it wants to know if you have any meat.
 
 ### Blindsight
 
