@@ -17,6 +17,7 @@ This file is for Claude: where things are, what to update, and habits to keep. W
 | `design/gm-notes.md` | Advice for running the game, until there's a GM guide | Both | Short bullets |
 | `design/backlog.md` | Ideas to keep for later | Both | A line or two each |
 | `design/review-queue.md` | Rules text the designer hasn't read yet | Designer | One line each |
+| `index.html`, `rulebook.html`, `assets/` | The site. It reads `rulebook/` when it loads, so there's no copy of the rules to update | Players | - |
 | `README.md` changelog | What happened, by day | Anyone | 1-2 sentences |
 | `archive/` | The original material | Reference | Never edit it |
 
@@ -31,6 +32,8 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - **An Aspect idea gets picked:** move it from `aspect-ideas.md` to the chapter and add its CSV row. Don't leave a copy behind.
 - **Something gets dropped:** add it to "Tried and dropped" in the design notes, with the reason. Check that list before suggesting something new. Dropped doesn't mean never.
 - **A simulation gets run:** the short answer in `balance.md`, the table and assumptions in `balance-details.md`, and the code in `scripts/`. Don't leave a simulation in a temp folder.
+- **A chapter gets added:** link it in `rulebook/README.md`, which is where the site gets its chapter list.
+- **A cap changes, or the layout of `03-skills.md` or `aspects.csv` does:** check the site too. The caps are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
 - **The designer approves or reads some text:** take it off the review queue.
 - **The designer uploads old material:** save a copy in `archive/` and don't just read it. Ask first if it's a big pile.
 - **A long session is about to be compacted or end:** get everything that's been settled into the design notes first.
@@ -70,5 +73,5 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 
 ## Considered and not done
 
-- **Patch tracking and version numbers,** like FlagonQuest's. There's no site or released version to track yet.
+- **Patch tracking and version numbers,** like FlagonQuest's. There's no released version to track yet.
 - **Separate files for each decision.** The design notes are short enough to read in one go.
