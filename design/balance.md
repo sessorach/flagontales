@@ -48,6 +48,7 @@ What you get per Scene for your Experience:
 - **The going rate is about 0.35 per Experience.** A main Skill beats it up to about rank 8, and a side Skill up to about rank 3.
 - **Aspects beat it on purpose.** They're supposed to be one of the best things you can buy.
 - **A Knack should be worth about 0.7 per Scene for each Level.** Level 3 is about one Good Luck per Scene.
+- **Knacks that keep you standing depend on the party.** Tough It Out, Mind and Body and Medical Training are about right if everyone spends on abilities, and not worth much if nobody does.
 - **Some Knacks don't have a number.** Eyeball the ones that are about the story.
 
 ## Growing

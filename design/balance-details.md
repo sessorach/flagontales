@@ -171,6 +171,21 @@ That's only what it does to flips. It leaves out dying in Death or Glory!, and t
 
 **Skills and Aspects.** A main Skill gets about 3 flips per Scene and a side Skill gets 1. Those are guesses. An Aspect Level is 0.8 Agency per Scene, times 3.
 
+## Knacks
+
+These three are hard to price, so `wound_sim.py` gives one character the Knack and counts the turns the party doesn't miss. A missed turn is worth about 4.7. This is value per Scene:
+
+| | Level | Nobody spends on abilities | One character spends 1 of each | Everyone does |
+|---|---|---|---|---|
+| Tough It Out | 1 | 0.1 | 0.3 | 0.6 |
+| Mind and Body | 2 | 0.2 | 0.5 | 1.1 |
+| Medical Training | 2 | 0.3 | 1.0 | 1.7 |
+
+- The targets are 0.7 for Level 1 and 1.4 for Level 2, so they're only worth it if the party spends Stamina and Willpower. If nobody does, nobody's in enough trouble to need them.
+- Compared to each other they line up. Mind and Body is about twice as good as Tough It Out, and Medical Training is close to three times.
+- Hardened Resolve is the same as Tough It Out.
+- The medic heals somebody who's 1 away from a Wound, and removes the first Stamina Wound they can.
+
 ## Growing
 
 The [growth table](balance.md#growing) spends Experience like this:

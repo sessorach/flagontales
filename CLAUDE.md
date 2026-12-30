@@ -10,7 +10,7 @@ This file is for Claude: where things are, what to update, and habits to keep. W
 |---|---|---|---|
 | `rulebook/*.md` | The current rules | Players | As short as it can be |
 | `rulebook/aspects.csv` | Every Aspect with its numbers, for sorting and comparing | Both | One row each |
-| `rulebook/knacks.md`, `rulebook/items.md` | The 2022 lists with the new names swapped in, until we go through them. The site's Knacks and Items pages come from these | Players | Full text |
+| `rulebook/knacks.md`, `rulebook/items.md` | The Knacks, and the 2022 items with the new names swapped in until we go through them. The site's Knacks and Items pages come from these | Players | Full text |
 | `rulebook/aspect-ideas.md` | New Aspects nobody has picked yet | Designer | Full drafts |
 | `design/design-notes.md` | Principles, every decision and why, what's open, what was dropped | Both | A line or two each |
 | `design/balance.md` | What the numbers say | Designer | Short bullets |

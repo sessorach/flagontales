@@ -49,11 +49,17 @@ What everything else gets checked against.
 16. **Mind the turns.** A Scene is only about 5 Rounds of checks. Some Aspects should happen passively, or overlap easily with whatever else you're doing.
 17. **Catchphrase is the gold standard.** You can tell when it fits, it's mostly up to you, and you have to keep leaning into it.
 
+### Knacks
+
+18. **Don't make another Skill or character irrelevant.** No magic that turns you invisible or picks locks, since that's clearly the rogue's job. A lot of games let magic users do everything, and then people are stepping on each other's toes.
+19. **Magic depends on your Knacks.** If you're strong and you have a club, you're good to go. If you just know magic, you know some theory, and each Knack is a kind of magic you can actually do. Those should be very niche, or mostly for Supporting. Enhancement Magic is a great example: it doesn't make you better than the barbarian at being strong, but you can help.
+20. **Supporting can be wide open.** You're helping somebody else do the cool thing, so you aren't stealing anyone's spotlight. A Knack that gives you a new way to Spotlight should be part of who your character is, and not a throwaway "oh, and I can do this too".
+
 ### Writing it down
 
-18. **Copy the old wording when in doubt.** Only rewrite something when it helps in some way.
-19. **Say things one way.** The wording rules are [below](#how-to-word-things).
-20. **The archive stays as it was.** New rules go in new documents.
+21. **Copy the old wording when in doubt.** Only rewrite something when it helps in some way.
+22. **Say things one way.** The wording rules are [below](#how-to-word-things).
+23. **The archive stays as it was.** New rules go in new documents.
 21. **There aren't many rules, so the ones we have can be a little more detailed.** FlagonQuest has a lot of them, like jump distances, and has to keep each one trimmed down. Here most of that is up to the story: say what you're doing, make the check, and that's how well it went. A corner case is fine if it stops something that would feel bad.
 
 ## Where we are
@@ -66,7 +72,7 @@ What everything else gets checked against.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
 8. **Quests.** The general rules and all 25 old Quests are drafted. So are 12 secret ones and the chart for which card gets you which. It all needs playtesting.
-9. **Knacks and items.** On the site as the 2022 text. We're going through the Knacks now.
+9. **Knacks and items.** All 47 of the old Knacks are settled. Next is new ones for what's missing. Items are still the 2022 text.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
 
@@ -333,7 +339,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 ## Knacks and items
 
-We went through the first 5 Knacks one at a time. The other 42 are in batches: the ones to keep, then the ones that need a wording tweak, then the ones that need more work. Items aren't started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. That's what to edit.
+All 47 of the old Knacks are settled, in [`rulebook/knacks.md`](../rulebook/knacks.md). Items aren't started, so [`rulebook/items.md`](../rulebook/items.md) is still the 2022 text with the new names swapped in.
 
 - **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
 - **If it fits our targets at a glance, keep it as is.** Stephen wrote all of these by hand. The narrative ones are eyeballed, and playtesting will tell us more. (2026-12-30)
@@ -341,7 +347,7 @@ We went through the first 5 Knacks one at a time. The other 42 are in batches: t
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 - **Niche, narrative Knacks are cheap.** Most people won't take one unless it fits their character, and it won't come up a ton. When it does, they get to be the one with the silver bullet. (2026-12-30)
 
-**Decided so far** (39 of 47)
+**Decided so far** (all 47)
 
 | Knack | Level | What changed |
 |---|---|---|
@@ -354,6 +360,12 @@ We went through the first 5 Knacks one at a time. The other 42 are in batches: t
 | **Animate Dead** | 2 | Shorter. |
 | **Illusion Magic** | 3 | Shorter. |
 | **Lightning Reflexes** | 4 | Shorter. |
+| **Bloody Power, Force of Will** | 3 | Were Level 2. They trade 1 Stamina or Willpower for 1 Agency, and that's worth a lot more. |
+| **Tough It Out, Hardened Resolve** | 1 | Were Level 2 and Multiple. They only save about 0.6 value a Scene, but a few copies would make Spotlighting almost free. They don't work on what you choose to spend. |
+| **Mind and Body** | 2 | You pick between Stamina and Willpower every time you lose some. It was only Wounds, once a Chapter, and that's too rare to matter. Not Multiple anymore. |
+| **Medical Training** | 2 | Was Level 3. It also removes a Stamina Wound once a Chapter, because 1 Stamina isn't much healing. |
+| **Enhancement Magic** | 2 | Works on any Clubs Skill, since the Skills got shuffled around. |
+| **Erudite Contemplation** | 2 | Was Level 4, and shorter. Catching Your Breath is only a backup now. |
 | **Skin of Stone, Bones of Iron** | 4 | Shorter, and it always gives you Good Luck when it directly helps. It used to be "likely enough" to. |
 
 These 29 stay exactly how they are:
@@ -368,8 +380,8 @@ These 29 stay exactly how they are:
 
 **Still to do**
 
-- **More work:** Bloody Power, Force of Will, Tough It Out, Hardened Resolve, Mind and Body, Medical Training, Enhancement Magic, and Erudite Contemplation. Most of these are priced wrong, now that we know what Stamina and Agency are worth.
-- Then ideas for what's missing.
+- New ones for what's missing, starting with cheap fighting Knacks and new things to do with Agency.
+- Playtest Mind and Body and Medical Training first. Their prices are eyeballed, with a rough check in the [balance details](balance-details.md#knacks).
 
 **From the old drafts**
 
@@ -389,7 +401,7 @@ Things to watch for:
 
 - Strength could turn into the answer to every fight.
 - A strong character has the same numbers as a trained fighter, so a fighter should probably start with at least one Knack.
-- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 4 more for Tough It Out, which it requires. A cheaper fighting Knack or two would help.
+- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 2 more for Tough It Out, which it requires. A cheaper fighting Knack or two would help.
 
 ## Names
 

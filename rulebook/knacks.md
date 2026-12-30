@@ -1,6 +1,6 @@
 # Knacks
 
-*Most of these are done. We're still working on 8 of them, so some of those won't fit the new rules yet.*
+*The numbers haven't been playtested yet.*
 
 Special abilities you learn, do cool things.
 
@@ -83,7 +83,7 @@ At the start of each Chapter, you have a swarm of vermin following you. Unfortun
 
 ### Bloody Power
 
-*Level 2*
+*Level 3*
 
 Once each Scene, as a Free Action, you may lose 1 Stamina to gain 1 Agency.
 
@@ -103,15 +103,15 @@ Whenever you start talking about something, you have a knack to just... keep... 
 
 ### Force of Will
 
-*Level 2*
+*Level 3*
 
 Once each Scene, as a Free Action, you may lose 1 Willpower to gain 1 Agency.
 
 ### Hardened Resolve
 
-*Level 2, Multiple*
+*Level 1*
 
-Once each Scene, when you would lose Willpower, you may ignore 1 of that loss.
+Once each Scene, when you would lose Willpower, you may ignore 1 of that loss. This doesn't work on Willpower you choose to spend.
 
 ### Lethal Repertoire
 
@@ -127,9 +127,9 @@ You have an extensive knowledge of magic; not of how to use it, exactly, but how
 
 ### Mind and Body
 
-*Level 2, Multiple*
+*Level 2*
 
-Once each Chapter, when you would gain a Wound, you may choose whether it's a Stamina or Willpower Wound.
+When you would lose Stamina, you may lose that much Willpower instead, or the other way around. This doesn't work on anything you choose to spend.
 
 ### Prototype Creation
 
@@ -141,9 +141,9 @@ Based on its construction, note which Skill you use to operate it. This will pro
 
 ### Tough It Out
 
-*Level 2, Multiple*
+*Level 1*
 
-Once each Scene, when you would lose Stamina, you may ignore 1 of that loss.
+Once each Scene, when you would lose Stamina, you may ignore 1 of that loss. This doesn't work on Stamina you choose to spend.
 
 ### Trick Shot
 
@@ -191,9 +191,11 @@ Furthermore, if your disguise is partially removed or seen through, nobody will 
 
 ### Medical Training
 
-*Level 3, Multiple*
+*Level 2, Multiple*
 
-Once per Scene, as a Free Action, you can give someone some quick healing; this gives them 1 Stamina, but only if they're below their current maximum Stamina. This can be done with bandages, medicine, magic, or whatever else really.
+Once per Scene, as a Free Action, you can give someone some quick healing. They gain 1 Stamina, up to their current maximum. This can be done with bandages, medicine, magic, or whatever else really.
+
+Once per Chapter, between Scenes, you can also remove a Stamina Wound from someone.
 
 ### Pyromaniac
 
@@ -231,9 +233,9 @@ Requires: Hardened Resolve
 
 ### Erudite Contemplation
 
-*Level 4*
+*Level 2*
 
-When you would spend a turn Catching Your Breath, you may instead choose to rack your brain for insight into the events around you. You gain all the normal benefits as though you had Caught Your Breath, and in addition you make a flip with Good Luck this Round to contemplate things. This almost always uses Lore, although if you have specific knowledge you want to try to apply to your situation then other Skills might apply. If you succeed on the flip, the GM gives you a hint or some insight to help guide you on the next Round; a way to create a favorable situation, or useful knowledge you or a friend could use to gain an advantage.
+When you Catch Your Breath, you can also rack your brain for insight into what's going on. Make a flip with Good Luck, usually with Lore. If you succeed, the GM gives you a hint that you or a friend can use next Round.
 
 ### Skin of Stone, Bones of Iron
 
@@ -325,7 +327,7 @@ At the start of each Chapter, you may animate up to 3 skeletons of common creatu
 
 *Level 2*
 
-You can use Magic to Support anyone who is making a Strength, Agility, or Grit flip.
+You can use Magic to Support anyone who's using a Clubs Skill.
 
 ### Illusion Magic
 
