@@ -341,7 +341,7 @@ We went through the first 5 Knacks one at a time. The other 42 are in batches: t
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 - **Niche, narrative Knacks are cheap.** Most people won't take one unless it fits their character, and it won't come up a ton. When it does, they get to be the one with the silver bullet. (2026-12-30)
 
-**Decided so far** (34 of 47)
+**Decided so far** (39 of 47)
 
 | Knack | Level | What changed |
 |---|---|---|
@@ -350,6 +350,11 @@ We went through the first 5 Knacks one at a time. The other 42 are in batches: t
 | **Covert Operative** | 2 | Was Level 1. Ignoring Bad Luck doesn't make you better at sneaking, it makes you reliable when things are stacked against you. So it's an investment for a proper rogue, and won't save a barbarian who wants to be a little sneakier. |
 | **Eat Anything** | 1 | Nothing. |
 | **Monkey Business** | 1 | Shorter, and it was called Monkey Aspect. "Aspect" already means something, and this name's funnier. |
+| **Scrapcraft** | 2 | Shorter, and it was called Workshop King. The new name is penciled in. It's about being scrappy and resourceful with odds and ends, not working in a dignified workshop. FlagonQuest has a Scrapcraft too. |
+| **Animate Dead** | 2 | Shorter. |
+| **Illusion Magic** | 3 | Shorter. |
+| **Lightning Reflexes** | 4 | Shorter. |
+| **Skin of Stone, Bones of Iron** | 4 | Shorter, and it always gives you Good Luck when it directly helps. It used to be "likely enough" to. |
 
 These 29 stay exactly how they are:
 
@@ -363,7 +368,6 @@ These 29 stay exactly how they are:
 
 **Still to do**
 
-- **Wording tweaks:** Workshop King, Animate Dead, Illusion Magic, Lightning Reflexes, and Skin of Stone, Bones of Iron.
 - **More work:** Bloody Power, Force of Will, Tough It Out, Hardened Resolve, Mind and Body, Medical Training, Enhancement Magic, and Erudite Contemplation. Most of these are priced wrong, now that we know what Stamina and Agency are worth.
 - Then ideas for what's missing.
 

@@ -1,6 +1,6 @@
 # Knacks
 
-*Most of these are done. We're still working on 13 of them, so some of those won't fit the new rules yet.*
+*Most of these are done. We're still working on 8 of them, so some of those won't fit the new rules yet.*
 
 Special abilities you learn, do cool things.
 
@@ -151,13 +151,13 @@ Once each Scene, when you would lose Stamina, you may ignore 1 of that loss.
 
 You ignore any Bad Luck for trick shots. 'Shots' means anything thrown, shot, fired, or otherwise physically launched at a target. 'Trick' means that it would normally suffer because you're trying to hit a small target, bank the shot off of a wall or do some other ricochet trick, or something like that. If a shot is hard to make because it's dark, or something else that can't be fixed by a weird trick shot, then this won't apply. However, if you can think of any way to make the trick shot work, and the GM agrees, you're good.
 
-### Workshop King
+### Scrapcraft
 
 *Level 2*
 
-You have a habit of keeping small parts and scraps with you from various projects. Wires, nails, a little wooden block; no real rhyme or reason to it, but it comes in handy in your line of work. Once per scene you can produce enough pieces to make a small contraption, no larger than an average-sized dog, and which will function for the remainder of the scene. This contraption must be somewhat mechanical in nature, but could be some kind of trap or snare, a pulley or winch, or something else of the sort. If for some reason you need parts for a second device, you can spend 1 Agency to discover you have more than you thought.
+You have a habit of keeping small parts and scraps from various projects. Wires, nails, a little wooden block; no real rhyme or reason to it, but it comes in handy. Once per Scene, you can put together a small mechanical contraption, like a trap, a snare, or a pulley. It can't be larger than an average-sized dog, and it lasts for the rest of the Scene. You can spend 1 Agency to discover you have enough parts for another one.
 
-In addition, separate from the above, you always have something to pick open locks or otherwise manipulate small devices; this ensures you never suffer Bad Luck to such actions for lack of tools.
+You also always have something to pick locks or fiddle with small devices, so you ignore Bad Luck from not having the right tools.
 
 ### Always Prepared
 
@@ -239,7 +239,7 @@ When you would spend a turn Catching Your Breath, you may instead choose to rack
 
 *Level 4*
 
-Your body is tough, inside and out, capable of taking a lot of punishment... and dishing it out. If you get poisoned, stabbed, burned, splashed with acid, or anything of the sort then you're much better at resisting it. When you punch, kick, or strike someone with any part of your body - NOT using any weapons of any kind, even brass knuckles or similar - then it packs a real wallop. If you're strong enough, your hands are even tough enough to dent metal with punches. If this applies directly to an action you take, it's likely enough to give you Good Luck. In situations where you would otherwise have a hard time because of something you can tough out, or because bare hands normally aren't sturdy enough, you ignore any Bad Luck.
+Your body is tough, inside and out. You shrug off poison, blades, fire, and acid much better than anyone should, and your bare hands can dent metal. When that directly helps your action, you have Good Luck. You also ignore Bad Luck from anything you can tough out, or from fighting without a weapon.
 
 Requires: Tough It Out
 
@@ -247,9 +247,9 @@ Requires: Tough It Out
 
 *Level 4*
 
-When you act you do so quickly and decisively, sometimes even catching yourself off-guard by how fast you react to things. This gives you an edge in contests of skill and reaction, as well as ensuring you're rarely caught off-guard and can always adapt to new situations. When you take actions or are in a situation where reaction speed is the primary factor, you have Good Luck.
+You react to things so fast that you sometimes catch yourself off-guard. When speed is what matters most, you have Good Luck.
 
-For any of your actions, you may have them happen in response to anything that occurred since your actions last Round. This doesn't let you interrupt or change anything that happened as part of the GM's description, however it does open up new opportunities for your action. If someone opens a door and charges into the room, while you can't stop them from doing so, you could use your reflexes to have hidden behind the door as it opened so that you could launch a sneak attack against the person.
+You can also have your action happen in response to anything since your last turn. You can't stop or change what the GM described, but you can already have been moving. If someone kicks the door open and charges in, you were hiding behind it.
 
 ### Racketeer
 
@@ -317,9 +317,9 @@ The Power Words are: Nudge, Stop, Gust, Desiccate, Moisten, Reflect, Ferment, Lo
 
 *Level 2*
 
-You have learned the grim art of basic necromancy, able to animate corpses. Curiously, the only part that really stays together is the skeleton, but you can do it on all kinds of animals... including humanoids, if you want. They have the strength of an average creature of their kind, but aren't the most sturdy.
+You have learned the grim art of basic necromancy, able to animate corpses. Curiously, the only part that really stays together is the skeleton. They're as strong as they were in life, but not very sturdy.
 
-At the start of each Chapter, you may find and animate up to 3 skeletons of a humanoid, wolf, cat, or other common creature; these are "free" skeletons you get, in addition to any you may gain access to throughout the Chapter itself. If your action for a round mainly uses the skeletons, rather than them just assisting you as a distraction or something, they use your Magic, but have Bad Luck to whatever they do. Furthermore, when used for a tough or demanding task such as lifting heavy things, destroying things, or fighting, at the end of the Scene the skeleton is destroyed.
+At the start of each Chapter, you may animate up to 3 skeletons of common creatures, like a humanoid, wolf, or cat. You can animate any others you come across, too. When a skeleton does most of the work for your action, use Magic, with Bad Luck. If that work was fighting, breaking things, or heavy lifting, the skeleton falls apart at the end of the Scene.
 
 ### Enhancement Magic
 
@@ -331,9 +331,7 @@ You can use Magic to Support anyone who is making a Strength, Agility, or Grit f
 
 *Level 3*
 
-You can use Magic to create illusionary images and sounds. These might not stand up to a lot of scrutiny, but at least make good distractions or sway someone who won't look too closely.
-
-In addition, you can effortlessly create images and sounds with your magic, regardless of the situation.
+You can use Magic to create illusionary images and sounds, no matter the situation. They might not stand up to a lot of scrutiny, but they make good distractions, or can sway someone who won't look too closely.
 
 ### Nature Magic
 
