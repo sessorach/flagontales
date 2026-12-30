@@ -1,6 +1,6 @@
 # Quests
 
-*Draft 1. All of the numbers are "trying out", and so are secret Quests. We haven't written the secret ones yet, or the chart for which card gets you which Quest.*
+*Draft 1. All of the numbers are "trying out", and so are secret Quests. We've only written one secret one so far, and there's no chart yet for which card gets you which Quest.*
 
 Quests are the way that you gain Experience, which helps you grow your abilities and become even stronger. They represent characters undertaking efforts to improve themselves, make friends, grow their influence as merchants, or increase their abilities in any of a number of ways.
 
@@ -194,6 +194,19 @@ Gain Progress on this when one of you Spotlights in a Round right after one wher
 Gain Progress on this when one of you comforts the other, reassures them, or otherwise provides emotional support.
 
 *Total Progress required: 3*
+
+## The Secret Quests
+
+### Secret Agent
+
+*King of Diamonds*
+
+Gain Progress on this when you complete a step of your secret mission. When you get this Quest, work with the GM to determine the details of your mission. Your mission can be inconvenient for the party, but it can't be against them.
+
+*Total Progress required: 2*
+
+- *Counts:* you've been told to get a certain ring off a certain duke, and the party can't work out why you keep offering to shake his hand.
+- *Doesn't count:* you've been told to poison Ashley.
 
 ## Where these rules came from
 

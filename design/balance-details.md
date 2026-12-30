@@ -100,6 +100,17 @@ This was tried and cut, so it isn't in the script anymore. The numbers are from 
 
 With 1 Headway for a success and 2 for Excelling, a party of 4 gets to 6 within 5 Rounds in 84% of Scenes, and to 7 in 66%.
 
+This is what the [GM guide](gm-guide.md) goes by. It's how often a party gets that much Headway in time:
+
+| | Spotlight succeeds | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|
+| Party of 4 | 87% | 99% | 94% | 84% | 66% |
+| Party of 3 | 81% | 91% | 79% | 59% | 32% |
+| Party of 5 | 90% | 100% | 98% | 94% | 84% |
+| 3 Rounds | 89% | 84% | 57% | 27% | 0% |
+| Difficulty 14 | 64% | 70% | 46% | 25% | 11% |
+| Difficulty 16 | 33% | 10% | 2% | 0% | 0% |
+
 ## Wounds
 
 `python3 scripts/wound_sim.py` prints these. It takes the Rounds from the Agency simulation, with 3 Levels of Aspects, and plays 4 Scenes to a Chapter. The Spotlight loses 1, 2 or 3, and it's a coin flip whether that's Stamina or Willpower. When nobody can Spotlight, everyone loses 1. There's no healing, and nobody holds back because they're hurt.

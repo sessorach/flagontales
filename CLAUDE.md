@@ -15,7 +15,7 @@ This file is for Claude: where things are, what to update, and habits to keep. W
 | `design/design-notes.md` | Principles, every decision and why, what's open, what was dropped | Both | A line or two each |
 | `design/balance.md` | What the numbers say | Designer | Short bullets |
 | `design/balance-details.md` | Tables, assumptions and working | Claude | As long as it needs to be |
-| `design/gm-notes.md` | Advice for running the game, until there's a GM guide | Both | Short bullets |
+| `design/gm-guide.md` | Draft GM guide: what the game's balanced around, advice, and ideas for supporting secret Quests | Both | Short bullets and tables |
 | `design/backlog.md` | Ideas to keep for later | Both | A line or two each |
 | `design/review-queue.md` | Rules text the designer hasn't read yet | Designer | One line each |
 | `index.html`, `rulebook.html`, `assets/` | The site. It reads `rulebook/` when it loads, so there's no copy of the rules to update | Players | - |
@@ -35,6 +35,8 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - **A simulation gets run:** the short answer in `balance.md`, the table and assumptions in `balance-details.md`, and the code in `scripts/`. Don't leave a simulation in a temp folder.
 - **A chapter gets added:** link it in `rulebook/README.md`, which is where the site gets its chapter list.
 - **A cap, an Experience cost, or a Stamina, Willpower or Wound number changes, or the layout of `03-skills.md`, `aspects.csv`, `knacks.md` or `items.md` does:** check the site too. Those numbers are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
+- **A secret Quest gets approved:** the Quests chapter, and some ideas for running it in `gm-guide.md`.
+- **A number the GM guide uses changes** (Headway, Difficulty, Scene or Chapter length, Wounds, Experience): `gm-guide.md` too.
 - **The designer approves or reads some text:** take it off the review queue.
 - **The designer uploads old material:** save a copy in `archive/` and don't just read it. Ask first if it's a big pile.
 - **A long session is about to be compacted or end:** get everything that's been settled into the design notes first.

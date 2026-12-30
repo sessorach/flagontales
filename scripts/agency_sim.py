@@ -165,13 +165,13 @@ def scene_stats(party=4, start=3, refill=2, keep=True, chapter=4, cost=3, rounds
         "leads": {n: leads_per_character.count(n) / len(leads_per_character) for n in range(rounds + 1)},
         "logs": logs,  # per Scene, a (who led, Headway) pair for each Round, or (None, 0) if nobody could
         "mean_headway": sum(headway_per_scene) / scenes,
-        "headway": {goal: sum(h >= goal for h in headway_per_scene) / scenes for goal in (5, 6, 7, 8)},
+        "headway": {goal: sum(h >= goal for h in headway_per_scene) / scenes for goal in range(3, 9)},
     }
 
 
 def show(label, **options):
     s = scene_stats(**options)
-    goals = " ".join(f"{goal}:{share:.0%}" for goal, share in s["headway"].items())
+    goals = " ".join(f"{goal}:{share:.0%}" for goal, share in s["headway"].items() if goal >= 5)
     print(f"{label:42} dry {s['dry']:4.0%}  dry Rounds {s['dry_rounds']:.2f}  Spotlight succeeds {s['success']:4.0%}  "
           f"extra spent {s['extra']:4.1f}  gained each {s['gained']:.1f}  Headway {goals}")
 
@@ -223,6 +223,15 @@ def main():
     show("7 Rounds in a Scene", rounds=7)
     show("7 Scenes in a Chapter", chapter=7)
     show_highlights()
+
+
+    print("\nHeadway for the GM guide: how often a party gets that much in time")
+    for label, options in (("Party of 4", {}), ("Party of 3", dict(party=3)), ("Party of 5", dict(party=5)),
+                           ("3 Rounds", dict(rounds=3)), ("Difficulty 14", dict(difficulty=14)),
+                           ("Difficulty 16", dict(difficulty=16))):
+        s = scene_stats(**options)
+        goals = " ".join(f"{goal}:{share:.0%}" for goal, share in s["headway"].items())
+        print(f"{label:42} Spotlight succeeds {s['success']:4.0%}  Headway {goals}")
 
 
 if __name__ == "__main__":

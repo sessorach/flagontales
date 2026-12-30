@@ -14,7 +14,7 @@ The other pages:
 - [Balance notes](balance.md): what the numbers say, with the [long version](balance-details.md) separate
 - [Backlog](backlog.md): ideas we like and aren't using yet
 - [Aspect ideas](../rulebook/aspect-ideas.md): new Aspects to pick from
-- [GM notes](gm-notes.md): advice for running the game
+- [GM guide](gm-guide.md): a draft for whoever's running it, with what the game's balanced around
 - [Review queue](review-queue.md): rules text Stephen hasn't read yet
 
 **Keeping this current:** every decision goes in here in the same commit that changes the rules, with the reason and what it replaced. When something gets cut, it moves to [Tried and dropped](#tried-and-dropped) instead of disappearing.
@@ -65,7 +65,7 @@ What everything else gets checked against.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
-8. **Quests.** The general rules and 24 Quests are drafted. Next is Secret Agent, then writing secret ones.
+8. **Quests.** The general rules and all 25 old Quests are drafted. Next is writing 11 more secret ones.
 9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
@@ -300,7 +300,8 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Settled** (2026-12-30)
 
-- **24 of the 25 old Quests are in,** and most only needed new Progress numbers. Secret Agent is the one that's left.
+- **All 25 of the old Quests are in,** and most only needed new Progress numbers.
+- **Secret Agent is a secret Quest now,** on the King of Diamonds, since Diamonds is the Subtle suit. The mission can't be against the party, so nobody has to betray anybody.
 - **Looks Like It's Time to Pull My Weight** is for doing something somebody else is better at. It used to need two Spotlights in one Round.
 - **Pushing Through the Dark and Uncertain Times** also counts Spotlighting while you have a Wound. Gaining 2 Wounds is a lot to ask for 5 Experience.
 
@@ -315,7 +316,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Open**
 
-- Which card gets you which Quest. There might not be enough for all 54.
+- Which card gets you which Quest. There might not be enough for all 54, but two number cards could share one.
 
 **What's in the old drafts**
 

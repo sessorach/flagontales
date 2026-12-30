@@ -21,6 +21,7 @@ These are simulations, and people at a table talk to each other and plan ahead. 
 - **The Spotlight succeeds about 87% of the time** at Difficulty 12, with everyone Supporting.
 - **Replacing a flip is much stronger than Burning,** but it takes a high card. Low cards are for Burning.
 - **6 Headway is about right for a normal Scene.** A party gets there within 5 Rounds about 84% of the time.
+- **Difficulty is touchy.** Going from 12 to 14 takes a new party's Spotlight from 87% to 64%, and 16 is 33%.
 - **Bad Luck costs about 1 Agency when you Spotlight,** and only about a quarter of that on a throwaway Support.
 
 ## What things are worth
