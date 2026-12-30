@@ -40,5 +40,6 @@ Text copied straight from the archive isn't listed, and neither is anything that
 ## [Stamina, Willpower and Wounds](../rulebook/06-stamina-willpower-and-wounds.md)
 
 - **Losing Them.** The amounts are approved. The wording is new, and so is the last line about Knacks.
+- **Death or Glory!** New: the last paragraph.
 - **Counting from the new maximum,** under Wounds. New line, to clear that up.
 - **Example.** New.

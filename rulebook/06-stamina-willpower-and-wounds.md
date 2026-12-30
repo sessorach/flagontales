@@ -41,7 +41,7 @@ If you would be removed from the Scene for losing all of your Stamina or Willpow
 
 Remove two of your Wounds of your choice, gain 3 Agency, and set your Stamina and Willpower to each of their maximums if they're below them. However, for the rest of the Chapter your life is on the line - if you are reduced to 0 Stamina or Willpower, your character will be permanently removed from the game. The exact narrative reason for this should be negotiated with the GM to allow for an appropriate character exit, and may not happen immediately, but the character will not be playable regardless.
 
-While your life is on the line, you can't spend your last Stamina or Willpower on an ability. If you're going out, it should be to something worth telling a story about.
+While your life is on the line, you can't spend your last Stamina or Willpower on an ability. If you're going out, it should be to something worth telling a story about. For the same reason, you don't lose anything when nobody can Spotlight.
 
 ## Example
 
@@ -53,4 +53,4 @@ In the next Scene there's another ogre. If she fails again, she'll have a second
 
 ## Where these rules came from
 
-The 7 of each, Wounds, recovering and running out are the same in every version, and the wording is mostly the 2021 site's. How much the Spotlight loses is from a table in the 2020 balance notes. What happens when nobody can Spotlight is new. Death or Glory! is the 2021 site's too, and not being able to spend your last Stamina or Willpower during it is new.
+The 7 of each, Wounds, recovering and running out are the same in every version, and the wording is mostly the 2021 site's. How much the Spotlight loses is from a table in the 2020 balance notes. What happens when nobody can Spotlight is new. Death or Glory! is the 2021 site's too, and the paragraph after that is new.

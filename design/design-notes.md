@@ -54,6 +54,7 @@ What everything else gets checked against.
 18. **Copy the old wording when in doubt.** Only rewrite something when it helps in some way.
 19. **Say things one way.** The wording rules are [below](#how-to-word-things).
 20. **The archive stays as it was.** New rules go in new documents.
+21. **There aren't many rules, so the ones we have can be a little more detailed.** FlagonQuest has a lot of them, like jump distances, and has to keep each one trimmed down. Here most of that is up to the story: say what you're doing, make the check, and that's how well it went. A corner case is fine if it stops something that would feel bad.
 
 ## Where we are
 
@@ -255,10 +256,10 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **When nobody can Spotlight, everyone loses 1.** The old rules treat that Round as a failure and don't say who loses anything. One person losing 3 is a Wound every time, and new parties run dry in close to half of their Scenes. The rest of that rule is under [Agency](#agency-and-the-spotlight).
 - **Death or Glory! is back,** with the 2021 text. It's in 2020 and the 2022 design notes too, and never made it into the 2022 rulebook. (2026-12-30)
 - **You can't spend your last Stamina or Willpower during Death or Glory!** If you're going out, it should be to something worth telling a story about.
+- **During Death or Glory!, you don't lose anything when nobody can Spotlight.** That 1 could be your last. It's a specific carve-out and it'll almost never come up, but it would feel really bad if it did.
 
 **Open**
 
-- **Dying because nobody could Spotlight.** With 2 Wounds in one of them, the 1 that everyone loses could be your last, and that's not much of a story either. **Claude:** it could skip anybody whose life is on the line.
 - **Shorter names,** maybe later. Stephen's fine with these for now, and three syllables is a bit much. **Claude** suggested Vigor with Moxie, Marbles or Resolve, and Body with Morale.
 - **What Supporting can cost.** Right now nothing, so only the Spotlight gets hurt.
 
