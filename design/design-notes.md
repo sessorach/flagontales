@@ -74,6 +74,7 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 
 **Settled**
 
+- **It's a game for the table, in narrative time.** The cards in hand, the bidding and the back and forth are what make it fun. Playing by post would be its own project, and it's in the [backlog](backlog.md). (2026-12-30)
 - Round, Scene, Chapter and Act, the way the 2022 rulebook has it. A Chapter is usually one session. In 2020 a session was an Act and the bigger arc was a Plot.
 
 ## Agency and the Spotlight
@@ -283,11 +284,28 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Open**
 
-- How much Experience a Quest gives. None of the drafts say.
+- What Quests pay. The 2020 balance notes say 5 for each Quest and 10 for a main one that takes 3 sessions, which goes from 50 to 250 over 24 sessions.
 
 ## Quests
 
-Not started.
+**What they're for** (2026-12-30)
+
+- **A Quest adds some flavor to your personal development.** It should challenge you to do weird things you wouldn't normally do, and never make your character betray who they are.
+- **The whole party should want to help.** Everyone has to finish before anybody gets a new one, so judge a sticky Quest assuming they're all trying to get it done.
+- **Failing a Spotlight stays,** as the Black Joker. It's the worst card in the deck, and you have to go out of your way to do it, but you can: use a poor Skill, have nobody Support you, swap in a low card. Then you get to figure out how to make that fun.
+- **The draw is part of it.** Everyone flips for their Quest, a bit like a tarot reading.
+- **New Quests about once per session,** if that's 3 or 4 hours at the table. They don't have to line up with the sessions.
+- **The Party Quest is whatever's driving the party right now,** and it gets everyone a steady trickle of Experience.
+- **A campaign is about 25 sessions.** That's one a week for around 6 months.
+
+**Open**
+
+- What they pay, and what 250 Experience looks like on a character.
+- Secret Quests. Maybe a quarter of them are face down, and there's some kind of penalty for revealing yours. There have to be enough of them that it's hard to guess which one it is.
+
+**What's in the old drafts**
+
+- The small Progress numbers on the 2021 site were for playing by post, so don't use those. The 2020 ones are for the table.
 
 - Personal Quests come from flipping a card, and the chart that says which card gets you which Quest was never finished. The 2020 draft does group them by suit. The 2022 rulebook doesn't have Quests.
 - One Quest can't happen with a single Spotlight: Looks Like It's Time to Pull My Weight, which is the Quest version of Cynicism.
