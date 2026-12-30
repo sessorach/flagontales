@@ -59,10 +59,10 @@ Call this when you take an unnecessary risk and it pays off. Gain X Agency, once
 
 Call this when you follow someone else's plan or instructions, faithfully, without changing anything. Gain 1 Agency, up to X times per Scene.
 
-> **Suggested change:** only when you'd rather do something else. Say what your character wants to do, then do what you were told. Without this, it pays for almost any Support.
->
-> - *Counts:* you say you could take all three of them, then wait by the horses like you were asked.
-> - *Doesn't count:* the plan was already your favorite thing to do.
+Somebody has to actually ask you to do it. Say how you're sticking to it, especially when it'd be easier not to.
+
+- *Counts:* you were told to wait by the horses, so you're waiting by the horses, even though it's pouring and you can hear the fight from here.
+- *Doesn't count:* you help out however you feel like, and it happens to fit the plan.
 
 ### Rage
 
