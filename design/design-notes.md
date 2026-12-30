@@ -199,7 +199,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 | 12 | Cynicism | Steady, for pointing out what's wrong with the plan and Supporting it anyway (2026-12-28) | The old one needed two Spotlights. This one's up to you, and it gives people something to do while they Support. |
 | 13 | Dedication | Keep, but somebody has to ask you to do it (2026-12-30) | Otherwise it pays for almost any Support. |
 | 14 | Inquisitive | Windfall, and spotting a weak point or a way out in a fight counts (2026-12-30) | It waits on a moment, so it should pay off when the moment comes. |
-| 15 | Kind Heart | Not yet | **Claude:** Windfall, since it waits on a moment. |
+| 15 | Kind Heart | Windfall, and the kindness doesn't have to work (2026-12-30) | It makes for a fun pivotal moment in a Scene. |
 | 16 | Survivor | Not yet | It needs the Wound rules. Half of it pays at the start of the next Scene for now, because it used to pay right before you'd lose it. |
 
 The numbers for each one are in the [Aspects table](../rulebook/aspects.csv).

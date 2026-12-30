@@ -36,4 +36,4 @@ Text copied straight from the archive isn't listed, and neither is anything that
 
 - **Calling an Aspect.** Partly from 2020. New: the GM saying no, close ones going to the player, Calling not using up your turn, and agreeing on examples.
 - **Distaste.** New lines about picking something that'll come up.
-- **Kind Heart and Survivor.** Clearer triggers and new examples. We're getting to these one at a time.
+- **Survivor.** The last one of the 16 to go through.

@@ -113,7 +113,9 @@ If the GM just told the party something they didn't know, or the party is now go
 
 ### Kind Heart
 
-Call this when you deliberately take a kind, compassionate action in a situation where being aggressive, confrontational, or violent would be easier or more appropriate. Gain 1 Agency, up to X times per Scene.
+Call this when you deliberately take a kind, compassionate action in a situation where being aggressive, confrontational, or violent would be easier or more appropriate. Gain X Agency, once per Scene.
+
+It doesn't have to work, and they don't have to deserve it.
 
 - *Counts:* you bandage up the bandit before asking where the camp is.
 - *Doesn't count:* you're nice to a shopkeeper who's been nothing but nice to you.
@@ -190,6 +192,7 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 - **Gambler** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Distaste** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Inquisitive** pays X Agency once per Scene, and used to pay 1 at a time.
+- **Kind Heart** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now. It's for grumbling and helping anyway.
 - **Heroism** used to wait for a Spotlight action to fail in the Round before. Now somebody just has to need saving.

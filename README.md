@@ -14,7 +14,7 @@ One entry per day, newest first. `git log` has the details.
 
 ### 2026-12-30 - A site to read it on
 
-Built a site for the game, styled after FlagonQuest's. It has the rulebook, pages for Aspects, Knacks and items, and a character builder and sheet. Techniques are called Knacks now, and those and the items are still the 2022 text. Dedication and Inquisitive are settled too, so that's 14 of the 16 original Aspects done.
+Built a site for the game, styled after FlagonQuest's. It has the rulebook, pages for Aspects, Knacks and items, and a character builder and sheet. Techniques are called Knacks now, and those and the items are still the 2022 text. Dedication, Inquisitive and Kind Heart are settled too, so that's 15 of the 16 original Aspects done.
 
 ### 2026-12-28 - Easier hero moments
 
