@@ -31,9 +31,12 @@ You can sense things without having to see them. Maybe you have very good hearin
 
 ### Covert Operative
 
-*Level 1*
+*Level 2*
 
 Thanks to your intuition and training in secretive arts, others rarely manage to eavesdrop on you or notice your machinations. As a result, you ignore Bad Luck for anything secret or stealthy you do.
+
+- *Counts:* you sneak across a creaky floor in armor, or plot a robbery out loud in a crowded tavern.
+- *Doesn't count:* you've already been spotted, and now you're running.
 
 ### Eat Anything
 

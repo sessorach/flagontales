@@ -12,6 +12,8 @@ At the end of each Chapter, you may exchange one (1) Level in an Aspect for one 
 
 For Aspects where you choose something for them - a habit or catchphrase, for example - you may choose multiple versions of the same Aspect. These are then treated as separate Aspects, each with its own Level. The GM should work with you to make sure that whatever you choose is going to be relevant enough to the game.
 
+If an Aspect gives you Bad Luck or some other penalty, nothing else can let you ignore, reduce, or remove it. It's part of the story. Good Luck still cancels out Bad Luck like normal. *(Trying out.)*
+
 ## Calling an Aspect
 
 When an Aspect becomes relevant, you can **Call** that Aspect and explain how your character plays to it. Say it out loud when it happens, so everyone knows, then gain your Agency.

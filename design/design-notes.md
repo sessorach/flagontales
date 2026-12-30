@@ -177,6 +177,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 - **Each one has an example that counts and one that doesn't,** so the GM and the player are on the same page.
 - **One limit for everything.** Each Aspect can give you up to its Level in Agency per Scene. It used to be written out on every Aspect, two different ways. (2026-12-30)
 - **Steady or Windfall.** Steady gains 1 Agency each time you Call it. Windfall gains X Agency, which uses up the limit all at once.
+- **You can't ignore a penalty from an Aspect.** The whole point is that it's supposed to apply. Otherwise you'd take the Knack for sneaking and use Rage whenever you sneak, and that's boring. It's a rule for Aspects, so the Knacks don't have to bring it up. (2026-12-30)
 - **The GM helps you choose.** If an Aspect has you pick something, the GM works with you to make sure it's going to be relevant enough to the game.
 
 **Trying out**
@@ -187,6 +188,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 
 **Open**
 
+- Does Good Luck still cancel Bad Luck you get from an Aspect? **Claude:** yes. That's how every flip works, and the numbers for Rage and Vice count on it.
 - Which of the [new ideas](../rulebook/aspect-ideas.md) to add. The negative side of the 2020 grid is the thinnest.
 - Should each Aspect only work once per Round? **Claude:** probably not. FlagonQuest avoids once-per-round limits, because they mostly add bookkeeping. The limit per Scene already caps it.
 
@@ -339,12 +341,13 @@ We're going through all 47 Knacks one at a time, in order. Items aren't started.
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 - **Niche, narrative Knacks are cheap.** Most people won't take one unless it fits their character, and it won't come up a ton. When it does, they get to be the one with the silver bullet. (2026-12-30)
 
-**Decided so far** (2 of 47)
+**Decided so far** (3 of 47)
 
 | Knack | Level | What changed |
 |---|---|---|
 | **Beast-speaker** | 1 | Shorter. The old text hedged a lot, and now animals work like anybody else you'd talk to: they might need convincing, or want something for it. |
 | **Blindsight** | 1 | Shorter, and it ignores Bad Luck instead of "any problems", to match the other Knacks. |
+| **Covert Operative** | 2 | Was Level 1. Ignoring Bad Luck doesn't make you better at sneaking, it makes you reliable when things are stacked against you. So it's an investment for a proper rogue, and won't save a barbarian who wants to be a little sneakier. |
 
 **From the old drafts**
 
