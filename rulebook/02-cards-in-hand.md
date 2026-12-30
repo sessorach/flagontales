@@ -15,7 +15,7 @@ The whole party shares a deck of playing cards. This should be a 54-card deck, w
 - **Flip**: turn over the top card of the deck, note the value of it, then put it in the discard pile.
 - **Discard Pile**: once the deck runs out, you shuffle the discard pile back into the deck.
 
-At the start of each Scene, discard your hand, then gain 3 Agency.
+You keep your hand between Scenes. At the end of each Chapter, everyone discards their hand, and the whole deck gets shuffled back together.
 
 ## Suits
 

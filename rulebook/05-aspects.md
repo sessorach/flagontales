@@ -135,7 +135,7 @@ Call this when something bad happens to someone else in your party, and not to y
 
 Say how you got out of it.
 
-If you end a Scene without gaining a Wound, and you haven't hit this Aspect's limit, start the next Scene with 1 extra Agency.
+If you end a Scene without gaining a Wound, and you haven't hit this Aspect's limit, gain 1 Agency.
 
 - *Counts:* the ogre throws Browndog through a table, and you'd already ducked.
 - *Doesn't count:* you're the one who threw Browndog.
@@ -198,5 +198,5 @@ Be specific about how it's going to go wrong. If it does, say "I told you so", a
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now. It's for grumbling and helping anyway.
 - **Heroism** used to wait for a Spotlight action to fail in the Round before. Now somebody just has to need saving.
 - **Perfectionist** paid for a whole Scene without failing, which almost never happens. Now it's two successes in a row.
-- **Survivor** used to need somebody to gain a Wound. The bonus for ending a Scene without one paid right before you'd lose it, and now you only get it if you haven't hit the limit.
+- **Survivor** used to need somebody to gain a Wound. You also get a bonus for ending a Scene without one, and now that's only if you haven't hit the limit.
 - **The limit** is the same for every Aspect now. Each one used to have its own line about it.

@@ -1,6 +1,6 @@
 # Quests
 
-*Draft 1. All of the numbers are "trying out", and so are secret Quests. The Quests themselves aren't here yet.*
+*Draft 1. All of the numbers are "trying out", and so are secret Quests. We haven't written the secret ones yet, or the chart for which card gets you which Quest.*
 
 Quests are the way that you gain Experience, which helps you grow your abilities and become even stronger. They represent characters undertaking efforts to improve themselves, make friends, grow their influence as merchants, or increase their abilities in any of a number of ways.
 
@@ -19,7 +19,7 @@ Quests, by themselves, are fairly straightforward and only include a bit of info
 
 At the start of a campaign, everyone will gain a **Personal Quest**. The GM shuffles a deck and flips a card for each of you where nobody else can see it, then hands out the Quests that match. On occasion the GM might assign specific Quests to characters instead.
 
-Your Quest might be something your character wouldn't normally do. That's the idea. If you don't like your Quest, you may start your next Scene with 2 less Agency and have the GM flip another one to replace it.
+Your Quest might be something your character wouldn't normally do. That's the idea. If you really don't like your Quest, you may gain a Willpower [Wound](06-stamina-willpower-and-wounds.md#wounds) to have the GM flip another one to replace it. The Wound lasts until the end of the next Chapter you play, and you have to keep the new Quest.
 
 Once everyone in the party has completed their Personal Quests, the party can **Hand In** their Quests. Everyone gains 5 Experience and a new Personal Quest. Sometimes the party has to wait to Hand In Quests, though, with the GM delaying it until a break in the action happens; in between certain Scenes, at the end of a Chapter, or some other time where the party would have the time to trade in Quests.
 
@@ -41,6 +41,160 @@ The party will almost always have a **Party Quest**. This is a single Quest that
 
 Each time the party finishes a big step of their Party Quest, everyone gains 2 Experience. You don't have to wait to Hand it In.
 
+## The Quests
+
+### I Have a Bad Feeling Today Isn't Going to Be My Day
+
+Gain Progress on this whenever you fail a Spotlight action. You have a bad feeling about how today's going to go...
+
+*Total Progress required: 1*
+
+### Summon the Courage From Within
+
+Gain Progress on this for each Agency you gain from your Aspects.
+
+*Total Progress required: 8*
+
+### Give It Your All!
+
+Gain Progress on this for each Agency you spend.
+
+*Total Progress required: 15*
+
+### I Know It Might Sound Strange, But Hear Me Out...
+
+Gain Progress on this when your Spotlight actions take the party in a new direction.
+
+*Total Progress required: 2*
+
+### Pushing Through the Dark and Uncertain Times
+
+Gain Progress on this for each Wound you gain, and each time you Spotlight while you have a Wound.
+
+*Total Progress required: 2*
+
+- *Counts:* the ogre breaks a chair over Browndog, and next Scene she gets back up and Spotlights anyway.
+- *Doesn't count:* Browndog has a Wound, and spends the rest of the night Supporting from under a table.
+
+### I Heard This Really Great Line
+
+Gain Progress on this when you find an opportunity to use a funny quip that got stuck in your head.
+
+*Total Progress required: 3*
+
+### A Sudden and Terrible Craving
+
+Gain Progress on this when you go out of your way to indulge in a sudden, hopefully temporary craving.
+
+*Total Progress required: 3*
+
+### Focus and Commit to What's Important
+
+Gain Progress on this when you Succeed at a Spotlight Action.
+
+*Total Progress required: 3*
+
+### Anything Worth Doing Is Worth Doing Well
+
+Gain Progress on this when you Excel at a Spotlight Action.
+
+*Total Progress required: 2*
+
+### Okay, Let's Look Over the Plan Once More...
+
+Gain Progress on this when you help the party lay out a detailed plan.
+
+*Total Progress required: 2*
+
+### Sometimes I Think, You Know, I'm Better Than That
+
+Gain Progress on this when you take the moral high road rather than stooping to someone else's level, involving yourself in an argument, lashing out at someone, or otherwise maintain control over your emotions and manners.
+
+*Total Progress required: 3*
+
+### Consider Yourself Lucky, I'm in a Good Mood
+
+Gain Progress on this when you show mercy or restraint to someone, or otherwise use less force than is required.
+
+*Total Progress required: 2*
+
+### Rock in a Raging Storm
+
+Gain Progress on this when you succeed on a Support action.
+
+*Total Progress required: 6*
+
+### Maybe if I Split It With Them, They Won't Mind...
+
+Gain Progress on this when you focus on gaining wealth, even to the exclusion of your other goals.
+
+*Total Progress required: 2*
+
+### That's Not Good; I'd Better Handle This One
+
+Gain Progress on this when you declare a Spotlight action in a round right after one where someone in the party failed a Spotlight action.
+
+*Total Progress required: 1*
+
+### Looks Like It's Time to Pull My Weight
+
+Gain Progress on this when you Spotlight to do something that somebody else in the party is better at.
+
+*Total Progress required: 2*
+
+- *Counts:* Beornhard insists on picking the lock himself, while Jackal stands there holding the lockpicks.
+- *Doesn't count:* Beornhard kicks the door down, because that's what he's good at.
+
+### I Feel Like Some Panache Today
+
+Gain Progress on this when you succeed on an action intended, at least in part, to impress others, look flashy, or otherwise show off.
+
+*Total Progress required: 5*
+
+### I Felt Like Being a Bit Spicy Today, What Can I Say
+
+Gain Progress on this when you take an unnecessary risk and it pays off.
+
+*Total Progress required: 3*
+
+### Voted Most Likely to Succeed
+
+Gain Progress on this whenever you come up with the perfect solution to a problem, and everyone talks about how great you are.
+
+*Total Progress required: 1*
+
+## The Friendship Quests
+
+### I'm With You in Spirit
+
+Gain Progress on this for each Agency you spend for an action that Supports the other character.
+
+*Total Progress required: 4*
+
+### Wait 'Til the Others Get a Load of This!
+
+Gain Progress (1 total) on this when the two of you execute a plan by yourselves. This will usually (but not always!) take the form of one of you Spotlighting and the other Supporting them, with nobody else Supporting either of you.
+
+*Total Progress required: 2*
+
+### Alright, Just Like We Practiced!
+
+Gain Progress on this when your actions help develop or show off your teamwork and how your abilities work well together.
+
+*Total Progress required: 4*
+
+### Good Work, I'll Take It From Here
+
+Gain Progress on this when one of you Spotlights in a Round right after one where the other Spotlighted.
+
+*Total Progress required: 3*
+
+### Don't Stress It, I'm Here for You
+
+Gain Progress on this when one of you comforts the other, reassures them, or otherwise provides emotional support.
+
+*Total Progress required: 3*
+
 ## Where these rules came from
 
-Most of the wording is from the 2021 site. Personal Quests paying 5 is from the 2020 balance notes. Those had the main Quest pay 10 every 3 sessions, and now it pays as you go. Secret Quests are new, and so is the GM dealing them out. Replacing a Quest used to cost 2 Agency on the spot.
+Most of the wording is from the 2021 site. Personal Quests paying 5 is from the 2020 balance notes. Those had the main Quest pay 10 every 3 sessions, and now it pays as you go. Secret Quests are new, and so is the GM dealing them out. Replacing a Quest for a Willpower Wound is from 2020, and how long the Wound lasts is new. Most of the Quests are in their 2021 wording, with bigger Progress numbers so they take about a session.

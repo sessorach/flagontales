@@ -33,14 +33,14 @@ def luck_on_paper():
 
 def show_agency():
     print(f"Good Luck on paper: {luck_on_paper():.2f}")
-    print("\n1 more Agency each at the start of a Scene, value per Agency")
+    print("\n1 more Agency each at the start of every Scene, value per Agency")
     only_lead = dict(burn=False, replace=False, outbid=False)
     ways = (("Only for Spotlighting", only_lead), ("Spotlighting and Burning", dict(replace=False, outbid=False)),
             ("Spotlighting and replacing", dict(burn=False, outbid=False)), ("Everything", {}))
     for difficulty in (10, 12, 14):
         for label, ways_to_spend in ways:
             options = dict(difficulty=difficulty, **ways_to_spend)
-            gain = headway(start=4, **options) - headway(**options)
+            gain = headway(start=4, refill=3, **options) - headway(**options)
             print(f"  Difficulty {difficulty}, {label:28} {gain / PARTY / one_flip(**options):.1f}")
 
 

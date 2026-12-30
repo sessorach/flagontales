@@ -32,7 +32,7 @@ def chapter_stats(party=4, rounds=5, scenes=SCENES_PER_CHAPTER, losses=(3, 2, 1)
         Agency isn't counted.
     """
     rng = random.Random(SEED)
-    logs = scene_stats(party=party, rounds=rounds, difficulty=difficulty, scenes=chapters * scenes, **agency)["logs"]
+    logs = scene_stats(party=party, rounds=rounds, difficulty=difficulty, scenes=chapters * scenes, chapter=scenes, **agency)["logs"]
     wounds = out = unhurt = missed = 0
     any_out = wiped = 0
     risked = died = 0

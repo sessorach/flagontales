@@ -65,7 +65,7 @@ What everything else gets checked against.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
-8. **Quests.** The general rules are drafted. Next is going through the 25 we have, then writing secret ones.
+8. **Quests.** The general rules and 24 Quests are drafted. Next is Secret Agent, then writing secret ones.
 9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
@@ -82,7 +82,7 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 | | 2020 | 2021 | 2022 | Now |
 |---|---|---|---|---|
 | Called | Agency, then Spirit | Spirit | Cards in hand | Agency, and it's the cards in your hand |
-| You start with | 3, reset every Scene | 3 per Chapter, plus 1 per Scene | 3 per Chapter, plus 1 per Scene | 3, reset every Scene |
+| You start with | 3, reset every Scene | 3 per Chapter, plus 1 per Scene | 3 per Chapter, plus 1 per Scene | 3 per Chapter, plus 2 per Scene after the first |
 | To Spotlight | 3 | 3 | 3 | 3 |
 | Catching Your Breath | Mentioned, no number | 1 | 1 | 1 |
 | One Good Luck | 1 | 1 | 1 card, spent after you flip, to flip a replacement | 1, spent before you flip |
@@ -90,6 +90,7 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 **Settled**
 
 - **Aspects are the main way to get Agency back.**
+- **You keep your Agency between Scenes.** Everyone gains 3 at the start of a Chapter and 2 at the start of each Scene after that, and loses it all when the Chapter ends. It goes with Stamina, Willpower and Wounds: you manage all of it over a Chapter, then rest and get it back. (2026-12-30)
 - **Supporting is the default action,** since it's what people do in every Round they aren't Spotlighting. It doesn't pay by itself, but your Aspects can pay you while you do it. Paying everyone for Supporting tested badly: the party never ran low, so nobody ever needed the quiet player.
 - **Catching Your Breath gets you 1 Agency,** and it's only the backup plan for when the party runs dry.
 - **One character Spotlights each Round.** The 2022 rulebook says this too. The site allowed more than one, and the 2020 draft goes back and forth. It broke Cynicism and one Quest, and none of the Techniques.
@@ -101,7 +102,7 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 
 **Open**
 
-- Small parties run dry a lot. **Claude:** letting a party of 3 Spotlight for 2 instead of 3 tested better than giving them a bigger start.
+- Small parties run dry a lot. **Claude:** letting a party of 3 Spotlight for 2 instead of 3 tested better than giving them more to start with, or 3 every Scene.
 
 ## Cards in hand
 
@@ -113,7 +114,6 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 - **You can Burn Agency for Good Luck** before you flip. Low cards are good for this. Throwing extra cards at a flip is good, and should happen.
 - **You can only spend cards on your own flips.** See [Tried and dropped](#tried-and-dropped).
 - **Outbidding settles who gets the Spotlight.** The winner has to spend everything they bid as Good Luck on that flip, so it takes real commitment. The loser keeps theirs.
-- **You start each Scene with 3.** Starting with 4 tested safer. 3 won because Aspects are supposed to do the refilling, and characters buy more of them as they level up.
 
 **Trying out**
 
@@ -255,7 +255,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Trying out**
 
-- **When nobody can Spotlight, everyone loses 1.** The old rules treat that Round as a failure and don't say who loses anything. One person losing 3 is a Wound every time, and new parties run dry in close to half of their Scenes. The rest of that rule is under [Agency](#agency-and-the-spotlight).
+- **When nobody can Spotlight, everyone loses 1.** The old rules treat that Round as a failure and don't say who loses anything. One person losing 3 is a Wound every time, and new parties run dry in about a third of their Scenes. The rest of that rule is under [Agency](#agency-and-the-spotlight).
 - **Death or Glory! is back,** with the 2021 text. It's in 2020 and the 2022 design notes too, and never made it into the 2022 rulebook. (2026-12-30)
 - **You can't spend your last Stamina or Willpower during Death or Glory!** If you're going out, it should be to something worth telling a story about.
 - **During Death or Glory!, you don't lose anything when nobody can Spotlight.** That 1 could be your last. It's a specific carve-out and it'll almost never come up, but it would feel really bad if it did.
@@ -284,7 +284,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Open**
 
-- **Agency at higher levels.** With about 5 Aspect Levels each, the party almost never runs dry, and Agency being scarce is what gets people to share. It won't matter for the first several sessions.
+- **Agency at higher levels.** With about 5 Aspect Levels each, the party almost never runs dry, and Agency being scarce is what gets people to share. In the simulation the quiet player hardly ever leads by then. It won't matter for the first several sessions.
 
 ## Quests
 
@@ -298,8 +298,15 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **The Party Quest is whatever's driving the party right now,** and it gets everyone a steady trickle of Experience.
 - **A campaign is about 25 sessions.** That's one a week for around 6 months.
 
+**Settled** (2026-12-30)
+
+- **24 of the 25 old Quests are in,** and most only needed new Progress numbers. Secret Agent is the one that's left.
+- **Looks Like It's Time to Pull My Weight** is for doing something somebody else is better at. It used to need two Spotlights in one Round.
+- **Pushing Through the Dark and Uncertain Times** also counts Spotlighting while you have a Wound. Gaining 2 Wounds is a lot to ask for 5 Experience.
+
 **Trying out** (2026-12-30)
 
+- **Replacing a Quest costs a Willpower Wound** that lasts through the next Chapter, and you have to keep the new one. You shouldn't be stuck with a Quest you really don't like, but you also shouldn't get to roll until you get one you like.
 - **A Personal Quest pays 5,** about once a session, like in 2020.
 - **The Party Quest pays 2 for each big step,** also about once a session. In 2020 it was 10 every 3 sessions. Paying as you go keeps people from feeling stuck, even if they are a little bit.
 - **You'd be at about 225 total after 25 sessions,** counting what you start with, or closer to 200 if some Quests run long. The 2020 notes aim for 250.
@@ -308,7 +315,6 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Open**
 
-- Replacing a Quest you don't like cost 2 Spirit in 2021. Agency goes back to 3 every Scene now, so that'd be free between Scenes. **Claude:** you start your next Scene with 2 less instead.
 - Which card gets you which Quest. There might not be enough for all 54.
 
 **What's in the old drafts**
@@ -316,7 +322,6 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - The small Progress numbers on the 2021 site were for playing by post, so don't use those. The 2020 ones are for the table.
 
 - The chart that says which card gets you which Quest was never finished. The 2020 draft does group them by suit. The 2022 rulebook doesn't have Quests.
-- One Quest can't happen with a single Spotlight: Looks Like It's Time to Pull My Weight, which is the Quest version of Cynicism.
 - Wait 'Til the Others Get a Load of This! still works, but it gets harder. If only one friend Supports the Spotlight, everyone else has to sit the Round out.
 
 ## Knacks and items
@@ -363,7 +368,8 @@ These got a real look. That doesn't mean they can never come back.
 
 - **Runs and the Card Pool** (2022). Everyone added cards to a pool, and the longest run of values decided how well the Round went. They'd mostly happen by chance, and the suits are already the random bonus. Building runs on purpose is in the [backlog](backlog.md) as an ability.
 - **Spending a card on someone else's flip.** The Spotlight almost never failed, because somebody usually had a high enough card. Also in the backlog as an ability.
-- **Starting each Scene with 4.** It ran dry less, but Aspects are supposed to do that job.
+- **Going back to 3 Agency every Scene** (2020). If you just missed your chance to lead, or you've been saving up for the right moment, discarding down to 3 while everyone else resets feels very bad.
+- **Starting with 4.** It ran dry less, but Aspects are supposed to do that job.
 - **Giving the winner's bid to the player they outbid.** The bid is supposed to be your own commitment, so it goes into your own flip.
 - **More than one Spotlight in a Round** (2020 and 2021).
 - **A fighting Skill** (Martial Arts, 2020 and 2021).

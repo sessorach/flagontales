@@ -29,7 +29,7 @@ Some Knacks have you lose Stamina or Willpower to do something. It all comes out
 
 When you are missing 3 or more Stamina or Willpower, you gain a Stamina or Willpower **Wound**, respectively, which temporarily reduces your maximum for that resource by 3. This means with 1 Wound your Stamina or Willpower has a maximum of 4, and with 2 Wounds that resource has a maximum of just 1.
 
-Once you gain a Wound, count what you're missing from the new maximum. You can gain multiple Wounds at a time (try not to, though). Remove all of your Wounds at the end of each Chapter.
+Once you gain a Wound, count what you're missing from the new maximum. You can gain multiple Wounds at a time (try not to, though). Remove all of your Wounds at the end of each Chapter, unless something says they last longer.
 
 ## Running Out
 

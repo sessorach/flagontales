@@ -1,4 +1,4 @@
-"""Simulate Agency over a Scene, to compare options for how it's spent and gained.
+"""Simulate Agency over a Chapter, to compare options for how it's spent and gained.
 
     python3 scripts/agency_sim.py
 
@@ -20,11 +20,15 @@ EXCEL = 3
 DECK = [(value, suit) for value in range(1, 14) for suit in range(4)]
 
 
-def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, chance=0.5,
+def scene_stats(party=4, start=3, refill=2, keep=True, chapter=4, cost=3, rounds=5, difficulty=12, levels=3, chance=0.5,
                 burn=True, replace=True, outbid=True, careful=True, rally=True, bonus=0, absent=0, scenes=SCENES, seed=SEED):
     """Averages over many Scenes.
 
-    start, cost: Agency at the start of a Scene, and what it costs to Spotlight.
+    start, refill: Agency gained at the start of a Chapter, and at the start of each Scene after the first.
+    keep: Agency carries over between Scenes. If not, everyone goes back to `start` every Scene, which is
+        how it worked before 2026-12-30.
+    chapter: Scenes in a Chapter.
+    cost: what it costs to Spotlight.
     levels, chance: each character gains 1 Agency with this chance every Round, up to `levels` a Scene.
     burn, replace, outbid: which of the extra ways to spend Agency are in play.
     careful: players hold back enough to Spotlight, and only spend what's left.
@@ -37,10 +41,16 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
     headway_per_scene = []
     leads_per_character = []
     logs = []
+    pushy = quiet = 0
 
-    for _ in range(scenes):
-        deck, discard = DECK[:], []
-        rng.shuffle(deck)
+    hands, deck, discard = [], [], []
+    dry_by_scene = [0] * chapter
+
+    for scene in range(scenes):
+        fresh = not keep or scene % chapter == 0
+        if fresh:
+            deck, discard = DECK[:], []
+            rng.shuffle(deck)
 
         def draw():
             nonlocal deck, discard
@@ -73,7 +83,11 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
                     total = card[0] + ranks
             return total
 
-        hands = [[draw() for _ in range(start)] for _ in range(party)]
+        if fresh:
+            hands = [[draw() for _ in range(start)] for _ in range(party)]
+        else:
+            for hand in hands:
+                hand.extend(draw() for _ in range(refill))
         used = [0] * party
         leads = [0] * party
         dry = False
@@ -131,15 +145,21 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
             successes += total >= difficulty
             headway += (total >= difficulty) + (total >= difficulty + EXCEL)
         dry_scenes += dry
+        dry_by_scene[scene % chapter] += dry
         logs.append(log)
         gained += sum(used) / party
         headway_per_scene.append(headway)
         leads_per_character.extend(leads)
+        pushy += leads[0]
+        quiet += leads[-1]
 
     return {
         "dry": dry_scenes / scenes,
+        "dry_by_scene": [n / (scenes / chapter) for n in dry_by_scene],
         "dry_rounds": dry_rounds / scenes,
         "success": successes / led,
+        "pushy": pushy / led,  # share of the Spotlights
+        "quiet": quiet / led,
         "extra": extra / scenes,
         "gained": gained / scenes,
         "leads": {n: leads_per_character.count(n) / len(leads_per_character) for n in range(rounds + 1)},
@@ -159,7 +179,7 @@ def show(label, **options):
 def show_highlights():
     """How often a Spotlight-only Aspect comes up, if it fits some share of the times you lead."""
     leads = scene_stats()["leads"]
-    print("\nSpotlight-only Aspects, starting with 3")
+    print("\nSpotlight-only Aspects")
     print("  Times a character leads per Scene:", " ".join(f"{n}:{share:.0%}" for n, share in leads.items()))
     for fits in (1, 2 / 3, 1 / 2, 1 / 3):
         for succeeds, label in ((1, "declare it"), (0.88, "succeed at it")):
@@ -168,32 +188,40 @@ def show_highlights():
 
 
 def main():
-    print("Ways to spend, party of 4")
-    none = dict(burn=False, replace=False, outbid=False)
-    show("Start with 3, no extra spending", **none)
-    show("Start with 3, replacing only", burn=False, outbid=False)
-    show("Start with 3, both", outbid=False)
-    show("Start with 3, both, and outbidding")
-    show("Start with 4, replacing only", start=4, burn=False, outbid=False)
-    show("Start with 4, both", start=4, outbid=False)
-    show("Start with 4, both, and outbidding", start=4)
-    show("Start with 3, not careful", careful=False)
+    print("How Agency comes back, party of 4. The shares are of all Spotlights, and an even one is 25%")
+    for label, aspects in (("3 Levels", {}), ("5 Levels, 80%", dict(levels=5, chance=0.8))):
+        for name, options in (("back to 3 every Scene", dict(keep=False)), ("3, then +1", dict(refill=1)),
+                              ("5, then +1", dict(start=5, refill=1)), ("3, then +2", {}),
+                              ("5, then +2", dict(start=5))):
+            s = scene_stats(**aspects, **options)
+            by_scene = " ".join(f"{share:.0%}" for share in s["dry_by_scene"])
+            print(f"{label + ', ' + name:42} dry {s['dry']:4.0%}  in each Scene {by_scene:16}  "
+                  f"pushy player {s['pushy']:.0%}  quiet player {s['quiet']:.0%}")
+
+    print("\nWays to spend, party of 4")
+    show("No extra spending", burn=False, replace=False, outbid=False)
+    show("Burning only", replace=False, outbid=False)
+    show("Replacing only", burn=False, outbid=False)
+    show("Both", outbid=False)
+    show("Both, and outbidding")
+    show("Both, and outbidding, not careful", careful=False)
 
     print("\nAspects, with everything in play")
-    for levels, chance in ((0, 0), (2, 0.5), (3, 0.5), (3, 0.75), (4, 0.75)):
-        for start in (3, 4):
-            show(f"{levels} Levels, {chance:.0%} of Rounds, start with {start}", levels=levels, chance=chance, start=start)
+    for levels, chance in ((0, 0), (2, 0.5), (3, 0.25), (3, 0.5), (3, 0.75), (4, 0.75), (5, 0.8)):
+        show(f"{levels} Levels, {chance:.0%} of Rounds", levels=levels, chance=chance)
 
     print("\nWhen nobody can Spotlight, with everything in play")
     for rally in (False, True):
-        for party in (3, 4):
-            show(f"Party of {party}, {'one goes up to 3' if rally else 'only Catching Their Breath'}", party=party, rally=rally)
+        for label, options in (("Party of 4", {}), ("Party of 3", dict(party=3)), ("Not careful", dict(careful=False))):
+            show(f"{label}, {'one goes up to 3' if rally else 'only Catching Their Breath'}", rally=rally, **options)
 
-    print("\nParty size and Scene length")
+    print("\nParty size and length")
     show("Party of 3", party=3)
     show("Party of 3, Spotlight costs 2", party=3, cost=2)
+    show("Party of 3, +3 each Scene", party=3, refill=3)
     show("Party of 5", party=5)
-    show("7 Rounds, start with 4", start=4, rounds=7)
+    show("7 Rounds in a Scene", rounds=7)
+    show("7 Scenes in a Chapter", chapter=7)
     show_highlights()
 
 

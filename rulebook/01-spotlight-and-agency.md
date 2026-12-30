@@ -52,9 +52,11 @@ For each time you have Good Luck on a flip, you flip an extra card and may choos
 
 Agency is the single most important thing for a character - their ability to affect the story.
 
-At the start of each Scene, your current Agency becomes 3. In order to Spotlight for a Round, you must spend 3 Agency. In addition, whenever you would make a flip, you may spend any amount of Agency to gain Good Luck that many times on the flip.
+At the start of each Chapter, gain 3 Agency. At the start of each Scene after the first, gain 2 Agency. You keep your Agency between Scenes, and lose it all at the end of the Chapter.
 
-During a Scene, your **Aspects** will help you gain Agency. These represent your quirks, tendencies, and aspirations that all combine to push you forward to success. Other effects may cause you to gain Agency as well. There is no limit on how much Agency you can have, but it still resets to 3 at the start of each Scene.
+In order to Spotlight for a Round, you must spend 3 Agency. In addition, whenever you would make a flip, you may spend any amount of Agency to gain Good Luck that many times on the flip.
+
+During a Scene, your **Aspects** will help you gain Agency. These represent your quirks, tendencies, and aspirations that all combine to push you forward to success. Other effects may cause you to gain Agency as well. There is no limit on how much Agency you can have.
 
 ## Catch Your Breath
 
@@ -72,7 +74,7 @@ If nobody has 3 Agency after that, the party picks one character to go up to 3. 
 
 ## Example: one Scene, four Rounds
 
-Browndog, Ashley, Beornhard and Jackal have walked into the wrong tavern. Everyone starts with 3 Agency.
+Browndog, Ashley, Beornhard and Jackal have walked into the wrong tavern. It's the first Scene of the Chapter, so everyone has 3 Agency.
 
 **Round 1.** Browndog spends 3 Agency to Spotlight, and flexes at the ruffians until they reconsider. Everyone else Supports her. Jackal does it by juggling a couple of her grenades, which nobody asked for. It pays off, so she gains 2 Agency from her 2 Levels in Gambler.
 
@@ -89,11 +91,15 @@ Browndog, Ashley, Beornhard and Jackal have walked into the wrong tavern. Everyo
 | Beornhard | 3 | 3 | 3 | 3 |
 | Jackal | 3 | 5 | 5 | 0 |
 
+If they make it out of there, everyone keeps what they have left, and gains 2 Agency at the start of the next Scene.
+
 ## Where these rules came from
 
-From the 2020 draft: Agency becoming 3 at the start of each Scene, 3 to Spotlight, 1 for Good Luck, no limit, Aspects as the main way to get it back, Supports going before the Spotlight, and Excelling at 3 or more over the Difficulty.
+From the 2020 draft: 3 to Spotlight, 1 for Good Luck, no limit, Aspects as the main way to get it back, Supports going before the Spotlight, and Excelling at 3 or more over the Difficulty.
 
-Borrowed from the 2021 site, because the 2020 draft didn't say: what a successful Support does, everyone Catching Their Breath when nobody can Spotlight, and Catching Your Breath being worth 1. The 2020 draft mentions Catching Your Breath, in the Vice Aspect, and never explains it.
+From the 2021 site: starting each Chapter with 3 Agency and keeping it between Scenes. You used to gain 1 at the start of each Scene, and now it's 2.
+
+Also from the site, because the 2020 draft didn't say: what a successful Support does, everyone Catching Their Breath when nobody can Spotlight, and Catching Your Breath being worth 1. The 2020 draft mentions Catching Your Breath, in the Vice Aspect, and never explains it.
 
 Settled since then: only one character Spotlights each Round, Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry. Losing 1 Stamina or Willpower when nobody can Spotlight is new, and so is picking somebody to go up to 3.
 

@@ -2,7 +2,7 @@
 
 The long version of the [balance notes](balance.md): every table, and what each one assumes. Start there if you just want the answers.
 
-The card tables come from `python3 scripts/agency_sim.py`, and it prints the same numbers every time. The first section is from an earlier, simpler version that used points and not cards. That one wasn't kept, so its assumptions are written out.
+The card tables come from `python3 scripts/agency_sim.py`, and it prints the same numbers every time. The first section is from an earlier, simpler version that used points and not cards. That one wasn't kept, so its assumptions are written out. It's also from when everyone went back to 3 Agency every Scene, for the 2020 numbers.
 
 ## Does the party run dry?
 
@@ -24,88 +24,110 @@ An even share would be 25%.
 
 ## Spending against recovery
 
-The Agency budget for a party of 4 over a 5-Round Scene looks like this. It comes in from starting hands (12 cards at 3 each, 16 at 4 each) and from Aspects (about 9 or 10). Leading every Round costs 15. That leaves about 6 or 7 cards for everything else at a starting hand of 3, or 10 or 11 at a starting hand of 4, and they're never in exactly the right hands.
+**Claude:** this is the card version, with the same pushy and quiet players as before. Skills are 5 or 3, the Difficulty is 12, a Chapter is 4 Scenes, and people always Burn before they think about replacing. Unless it says something else, there's a party of 4 with 3 Levels of Aspects each that come up in half of the Rounds. "Careful" players only spend cards beyond the 3 they need to lead.
 
-**Claude:** I ran the card version with the same pushy and quiet players as before. Skills are 5 or 3, the Difficulty is 12, and people always Burn before they think about replacing. "Careful" players only spend cards beyond the 3 they need to lead.
+### Keeping your Agency
 
-| Party of 4, careful players | Scenes with a dry Round | Extra cards spent per Scene |
+| Start of the Chapter | Each Scene after | Dry Scenes, 3 Levels | Dry Scenes, 5 Levels at 80% | Pushy player's share, 3 Levels | Quiet player's share |
+|---|---|---|---|---|---|
+| 3 | Back to 3 | 46% | 1% | 28% | 21% |
+| 3 | +1 | 53% | 1% | 28% | 20% |
+| 5 | +1 | 45% | 1% | 30% | 18% |
+| **3** | **+2** | **31%** | **0%** | **30%** | **18%** |
+| 5 | +2 | 24% | 0% | 31% | 16% |
+
+- An even share is 25%.
+- At 5 Levels the quiet player only leads 4% of the time with 3 and +2, and 6% with the reset. The simulated quiet player waits until nobody else can afford it, so a person would do better than that.
+- By Scene, 3 and +2 runs dry in 45%, 21%, 30% and 26%. The first one is the tightest, because nobody has anything saved up yet.
+
+### Ways to spend
+
+| Careful players | Dry Scenes | Extra cards spent per Scene |
 |---|---|---|
-| Start with 3, no extra spending | 6% | 0 |
-| Start with 3, replacing only | 22% | 2 |
-| Start with 3, both | 37% | 3 |
-| Start with 4, replacing only | 2% | 4 |
-| Start with 4, both | 8% | 6 |
-| Start with 4, both, and outbidding | 14% | 6 |
+| No extra spending | 2% | 0 |
+| Burning only | 28% | 4 |
+| Replacing only | 13% | 2 |
+| Both | 30% | 4 |
+| Both, and outbidding | 31% | 4 |
+| All of it, not careful | 100% | 12 |
 
-- Starting with 4 is what makes room for extra spending. With 3, the budget is mostly gone after paying for the Spotlight.
-- If people spend whenever it would help, without holding 3 back, nearly every Scene runs dry at either hand size. No starting hand fixes that. It's a real choice for the players, but the rules should warn them.
-- Longer Scenes break it. At 7 Rounds, careful players starting with 4 run dry in more than 90% of Scenes. Either Scenes stay around 5 Rounds, or long ones need a refill partway through.
-- It still leans on Aspects. If they come up in a quarter of the Rounds, starting with 4 and spending both ways runs dry in 54% of Scenes.
+- If people spend whenever it would help, without holding 3 back, every Scene runs dry. No starting hand fixes that. It's a real choice for the players, but the rules should warn them.
 
-Everything above gives each character 3 Levels of Aspects that come up in half of the Rounds, which works out to a bit over 2 cards each per Scene. This is what changes with more or less than that, with Burning, replacing and outbidding all in play:
+### Aspects and how much they give back
 
-| Aspects for each character | Cards back per Scene, each | Dry Scenes, starting with 3 | Dry Scenes, starting with 4 |
-|---|---|---|---|
-| None | 0 | 100% | 100% |
-| 2 Levels, half of the Rounds | 1.8 | 100% | 59% |
-| 3 Levels, half of the Rounds | 2.3 | 46% | 14% |
-| 3 Levels, three quarters of the Rounds | 2.9 | 32% | 1% |
-| 4 Levels, three quarters of the Rounds | 3.5 | 2% | 0% |
+| Aspects for each character | Cards back per Scene, each | Dry Scenes |
+|---|---|---|
+| None | 0 | 100% |
+| 3 Levels, a quarter of the Rounds | 1.2 | 67% |
+| 2 Levels, half of the Rounds | 1.8 | 56% |
+| **3 Levels, half of the Rounds** | 2.3 | 31% |
+| 3 Levels, three quarters of the Rounds | 2.9 | 17% |
+| 4 Levels, three quarters of the Rounds | 3.5 | 1% |
+| 5 Levels, four fifths of the Rounds | 4.0 | 0% |
 
-So starting with 3 cards works if everyone gets 3 or 4 back per Scene, and starting with 4 works if they get 2 or 3. Four Levels of Aspects cost 20 of your 50 starting Experience.
+### Party size and length
 
-- A party of 5 can start with 3 and never run dry. A party of 3 starting with 5 cards still runs dry in 64% of Scenes. Letting them Spotlight for 2 cards works better, at 18% with a starting hand of 3. With outbidding in play too, that's 26%.
+| | Dry Scenes |
+|---|---|
+| Party of 3 | 86% |
+| Party of 3, gaining 3 each Scene | 69% |
+| Party of 3, Spotlight costs 2 | 25% |
+| Party of 5 | 1% |
+| 7 Rounds in a Scene | 97% |
+| 7 Scenes in a Chapter | 30% |
+
+### Card for card
 
 Replacing is a lot stronger than Burning, card for card. With 5 ranks against Difficulty 12 you succeed 54% of the time. Burning one card first makes it 79%. Holding a 7 or better makes it 100%, and you only spend it when you miss. They can still live together, because low cards are only good for Burning.
 
 ### When nobody can Spotlight
 
-Everyone Catches Their Breath for 1, and if that doesn't get anybody to 3, one character goes up to 3. The tables above are from before the second part. It doesn't change how many Scenes have a dry Round, only how many Rounds in a row that lasts.
+Everyone Catches Their Breath for 1, and if that doesn't get anybody to 3, one character goes up to 3. It doesn't change how many Scenes have a dry Round, only how many Rounds in a row that lasts.
 
-| | Dry Rounds per Scene, without it | With it | Scenes that reach 6 Headway, without it | With it |
+| | Dry Rounds per Scene, without going up to 3 | With it | Scenes that reach 6 Headway, without it | With it |
 |---|---|---|---|---|
-| Party of 4, careful | 0.46 | 0.46 | 85% | 85% |
-| Party of 3, careful | 0.98 | 0.94 | 55% | 56% |
-| Party of 4, not careful | 1.60 | 1.44 | 72% | 79% |
+| Party of 4, careful | 0.31 | 0.31 | 85% | 84% |
+| Party of 3, careful | 0.88 | 0.86 | 57% | 59% |
+| Party of 4, not careful | 1.47 | 1.41 | 75% | 78% |
 
 Careful players almost always have somebody at 2 already, so 1 more is enough.
 
 ## Helping with someone else's flip
 
-This was tried and cut, so it isn't in the script anymore. With one helping card per Round from the whole party, the Spotlight went from succeeding 88% of the time to nearly always at Difficulty 12, and Scenes with a dry Round went from 46% to 54%.
+This was tried and cut, so it isn't in the script anymore. The numbers are from when Agency went back to 3 every Scene. With one helping card per Round from the whole party, the Spotlight went from succeeding 88% of the time to nearly always at Difficulty 12, and Scenes with a dry Round went from 46% to 54%.
 
 ## Headway
 
-With 1 Headway for a success and 2 for Excelling, a party of 4 gets to 6 within 5 Rounds in 85% of Scenes, and to 7 in 65%.
+With 1 Headway for a success and 2 for Excelling, a party of 4 gets to 6 within 5 Rounds in 84% of Scenes, and to 7 in 66%.
 
 ## Wounds
 
-`python3 scripts/wound_sim.py` prints these. It takes the Rounds from the Agency simulation, with a starting hand of 3 and 3 Levels of Aspects, and plays 4 Scenes to a Chapter. The Spotlight loses 1, 2 or 3, and it's a coin flip whether that's Stamina or Willpower. When nobody can Spotlight, everyone loses 1. There's no healing, and nobody holds back because they're hurt.
+`python3 scripts/wound_sim.py` prints these. It takes the Rounds from the Agency simulation, with 3 Levels of Aspects, and plays 4 Scenes to a Chapter. The Spotlight loses 1, 2 or 3, and it's a coin flip whether that's Stamina or Willpower. When nobody can Spotlight, everyone loses 1. There's no healing, and nobody holds back because they're hurt.
 
 | | Wounds per Scene, whole party | A character ends the Scene without one | Somebody's knocked out in a Chapter |
 |---|---|---|---|
-| **As written** | 0.81 | 80% | 22% |
-| A dry Round costs nothing | 0.63 | 84% | 12% |
-| A dry Round costs one person 3 | 1.07 | 74% | 40% |
-| One character spends 1 of each per Scene | 1.16 | 72% | 54% |
-| Everyone spends 1 of each per Scene | 2.09 | 49% | 88% |
-| Everything's physical | 1.05 | 74% | 67% |
-| Difficulty 14 | 1.87 | 55% | 79% |
-| 7 Scenes in a Chapter | 0.79 | 80% | 66% |
-| Party of 3 | 1.30 | 58% | 72% |
-| Party of 5 | 0.54 | 89% | 7% |
-| Losing 2, 3 or 4 instead | 2.11 | 49% | 92% |
+| **As written** | 0.89 | 78% | 25% |
+| A dry Round costs nothing | 0.76 | 81% | 15% |
+| A dry Round costs one person 3 | 1.06 | 75% | 34% |
+| One character spends 1 of each per Scene | 1.22 | 70% | 57% |
+| Everyone spends 1 of each per Scene | 2.08 | 50% | 88% |
+| Everything's physical | 1.13 | 72% | 71% |
+| Difficulty 14 | 1.92 | 54% | 78% |
+| 7 Scenes in a Chapter | 0.88 | 78% | 72% |
+| Party of 3 | 1.32 | 58% | 68% |
+| Party of 5 | 0.62 | 88% | 9% |
+| Losing 2, 3 or 4 instead | 2.12 | 50% | 92% |
 
 - The 2022 design notes aim for about 1 Wound per Scene for a party of 5. This is a bit gentler.
-- Better Aspects don't change much (4 Levels at 75%: 0.82, 80%, 26%). Dry Rounds go away, and more leading makes up for it.
+- Better Aspects don't change much (4 Levels at 75%: 0.89, 78%, 28%). Dry Rounds go away, and more leading makes up for it.
 
 If everyone who'd be knocked out takes Death or Glory! the first time, without counting the 3 Agency:
 
 | | Somebody takes it | Somebody dies |
 |---|---|---|
-| As written | 23% of Chapters | 0.0% |
-| Difficulty 14 | 79% | 1.8% |
-| Everyone spends 1 of each per Scene | 88% | 3.8% |
+| As written | 24% of Chapters | 0.1% |
+| Difficulty 14 | 78% | 1.6% |
+| Everyone spends 1 of each per Scene | 88% | 4.2% |
 
 ## What things are worth
 
@@ -113,26 +135,26 @@ If everyone who'd be knocked out takes Death or Glory! the first time, without c
 
 **Good Luck** is 2.2 on paper: the best of 2 cards averages 9.2, and one card averages 7. It's worth less on a Spotlight that already has some from Supports.
 
-**Agency.** Everyone starts with 1 more. This is the value of each one:
+**Agency.** Everyone gets 1 more every Scene. This is the value of each one:
 
 | It can be spent on | Difficulty 10 | Difficulty 12 | Difficulty 14 |
 |---|---|---|---|
-| Only the Spotlight | 1.5 | 0.7 | 0.5 |
-| The Spotlight and Burning | 4.2 | 2.7 | 1.3 |
-| The Spotlight and replacing | 6.0 | 3.9 | 2.4 |
-| Everything | 7.5 | 3.0 | 1.7 |
+| Only the Spotlight | -0.7 | -0.6 | -0.4 |
+| The Spotlight and Burning | 0.6 | 1.5 | 0.6 |
+| The Spotlight and replacing | 4.1 | 3.7 | 2.9 |
+| Everything | 4.7 | 2.0 | 1.3 |
 
-- 3 is what it comes to at Difficulty 12 with everything in play, and it's what we're going with. (2026-12-30)
-- "Everything" can come out lower than replacing by itself, because the simulated players always Burn first and don't pick the better one.
-- The numbers at Difficulty 10 look high because +1 to a flip isn't worth much when you hardly ever fail.
+- We're going with 3. (2026-12-30) That was the answer at Difficulty 12 with everything in play, back when Agency went back to 3 every Scene. Now it's 2.0, or 3.7 if you only replace.
+- "Everything" comes out lower than replacing by itself because the simulated players always Burn first, even when they'd be better off waiting. People will do better than that, so 3 still looks about right.
+- Extra Agency that only pays for the Spotlight isn't worth anything on average, since the party hardly runs dry if nobody spends on flips. It dips below 0 because the pushy player leads more, whether or not they're the best one for it.
 - FlagonQuest prices a card at about 2.7.
 
-**Stamina and Willpower.** Losing one doesn't do anything until it adds up to a Wound, and a Wound doesn't do anything until it knocks you out. So this counts the turns the party misses because somebody's out. A missed turn is worth 3 to 6, and 4.2 if you miss 2 of them.
+**Stamina and Willpower.** Losing one doesn't do anything until it adds up to a Wound, and a Wound doesn't do anything until it knocks you out. So this counts the turns the party misses because somebody's out. A missed turn is worth 3 to 6, and 4.7 if you miss 2 of them.
 
 | Every Scene | Wounds for each point spent | Turns missed for each point | Value |
 |---|---|---|---|
-| One character spends 1 of each | 0.17 | 0.17 | 0.7 |
-| Everyone does | 0.16 | 0.11 | 0.5 |
+| One character spends 1 of each | 0.17 | 0.18 | 0.8 |
+| Everyone does | 0.15 | 0.11 | 0.5 |
 
 That's only what it does to flips. It leaves out dying in Death or Glory!, and that people don't like being Wounded, so spending it will feel more expensive than this.
 
@@ -149,7 +171,7 @@ The [growth table](balance.md#growing) spends Experience like this:
 | 150 | 36 | 30 | 30 | 54 |
 | 250 | 55 | 56 | 40 | 99 |
 
-The Difficulty goes up by about as much as the main Skill does, so the main Skill keeps succeeding about as often. The Agency part is from the table under [Spending against recovery](#spending-against-recovery): 4 Levels that come up in three quarters of the Rounds already gets it down to 2% of Scenes.
+The Difficulty goes up by about as much as the main Skill does, so the main Skill keeps succeeding about as often. The Agency part is from the table under [Spending against recovery](#spending-against-recovery): 4 Levels that come up in three quarters of the Rounds already gets it down to 1% of Scenes.
 
 ## Aspects
 
@@ -168,13 +190,13 @@ The target is 0.8 Agency per Level per Scene. The 2020 balance notes say a Level
 
 ### Spotlight-only Aspects
 
-With a starting hand of 3, a character leads once in 84% of Scenes, twice in 15%, and hardly ever not at all. So what matters is how often the Aspect fits what you're leading for:
+A character leads once in 74% of Scenes, twice in 22%, and not at all in 4%. So what matters is how often the Aspect fits what you're leading for:
 
 | It fits | Pays when you declare it | Pays when you succeed |
 |---|---|---|
-| Every time | 99% of Scenes | 88% |
+| Every time | 96% of Scenes | 86% |
 | 2 times out of 3 | 69% | 61% |
 | Half the time | 53% | 47% |
-| 1 time out of 3 | 36% | 32% |
+| 1 time out of 3 | 37% | 33% |
 
 Bravado and Heroism use the 2 out of 3 row. That's a guess. They're both open enough to look for, and you can pick when to lead. Heroism pays when you declare it and Bravado has to succeed, which is why Bravado comes out lower.
