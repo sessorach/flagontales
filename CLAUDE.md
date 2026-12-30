@@ -43,6 +43,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 
 - **Do the math before saying the number.** Compute it, check it, then write it down. Say when something's a guess. The trigger rates for the Aspects all are.
 - **Check a cost from the player's side.** Bad Luck looked like it cost a full Agency until the designer pointed out that you can take it on a Support that doesn't matter. Ask when a player would actually choose to do the thing.
+- **Check what 1 Level gets you.** The old Survivor paid a bonus no matter your Level, so everyone would've wanted 1. Look at Level 1 on its own, not just the Level 3 target.
 - **Mark who said it.** Only the designer settles anything. Suggestions are marked **Claude** in the notes until then, and rules that aren't settled are marked "trying out".
 - **Don't put draft notes or review markers in the rulebook,** other than "trying out" and the suggested changes in the Aspects chapter. That's what the review queue is for.
 - **Refactoring a simulation:** run it before and after with the same seed. The numbers should be identical.

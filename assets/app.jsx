@@ -265,7 +265,7 @@ function AspectsTab({ add, ...shared }) {
       <Chips label="Works when" options={options("when")} active={when} onChange={setWhen} />
       <Chips label="Role" options={options("role")} active={role} onChange={setRole} />
       <Chips label="Payout" options={options("type")} active={type} onChange={setType} />
-      <div className="count">{shown.length} Aspect{shown.length === 1 ? "" : "s"}. X is your Level in the Aspect.</div>
+      <div className="count">{shown.length} Aspect{shown.length === 1 ? "" : "s"}. X is your Level in the Aspect, and the most Agency it can give you per Scene.</div>
       <div className="browse-layout">
         <div className="stack">
           {!shown.length && <div className="empty">No Aspects match those filters.</div>}
@@ -391,11 +391,14 @@ function SheetTab({ aspects, knacks, items, skills, char, patch, newScene, copyL
       </div>
       <SkillGrid skills={skills} char={char} />
       <h2 className="section-title">Aspects</h2>
+      {char.aspects.length > 0 && <p className="hint">Each Aspect can give you up to its Level in Agency per Scene. After that, you can still Call it for fun.</p>}
       {!char.aspects.length && <div className="empty">No Aspects yet.</div>}
       <div className="stack">
         {char.aspects.map(x => {
           const a = aspects.find(q => q.id === x.id) || missing(x);
+          // A Windfall pays its whole limit at once, so it gets one pip.
           const uses = a.type === "Windfall" ? 1 : a.type ? x.level : 0;
+          const left = Math.round((1 - Math.min(x.used, uses) / uses) * x.level);
           return (
             <AspectCard key={x.uid} a={a} brief right={<span className="badge">Lv {x.level}</span>}>
               {x.note && <p className="fluff"><em>{x.note}</em></p>}
@@ -407,7 +410,7 @@ function SheetTab({ aspects, knacks, items, skills, char, patch, newScene, copyL
                       aria-label={`${a.name} use ${i + 1}, ${i < x.used ? "used" : "ready"}`}
                       onClick={() => patch("aspects", x.uid, { used: i < x.used ? i : i + 1 })} />
                   ))}
-                  <span className="no-print">{uses - Math.min(x.used, uses)} of {uses} left this Scene</span>
+                  <span className="no-print">{left} of {x.level} Agency left this Scene</span>
                 </div>
               )}
             </AspectCard>

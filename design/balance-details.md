@@ -77,6 +77,7 @@ The target is 0.8 Agency per Level per Scene. The 2020 balance notes say a Level
 - Catchphrase, Jokester, Dedication, Flourish, Gambler, Distaste, Perfectionist and Higher Purpose are about right.
 - Bad Luck costs about 1 Agency when you Spotlight, because burning 1 is what cancels it. On a throwaway Support it costs very little: you spike your own action, embarrass everybody, and get the Agency anyway. I count it as about a quarter of an Agency, which puts Rage on target and Vice a bit under.
 - Inquisitive and Kind Heart come up once or twice a Scene. Paying 1 at a time, anything past Level 2 was mostly wasted. As Windfalls they're right on target at every Level.
+- Survivor is counted at 2 bad things per Scene, and a 50% chance of ending without a Wound. The bonus is 1 Agency, and only if you haven't hit the limit. Both numbers are guesses until the Wound rules are done.
 - Dedication is counted at 2.5 times per Scene. You Support in about 4 Rounds out of 5, so that's somebody giving you something to do in 3 out of 5 of those.
 - Cynicism is counted at 2 times per Scene. You Support in about 4 Rounds out of 5, so that's finding something new to complain about in half of them.
 

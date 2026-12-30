@@ -61,7 +61,7 @@ What everything else gets checked against.
 2. **Agency as cards in hand.** Drafted.
 3. **Suits and Skills.** Drafted, with the names penciled in.
 4. **How well a Round went.** Drafted.
-5. **Aspects.** Going through the 16 originals one at a time.
+5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
 7. **Quests and Experience.**
 8. **Knacks and items.** On the site as the 2022 text, and not gone over yet.
@@ -167,7 +167,8 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 
 - **You Call an Aspect out loud** and explain how it fits, like in 2020.
 - **Each one has an example that counts and one that doesn't,** so the GM and the player are on the same page.
-- **Steady or Windfall.** Steady gains 1 Agency, up to X times per Scene. Windfall gains X Agency, once per Scene.
+- **One limit for everything.** Each Aspect can give you up to its Level in Agency per Scene. It used to be written out on every Aspect, two different ways. (2026-12-30)
+- **Steady or Windfall.** Steady gains 1 Agency each time you Call it. Windfall gains X Agency, which uses up the limit all at once.
 - **The GM helps you choose.** If an Aspect has you pick something, the GM works with you to make sure it's going to be relevant enough to the game.
 
 **Trying out**
@@ -179,7 +180,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 **Open**
 
 - Which of the [new ideas](../rulebook/aspect-ideas.md) to add. The negative side of the 2020 grid is the thinnest.
-- Should each Aspect only work once per Round? **Claude:** probably not. FlagonQuest avoids once-per-round limits, because they mostly add bookkeeping. "Up to X times per Scene" already caps it.
+- Should each Aspect only work once per Round? **Claude:** probably not. FlagonQuest avoids once-per-round limits, because they mostly add bookkeeping. The limit per Scene already caps it.
 
 ### The 16 originals, one at a time
 
@@ -200,7 +201,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 | 13 | Dedication | Keep, but somebody has to ask you to do it (2026-12-30) | Otherwise it pays for almost any Support. |
 | 14 | Inquisitive | Windfall, and spotting a weak point or a way out in a fight counts (2026-12-30) | It waits on a moment, so it should pay off when the moment comes. |
 | 15 | Kind Heart | Windfall, and the kindness doesn't have to work (2026-12-30) | It makes for a fun pivotal moment in a Scene. |
-| 16 | Survivor | Not yet | It needs the Wound rules. Half of it pays at the start of the next Scene for now, because it used to pay right before you'd lose it. |
+| 16 | Survivor | Anything bad that happens to somebody else counts, and the bonus only pays if you're under the limit (2026-12-30) | It doesn't have to wait for Wounds anymore. The bonus used to be so good that everyone would want 1 Level. |
 
 The numbers for each one are in the [Aspects table](../rulebook/aspects.csv).
 
@@ -214,7 +215,7 @@ The names and the sorting are **Claude's** first pass. The Role column in the ta
 | **Highlight** | Gambler, Inquisitive, Kind Heart, Perfectionist | | Bravado, Heroism, Higher Purpose |
 
 - Distaste is the odd one out. It reads like flavor and pays like a highlight.
-- Survivor goes off when somebody else gets hurt, so it doesn't matter what you're doing.
+- Survivor goes off when something bad happens to somebody else, so it doesn't matter what you're doing.
 - A character only leads about once per Scene. A Spotlight-only Aspect has to fit most of the times you lead, or it won't come up in most Scenes.
 
 ### Whose turn does it take?
@@ -229,7 +230,7 @@ The names and the sorting are **Claude's** first pass. The Role column in the ta
 - Only say **card** when it matters which one it is, like matching a suit or replacing a flip.
 - Every Aspect goes in the same order:
   1. *Call this when* [what happens].
-  2. *Gain 1 Agency, up to X times per Scene.* or *Gain X Agency, once per Scene.*
+  2. *Gain 1 Agency.* or *Gain X Agency.* The limit per Scene is a general rule, so don't repeat it.
   3. What you choose, if anything.
   4. Any details, then one that counts and one that doesn't.
 
@@ -254,7 +255,7 @@ Not started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.
 
 - **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
 - They lean on rules we haven't rebuilt: Free Actions, Stamina, Willpower, Wounds and Experience.
-- Bloody Power and Force of Will turn 1 Stamina or Willpower into 1 Agency, as often as you like. Check those against the Agency numbers first.
+- Bloody Power and Force of Will turn 1 Stamina or Willpower into 1 Agency, as often as you like. Check those against the Agency numbers first. **Claude:** give any Knack that hands out Agency a limit per Scene too. The number's undecided.
 
 - The lists in 2021 and 2022 are mostly the same.
 - The site has an unfinished example of a Round with two Spotlights, which we can skip.

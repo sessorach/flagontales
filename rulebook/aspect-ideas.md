@@ -10,7 +10,7 @@ They all work while you're Supporting unless it says otherwise, and something ha
 
 ### Fascination
 
-Call this when you find something new about your fascination, or get to explain it to somebody who didn't ask. Gain 1 Agency, up to X times per Scene.
+Call this when you find something new about your fascination, or get to explain it to somebody who didn't ask. Gain 1 Agency.
 
 When you choose this Aspect, describe your fascination. "Old bridges" is better than "history".
 
@@ -21,7 +21,7 @@ When you choose this Aspect, describe your fascination. "Old bridges" is better 
 
 ### Improviser
 
-Call this when you succeed on an action by using something in a way it was clearly never meant to be used. Gain 1 Agency, up to X times per Scene.
+Call this when you succeed on an action by using something in a way it was clearly never meant to be used. Gain 1 Agency.
 
 - *Counts:* you take out a guard with a wheel of cheese.
 - *Doesn't count:* you take out a guard with a chair. Chairs are practically meant for that.
@@ -30,7 +30,7 @@ Call this when you succeed on an action by using something in a way it was clear
 
 ### Tea Time
 
-Call this when you stop to enjoy a small comfort in a place where nobody should be enjoying anything, and someone joins you. Gain 1 Agency, up to X times per Scene.
+Call this when you stop to enjoy a small comfort in a place where nobody should be enjoying anything, and someone joins you. Gain 1 Agency.
 
 When you choose this Aspect, describe the comfort. It doesn't have to be tea. Whoever joins you doesn't have to be a friend.
 
@@ -41,7 +41,7 @@ When you choose this Aspect, describe the comfort. It doesn't have to be tea. Wh
 
 ### One of Those Faces
 
-Call this when somebody mistakes you for someone else and you go along with it. Gain X Agency, once per Scene.
+Call this when somebody mistakes you for someone else and you go along with it. Gain X Agency.
 
 The GM decides who they think you are. You find out along with everyone else.
 
@@ -54,7 +54,7 @@ The GM decides who they think you are. You find out along with everyone else.
 
 ### Shy
 
-Call this when you have to speak up in front of strangers and it comes out all wrong. Gain 1 Agency, up to X times per Scene.
+Call this when you have to speak up in front of strangers and it comes out all wrong. Gain 1 Agency.
 
 You fail the flip, or you take Bad Luck on it because you've gone red and forgotten what words are.
 
@@ -65,7 +65,7 @@ You fail the flip, or you take Bad Luck on it because you've gone red and forgot
 
 ### Absent-Minded
 
-Call this when it turns out you forgot, lost or walked right past something that matters right now. Gain 1 Agency, up to X times per Scene.
+Call this when it turns out you forgot, lost or walked right past something that matters right now. Gain 1 Agency.
 
 You or the GM can decide what it was. Either way, it's really gone, and the party has to deal with it.
 
@@ -76,7 +76,7 @@ You or the GM can decide what it was. Either way, it's really gone, and the part
 
 ### Curiosity
 
-Call this when you open, poke, read or taste something that you were better off leaving alone. Gain 1 Agency, up to X times per Scene.
+Call this when you open, poke, read or taste something that you were better off leaving alone. Gain 1 Agency.
 
 It only counts if it causes trouble. If it turns out fine, you were just being thorough.
 
@@ -87,7 +87,7 @@ It only counts if it causes trouble. If it turns out fine, you were just being t
 
 ### Sore Loser
 
-Call this when you fail an action and take it badly in front of everyone. Gain 1 Agency, up to X times per Scene.
+Call this when you fail an action and take it badly in front of everyone. Gain 1 Agency.
 
 - *Counts:* you miss the shot and throw the bow at them too.
 - *Doesn't count:* you miss the shot and say it was the wind. That's just archery.
@@ -96,7 +96,7 @@ Call this when you fail an action and take it badly in front of everyone. Gain 1
 
 ### Can't Let It Go
 
-Call this when you fail an action and can't let it go. Gain 1 Agency, up to X times per Scene.
+Call this when you fail an action and can't let it go. Gain 1 Agency.
 
 Say how you're still fixing it, muttering about it, or doing it again properly while everyone else moves on.
 
@@ -107,7 +107,7 @@ Say how you're still fixing it, muttering about it, or doing it again properly w
 
 ### Afraid of Spiders
 
-Call this when the thing you're afraid of turns up and gets the better of you. Gain 1 Agency, up to X times per Scene.
+Call this when the thing you're afraid of turns up and gets the better of you. Gain 1 Agency.
 
 When you choose this Aspect, describe your fear. It has to actually be there. Getting the better of you means you do something you wouldn't have done otherwise, like screaming, freezing, or climbing Browndog.
 
@@ -118,7 +118,7 @@ When you choose this Aspect, describe your fear. It has to actually be there. Ge
 
 ### Tall Tales
 
-Call this when a story you made up about yourself comes back to cause trouble and you double down on it. Gain 1 Agency, up to X times per Scene.
+Call this when a story you made up about yourself comes back to cause trouble and you double down on it. Gain 1 Agency.
 
 You can bring up the story yourself, but somebody else has to believe it.
 
@@ -131,7 +131,7 @@ You can bring up the story yourself, but somebody else has to believe it.
 
 ### After You
 
-Call this when you talk someone who hasn't Spotlighted this Scene into doing it. Gain 1 Agency, up to X times per Scene.
+Call this when you talk someone who hasn't Spotlighted this Scene into doing it. Gain 1 Agency.
 
 They have to actually take the Spotlight that Round.
 
@@ -142,7 +142,7 @@ They have to actually take the Spotlight that Round.
 
 ### Protector
 
-Call this when you put yourself between trouble and the one you're protecting. Gain 1 Agency, up to X times per Scene.
+Call this when you put yourself between trouble and the one you're protecting. Gain 1 Agency.
 
 When you choose this Aspect, describe who or what you protect. This can be a person, a kind of person, or a very old dog. The trouble has to be able to land on you.
 
@@ -153,7 +153,7 @@ When you choose this Aspect, describe who or what you protect. This can be a per
 
 ### Friendly Rival
 
-Call this when you and your rival both succeed on an action in the same Round and your total is higher. Gain 1 Agency, up to X times per Scene.
+Call this when you and your rival both succeed on an action in the same Round and your total is higher. Gain 1 Agency.
 
 When you choose this Aspect, choose someone in the party to be your rival. They don't have to agree to it. Mention the score.
 
@@ -164,7 +164,7 @@ When you choose this Aspect, choose someone in the party to be your rival. They 
 
 ### Good as Your Word
 
-Call this when you keep a promise that you'd be better off breaking. Gain X Agency, once per Scene.
+Call this when you keep a promise that you'd be better off breaking. Gain X Agency.
 
 You have to have made the promise in an earlier Scene.
 
@@ -177,7 +177,7 @@ You have to have made the promise in an earlier Scene.
 
 ### My Fault
 
-Call this when the Spotlight fails and you take the blame for it. Gain X Agency, once per Scene.
+Call this when the Spotlight fails and you take the blame for it. Gain X Agency.
 
 It doesn't matter whose fault it was. This works whether you were Spotlighting or Supporting.
 
@@ -188,7 +188,7 @@ It doesn't matter whose fault it was. This works whether you were Spotlighting o
 
 ### Unmotivated
 
-Call this when things go badly, you're ready to give up, and somebody else in the party talks you out of it. Gain 1 Agency, up to X times per Scene.
+Call this when things go badly, you're ready to give up, and somebody else in the party talks you out of it. Gain 1 Agency.
 
 Things have gone badly if the Spotlight just failed or somebody just got a Wound. The other player has to actually make the case.
 
@@ -199,7 +199,7 @@ Things have gone badly if the Spotlight just failed or somebody just got a Wound
 
 ### Grudge
 
-Call this when going after the one who wronged you makes things harder for you or the party. Gain X Agency, once per Scene.
+Call this when going after the one who wronged you makes things harder for you or the party. Gain X Agency.
 
 When you choose this Aspect, describe who it was and what they did. It's fine if it was over something very small.
 
@@ -210,7 +210,7 @@ When you choose this Aspect, describe who it was and what they did. It's fine if
 
 ### Skeleton in the Closet
 
-Call this when someone gets too close to your secret and you have to cover it up. Gain 1 Agency, up to X times per Scene.
+Call this when someone gets too close to your secret and you have to cover it up. Gain 1 Agency.
 
 When you choose this Aspect, tell the GM your secret. Telling the other players is up to you, but it's usually funnier if they know. Too close means that if you said nothing, somebody would start to wonder.
 
@@ -221,7 +221,7 @@ When you choose this Aspect, tell the GM your secret. Telling the other players 
 
 ### Old Debt
 
-Call this when someone you owe asks for something at the worst possible time and you do it anyway. Gain X Agency, once per Scene.
+Call this when someone you owe asks for something at the worst possible time and you do it anyway. Gain X Agency.
 
 When you choose this Aspect, describe who you owe and why. The GM decides when they turn up.
 
@@ -232,7 +232,7 @@ When you choose this Aspect, describe who you owe and why. The GM decides when t
 
 ### Delusions of Competence
 
-Call this when you Spotlight with the Skill you think you're great at and fail. Gain X Agency, once per Scene.
+Call this when you Spotlight with the Skill you think you're great at and fail. Gain X Agency.
 
 When you choose this Aspect, choose a Skill you have no ranks in. Your character believes they're excellent at it. This is the only one here that you have to Spotlight for, because otherwise you could Support badly every Round and get paid for it.
 

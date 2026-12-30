@@ -7,8 +7,9 @@ changing either one:
     python3 scripts/aspect_balance.py
 
 How the numbers work, for a 5-Round Scene:
-- Steady pays 1 Agency per trigger, up to X times per Scene. Each Round has an equal chance to trigger it.
-- Windfall pays X Agency once per Scene. Times per Scene is the chance that it triggers at all.
+- Every Aspect gives up to its Level (X) in Agency per Scene.
+- Steady pays 1 Agency per trigger. Each Round has an equal chance to trigger it.
+- Windfall pays X Agency all at once, which is the limit. Times per Scene is the chance that it triggers at all.
 - Cost per Use is in Agency. Bad Luck costs up to 1 when you Spotlight, since burning 1 cancels it.
   You'll mostly take it while Supporting, where it costs about 0.25: it takes a Support from succeeding
   about 55% of the time to 30%, and a successful Support is worth one Good Luck to the Spotlight.
@@ -16,6 +17,8 @@ How the numbers work, for a 5-Round Scene:
   When says which actions it can go off on. Spotlight-only ones should have a more open condition.
 - Takes a Turn? says what it does to your turn: "Takes your action" means the action has to be about it,
   "Overlaps" goes along with any action, and "Passive" happens without you doing anything.
+- Bonus Under Limit is a bonus you only get if you haven't hit the limit, times the chance of earning it.
+  Only Survivor has one. It counts toward the limit.
 - The Suggested columns try out a different type or trigger rate. They leave out any cost, and they're
   blank for Aspects that would stay as they are.
 - Aspects cap at Level 3 for now. Levels 4 and 5 are there to compare.
@@ -35,7 +38,7 @@ TARGET_PER_LEVEL = 0.8
 
 TEXT = ["Call This When", "Payoff", "Details", "Counts", "Doesn't Count", "Suggested Change"]
 INPUTS = ["Role", "Style", "Outlook", "Works When", "Controlled By", "Takes a Turn?", "Payout Type", "Times per Scene",
-          "Cost per Use", "Flat Bonus", "Suggested Type", "Suggested Times per Scene"]
+          "Cost per Use", "Bonus Under Limit", "Suggested Type", "Suggested Times per Scene"]
 NET = [f"Net Agency L{n}" for n in range(1, 6)]
 HEADER = ["ID", "Name", *INPUTS[:6], *TEXT, *INPUTS[6:10], *NET, "Target L3", "L3 vs Target", "Balance",
           *INPUTS[10:], "Suggested Net Agency L3", "Decision", "Notes"]
@@ -48,17 +51,23 @@ def expected_uses(times, level):
                for k in range(ROUNDS + 1))
 
 
-def net_agency(payout, times, level, cost=0.0, flat=0.0):
+def chance_under_limit(times, level):
+    """Chance of ending a Scene with fewer than `level` uses."""
+    p = times / ROUNDS
+    return sum(comb(ROUNDS, k) * p**k * (1 - p) ** (ROUNDS - k) for k in range(min(level, ROUNDS + 1)))
+
+
+def net_agency(payout, times, level, cost=0.0, bonus=0.0):
     if payout == "Windfall":
-        return times * (level - cost) + flat
+        return times * (level - cost)
     if payout != "Steady":
         raise SystemExit(f"Payout Type has to be Steady or Windfall, not {payout!r}")
-    return expected_uses(times, level) * (1 - cost) + flat
+    return expected_uses(times, level) * (1 - cost) + bonus * chance_under_limit(times, level)
 
 
 def current(row, level):
     return net_agency(row["Payout Type"], float(row["Times per Scene"]), level,
-                     float(row["Cost per Use"] or 0), float(row["Flat Bonus"] or 0))
+                     float(row["Cost per Use"] or 0), float(row["Bonus Under Limit"] or 0))
 
 
 def chapter_text():
