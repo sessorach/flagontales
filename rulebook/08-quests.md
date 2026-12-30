@@ -1,6 +1,6 @@
 # Quests
 
-*Draft 1. All of the numbers are "trying out", and so are secret Quests. We've only written the Diamonds and Hearts ones so far, and there's no chart yet for which card gets you which Quest.*
+*Draft 1. All of the numbers are "trying out", and so are secret Quests. We haven't written the secret ones for Spades yet, and there's no chart yet for which card gets you which Quest.*
 
 Quests are the way that you gain Experience, which helps you grow your abilities and become even stronger. They represent characters undertaking efforts to improve themselves, make friends, grow their influence as merchants, or increase their abilities in any of a number of ways.
 
@@ -262,6 +262,39 @@ Gain Progress on this when you get somebody else in the party to tell you someth
 
 - *Counts:* you ask Jackal who taught her to juggle grenades, and it turns out to be her grandmother.
 - *Doesn't count:* you ask Jackal her favorite color, and she says red.
+
+### It's Not a Competition (But I'm Winning)
+
+*King of Clubs, trying out*
+
+When you get this Quest, pick somebody else in the party. Gain Progress on this when you beat them at something. They don't have to know it was a contest.
+
+*Total Progress required: 3*
+
+- *Counts:* you finish your soup before Ashley does, and nod to yourself.
+- *Doesn't count:* you trip Ashley on the stairs so you get to the top first. You have to actually win.
+
+### I'm Fine, It's Fine
+
+*Queen of Clubs, trying out*
+
+Gain Progress on this when something's clearly wrong with you, and you insist to the party that it isn't.
+
+*Total Progress required: 3*
+
+- *Counts:* there's an arrow in Browndog's shoulder, and she says it's been there for years.
+- *Doesn't count:* nobody asked, and you didn't bring it up.
+
+### I Bet I Could Jump That
+
+*Jack of Clubs, trying out*
+
+Gain Progress on this when you do something the hard way, with an easier way right there, and you don't explain yourself.
+
+*Total Progress required: 2*
+
+- *Counts:* the gate's open, and you climb the wall next to it.
+- *Doesn't count:* the gate's locked, so you climb the wall.
 
 ## Where these rules came from
 

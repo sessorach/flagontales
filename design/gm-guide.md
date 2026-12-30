@@ -174,3 +174,27 @@ Tie it to whatever the party's already doing. If they're headed to the duke's pa
 - **Leave some quiet.** Campfires, long wagon rides and waiting rooms are when people talk.
 - **Help them pick somebody who'd enjoy it.** The other player has to make something up on the spot. Most people love that, but if somebody doesn't, nudge them toward someone else.
 - **Write down the answers.** Jackal's grandmother should show up at some point.
+
+### It's Not a Competition (But I'm Winning)
+
+*King of Clubs.* They pick somebody in the party, and keep beating them at things.
+
+- **Keep it friendly.** Help them pick somebody who'll laugh about it later. If it starts to feel like picking on someone, have a quiet word.
+- **Put small contests everywhere.** Arm wrestling, soup, who spots the inn first, who the dog likes more.
+- **They have to actually win.** Tripping somebody doesn't count, and neither does deciding afterward that it was a race.
+
+### I'm Fine, It's Fine
+
+*Queen of Clubs.* Something's clearly wrong with them, and they insist to the party that it isn't.
+
+- **Describe what everyone can see.** "Clearly" means the whole party could notice. Arrows, limps and a slightly green face all work.
+- **Have somebody ask.** If nobody in the party does, a worried innkeeper can.
+- **Spread it out.** One arrow is good for one denial, not three.
+
+### I Bet I Could Jump That
+
+*Jack of Clubs.* They do something the hard way, with an easier way right there, and don't explain themselves.
+
+- **Mention the easy way out loud.** "There's a ladder" is all it takes.
+- **Make the hard way matter a little.** It should be worth a flip, or at least somebody staring.
+- **Let the party ask why.** The answer is a shrug.

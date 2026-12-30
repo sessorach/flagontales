@@ -65,7 +65,7 @@ What everything else gets checked against.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
-8. **Quests.** The general rules and all 25 old Quests are drafted. The secret ones for Diamonds and Hearts are done, so there are 6 more to write.
+8. **Quests.** The general rules and all 25 old Quests are drafted. The secret ones are done except for Spades, so there are 3 more to write.
 9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
@@ -314,6 +314,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **Face cards are secret Quests.** That's 12 cards out of 54, which is enough that it's hard to guess. If you give yours away, you lose your Progress and get a new one.
 - **Diamonds are about not getting caught,** since it's the Subtle suit. The Queen is It Was Like That When I Got Here, and the Jack is I'll Just Hold Onto This for Now. The Jack says "isn't yours" instead of "steal", so it works for an honest character. Both are in for now, until they get playtested.
 - **Hearts are about the other people in the party,** since it's the Social suit and the regular Hearts are all Friendship Quests. The King is I'd Never Say It to Their Face, the Queen is You Two Would Really Get Along, and the Jack is No, No, Go On. Also in for now.
+- **Clubs are about being stubborn, showing off, and refusing to say why,** since it's the Strong suit. The King is It's Not a Competition (But I'm Winning), the Queen is I'm Fine, It's Fine, and the Jack is I Bet I Could Jump That. Also in for now.
 - **The GM deals the Quests out in secret,** so only the person who gets a secret one knows about it.
 
 **Open**
