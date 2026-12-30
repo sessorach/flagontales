@@ -4,7 +4,7 @@
 
 Aspects represent parts of your personality, goals, values, and what makes up your... well, character. They also serve a crucial function in helping you gain Agency, drawing strength from the things close to you whether you like them or not.
 
-Each Aspect has a Level from 0 (for Aspects you don't have) to 3 (Aspects that are critical to you). *(Trying out: the cap was 5.)* Each Level is purchased with Experience. The higher the Level, the greater your ability to gain Agency from that Aspect; for Aspect descriptions, 'X' refers to your Level in that Aspect.
+Each Aspect has a Level from 0 (for Aspects you don't have) to 3 (Aspects that are critical to you). *(Trying out: the cap was 5.)* You start with 3 Levels for free, and after that each one is [purchased with Experience](07-making-a-character.md#spending-experience). The higher the Level, the greater your ability to gain Agency from that Aspect; for Aspect descriptions, 'X' refers to your Level in that Aspect.
 
 At the end of each Chapter, you may exchange one (1) Level in an Aspect for one in another. When you do so, describe to the group how you have changed and grown as a result of your recent adventures, as well as how this has contributed to the shift in your Aspects.
 

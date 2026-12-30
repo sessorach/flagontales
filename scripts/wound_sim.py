@@ -33,7 +33,7 @@ def chapter_stats(party=4, rounds=5, scenes=SCENES_PER_CHAPTER, losses=(3, 2, 1)
     """
     rng = random.Random(SEED)
     logs = scene_stats(party=party, rounds=rounds, difficulty=difficulty, scenes=chapters * scenes, **agency)["logs"]
-    wounds = out = unhurt = 0
+    wounds = out = unhurt = missed = 0
     any_out = wiped = 0
     risked = died = 0
     after = [0] * scenes
@@ -69,6 +69,7 @@ def chapter_stats(party=4, rounds=5, scenes=SCENES_PER_CHAPTER, losses=(3, 2, 1)
                         lose(who, spend, track)
             for lead, result in logs[chapter * scenes + number]:
                 up = [who for who in range(party) if min(now[who]) > 0]
+                missed += party - len(up)
                 if not up:
                     break
                 track = 0 if rng.random() < same else 1
@@ -97,6 +98,7 @@ def chapter_stats(party=4, rounds=5, scenes=SCENES_PER_CHAPTER, losses=(3, 2, 1)
         "out": out / total,
         "chapter_out": any_out / chapters,
         "wiped": wiped / total,
+        "missed": missed / total,  # turns, for the whole party
         "risked": risked / chapters,
         "died": died / chapters,
         "after": [n / chapters for n in after],

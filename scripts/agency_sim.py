@@ -21,7 +21,7 @@ DECK = [(value, suit) for value in range(1, 14) for suit in range(4)]
 
 
 def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, chance=0.5,
-                burn=True, replace=True, outbid=True, careful=True, rally=True, scenes=SCENES, seed=SEED):
+                burn=True, replace=True, outbid=True, careful=True, rally=True, bonus=0, absent=0, scenes=SCENES, seed=SEED):
     """Averages over many Scenes.
 
     start, cost: Agency at the start of a Scene, and what it costs to Spotlight.
@@ -29,6 +29,8 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
     burn, replace, outbid: which of the extra ways to spend Agency are in play.
     careful: players hold back enough to Spotlight, and only spend what's left.
     rally: if nobody can Spotlight after everyone Catches Their Breath, one character goes up to `cost`.
+    bonus: added to every flip.
+    absent: seat 1 is out of the Scene for this many Rounds at the end.
     """
     rng = random.Random(seed)
     dry_scenes = dry_rounds = led = successes = extra = gained = 0
@@ -59,6 +61,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
                 spare -= 1
             cards = [draw() for _ in range(1 + good_luck)]
             discard.extend(cards)
+            ranks += bonus
             total = max(value for value, _ in cards) + ranks
             if replace and total < difficulty and spare > 0:
                 saves = [card for card in hand if card[0] + ranks >= difficulty]
@@ -76,17 +79,18 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
         dry = False
         headway = 0
         log = []
-        for _ in range(rounds):
-            for who in range(party):
+        for number in range(rounds):
+            here = [who for who in range(party) if who != 1 or number < rounds - absent]
+            for who in here:
                 if used[who] < levels and rng.random() < chance:
                     hands[who].append(draw())
                     used[who] += 1
-            able = [who for who in range(party) if len(hands[who]) >= cost]
+            able = [who for who in here if len(hands[who]) >= cost]
             if not able:
                 dry = True
-                for hand in hands:
-                    hand.append(draw())
-                most = max(hands, key=len)
+                for who in here:
+                    hands[who].append(draw())
+                most = max((hands[who] for who in here), key=len)
                 while rally and len(most) < cost:
                     most.append(draw())
                 dry_rounds += 1
@@ -115,7 +119,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
                 hands[lead].remove(card)
             matches = sum(card[1] == suit for card in paid)
 
-            for who in range(party):
+            for who in here:
                 if who != lead:
                     total = flip(who, skills[who][0], 0)
                     good_luck += (total >= difficulty) + (total >= difficulty + EXCEL)
@@ -140,6 +144,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
         "gained": gained / scenes,
         "leads": {n: leads_per_character.count(n) / len(leads_per_character) for n in range(rounds + 1)},
         "logs": logs,  # per Scene, a (who led, Headway) pair for each Round, or (None, 0) if nobody could
+        "mean_headway": sum(headway_per_scene) / scenes,
         "headway": {goal: sum(h >= goal for h in headway_per_scene) / scenes for goal in (5, 6, 7, 8)},
     }
 

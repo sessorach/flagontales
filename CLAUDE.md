@@ -34,7 +34,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - **Something gets dropped:** add it to "Tried and dropped" in the design notes, with the reason. Check that list before suggesting something new. Dropped doesn't mean never.
 - **A simulation gets run:** the short answer in `balance.md`, the table and assumptions in `balance-details.md`, and the code in `scripts/`. Don't leave a simulation in a temp folder.
 - **A chapter gets added:** link it in `rulebook/README.md`, which is where the site gets its chapter list.
-- **A cap or a Stamina, Willpower or Wound number changes, or the layout of `03-skills.md`, `aspects.csv`, `knacks.md` or `items.md` does:** check the site too. Those numbers are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
+- **A cap, an Experience cost, or a Stamina, Willpower or Wound number changes, or the layout of `03-skills.md`, `aspects.csv`, `knacks.md` or `items.md` does:** check the site too. Those numbers are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
 - **The designer approves or reads some text:** take it off the review queue.
 - **The designer uploads old material:** save a copy in `archive/` and don't just read it. Ask first if it's a big pile.
 - **A long session is about to be compacted or end:** get everything that's been settled into the design notes first.
@@ -44,6 +44,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - **Do the math before saying the number.** Compute it, check it, then write it down. Say when something's a guess. The trigger rates for the Aspects all are.
 - **Check a cost from the player's side.** Bad Luck looked like it cost a full Agency until the designer pointed out that you can take it on a Support that doesn't matter. Ask when a player would actually choose to do the thing.
 - **Check what 1 Level gets you.** The old Survivor paid a bonus no matter your Level, so everyone would've wanted 1. Look at Level 1 on its own, not just the Level 3 target.
+- **Price new things in value.** 1 value is +1 to one flip, and the table's in `balance.md`.
 - **Mark who said it.** Only the designer settles anything. Suggestions are marked **Claude** in the notes until then, and rules that aren't settled are marked "trying out".
 - **Don't put draft notes or review markers in the rulebook,** other than "trying out" and the suggested changes in the Aspects chapter. That's what the review queue is for.
 - **Refactoring a simulation:** run it before and after with the same seed. The numbers should be identical.

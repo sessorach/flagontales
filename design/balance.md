@@ -21,6 +21,32 @@ These are simulations, and people at a table talk to each other and plan ahead. 
 - **6 Headway is about right for a normal Scene.** A party gets there within 5 Rounds about 85% of the time.
 - **Bad Luck costs about 1 Agency when you Spotlight,** and only about a quarter of that on a throwaway Support.
 
+## What things are worth
+
+1 value is +1 to one flip. These are targets, not math anybody should do at the table.
+
+| | Value |
+|---|---|
+| Good Luck on a flip | 2.2 |
+| 1 Agency | 3 |
+| 1 Stamina or Willpower | 0.5 to 0.7 |
+
+What you get per Scene for your Experience:
+
+| | Cost | Value per Scene | Per Experience |
+|---|---|---|---|
+| **Aspect,** 1 Level | 5 | 2.4 | 0.48 |
+| **Main Skill,** rank 5 | 5 | 3 | 0.6 |
+| **Main Skill,** rank 8 | 8 | 3 | 0.38 |
+| **Main Skill,** rank 10 | 10 | 3 | 0.3 |
+| **Side Skill,** rank 3 | 3 | 1 | 0.33 |
+| **Side Skill,** rank 5 | 5 | 1 | 0.2 |
+
+- **The going rate is about 0.35 per Experience.** A main Skill beats it up to about rank 8, and a side Skill up to about rank 3.
+- **Aspects beat it on purpose.** They're supposed to be one of the best things you can buy.
+- **A Knack should be worth about 0.7 per Scene for each Level.** Level 3 is about one Good Luck per Scene.
+- **Some Knacks don't have a number.** Eyeball the ones that are about the story.
+
 ## Wounds
 
 - **A party of 4 picks up about 0.8 Wounds per Scene,** or 3 over a Chapter of 4 Scenes. A character gets through a Scene without one about 80% of the time.

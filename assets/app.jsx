@@ -5,6 +5,13 @@ const { loadAspects, loadSkills, loadEntries, Markdown, Suit, Prose, Header, Foo
 const MAX_SKILL = 10;
 const MAX_ASPECT = 3;
 
+// From the Making a Character chapter.
+const START_XP = 35;
+const FREE_ASPECT_LEVELS = 3;
+const skillCost = rank => (rank * (rank + 1)) / 2;
+const ASPECT_COST = 5;
+const KNACK_COST = 2;
+
 // From the Stamina, Willpower and Wounds chapter.
 const TRACKS = [["stamina", "Stamina"], ["willpower", "Willpower"]];
 const MAX_WOUNDS = 2;
@@ -20,10 +27,11 @@ const SUITS = ["Clubs", "Hearts", "Diamonds", "Spades"];
    note is what you picked for it, and used is how many times you've
    Called it this Scene. A Knack is { uid, id, note } and an item is
    { uid, id, qty, note }, where id is its name in knacks.md or items.md.
+   xp is all the Experience they've ever had, spent or not.
    Stamina and Willpower are { now, wounds }. A shared link leaves them out. */
 const KEY = "flagontales-characters";
 const uid = () => Math.random().toString(36).slice(2, 10);
-const blank = () => ({ uid: uid(), name: "", concept: "", skills: {}, professions: [], aspects: [], knacks: [], items: [], notes: "", stamina: fresh(), willpower: fresh() });
+const blank = () => ({ uid: uid(), name: "", concept: "", skills: {}, professions: [], aspects: [], knacks: [], items: [], notes: "", xp: START_XP, stamina: fresh(), willpower: fresh() });
 
 function loadSaved() {
   try {
@@ -45,6 +53,7 @@ function decode(s) {
   const list = x => (Array.isArray(x) ? x : []);
   return {
     ...blank(), name: str(c.name), concept: str(c.concept), notes: str(c.notes),
+    xp: c.xp === undefined ? START_XP : clamp(c.xp, 9999),
     skills: Object.fromEntries(Object.entries(c.skills || {}).map(([k, v]) => [k, clamp(v, MAX_SKILL)])),
     professions: list(c.professions).map(p => ({ uid: uid(), name: str(p.name), ranks: clamp(p.ranks, MAX_SKILL) })),
     aspects: list(c.aspects).map(a => ({ uid: uid(), id: str(a.id), level: clamp(a.level, MAX_ASPECT) || 1, note: str(a.note), used: 0 })),
@@ -293,9 +302,12 @@ function AspectsTab({ add, ...shared }) {
 }
 
 function BuildTab({ aspects, knacks, items, skills, char, update, patch, drop, goTo }) {
-  const ranks = [...Object.values(char.skills), ...char.professions.map(p => p.ranks)].reduce((a, b) => a + b, 0);
+  const skillXp = [...Object.values(char.skills), ...char.professions.map(p => p.ranks)].reduce((n, r) => n + skillCost(r), 0);
   const levels = char.aspects.reduce((n, a) => n + a.level, 0);
-  const knackLevels = char.knacks.reduce((n, k) => n + (find(knacks, k).level || 0), 0);
+  const aspectXp = Math.max(0, levels - FREE_ASPECT_LEVELS) * ASPECT_COST;
+  const knackXp = char.knacks.reduce((n, k) => n + (find(knacks, k).level || 0), 0) * KNACK_COST;
+  const left = char.xp - skillXp - aspectXp - knackXp;
+  const free = FREE_ASPECT_LEVELS - levels;
   return (
     <div className="page">
       <div className="suit-grid" style={{ marginBottom: 20 }}>
@@ -307,11 +319,19 @@ function BuildTab({ aspects, knacks, items, skills, char, update, patch, drop, g
             onChange={e => update({ concept: e.target.value })} /></label>
       </div>
       <div className="panel row" style={{ gap: 22 }}>
-        <div><div className="eyebrow" style={{ margin: 0 }}>Skill ranks</div><div style={{ fontSize: 22 }}>{ranks}</div></div>
-        <div><div className="eyebrow" style={{ margin: 0 }}>Aspect Levels</div><div style={{ fontSize: 22 }}>{levels}</div></div>
-        <div><div className="eyebrow" style={{ margin: 0 }}>Knack Levels</div><div style={{ fontSize: 22 }}>{knackLevels}</div></div>
+        <label><div className="eyebrow" style={{ margin: 0 }}>Experience</div>
+          <input type="number" min="0" max="9999" value={char.xp} style={{ width: 80 }}
+            onChange={e => update({ xp: clamp(e.target.value, 9999) })} /></label>
+        {[["Skills", skillXp], ["Aspects", aspectXp], ["Knacks", knackXp], ["Left", left]].map(([label, n]) => (
+          <div key={label}><div className="eyebrow" style={{ margin: 0 }}>{label}</div>
+            <div style={{ fontSize: 22, color: n < 0 ? "var(--red)" : undefined }}>{n}</div></div>
+        ))}
         <div className="hint" style={{ flex: "1 1 220px" }}>
-          Experience costs aren't settled yet, so there's no budget here. Ask your GM how much you can take.
+          {left < 0 && <>You've spent {-left} more than you have. </>}
+          {free > 0
+            ? <>You still have {free} free Level{free === 1 ? "" : "s"} of Aspects to pick. </>
+            : <>Your first {FREE_ASPECT_LEVELS} Levels of Aspects were free. </>}
+          You start with {START_XP} Experience. Raise the total when you gain more.
         </div>
       </div>
       <h2 className="section-title">Skills</h2>

@@ -43,3 +43,7 @@ Text copied straight from the archive isn't listed, and neither is anything that
 - **Death or Glory!** New: the last paragraph.
 - **Counting from the new maximum,** under Wounds. New line, to clear that up.
 - **Example.** New.
+
+## [Making a Character](../rulebook/07-making-a-character.md)
+
+- **The line about free Aspects,** and the table of total costs. New.

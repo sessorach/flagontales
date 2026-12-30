@@ -64,7 +64,7 @@ What everything else gets checked against.
 4. **How well a Round went.** Drafted.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
-7. **Building a character and Experience.** Working out what everything's worth.
+7. **Building a character and Experience.** Drafted.
 8. **Quests.**
 9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
@@ -271,10 +271,15 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **Everyone starts with 3 Levels of Aspects for free.** They're basically a prerequisite, since it's very difficult to play without them. We don't normally like telling people how to build their character, but after this you can buy whatever you want.
 - **Skills go up to 10.** Cards go from 1 to 13, so a maxed Skill gives you about as much as the difference between a bad card and a good one. FlagonQuest works out about the same.
 
-**Proposed, not settled**
+**Trying out** (penciled in as design targets, 2026-12-30)
 
-- **Claude:** 35 Experience to start, on top of the free Aspects. It's the old 50, minus the 15 those would've cost.
-- The old costs: a Skill rank costs its number (1, then 2, then 3), an Aspect is 5 per Level, and a Knack is 2 per Level. First we're working out what each of those is worth.
+- **35 Experience to start,** on top of the free Aspects. It's the old 50, minus the 15 those would've cost.
+- **The old costs stay:** a Skill rank costs its number (1, then 2, then 3), an Aspect is 5 per Level, and a Knack is 2 per Level.
+- **About 5 Experience per Chapter.** That's an Aspect Level or a Level 2 Knack every session.
+- **1 Agency is worth 3 value,** where 1 value is +1 to one flip. That's more than Good Luck, because it's a card you can swap in after the flip, it pays for the Spotlight, and it keeps the party from getting stuck. Turning it into Good Luck is kind of a consolation prize.
+- **Aspects are a great buy on purpose.** They should be one of the most important things you buy, and shape how you play your character.
+- **A Knack should be worth about 0.7 value per Scene for each Level.** The rest of the values are in the [balance notes](balance.md#what-things-are-worth).
+- A good opening hand can be a reason not to lead first. You might want to hold on to your King until you've got 3 other cards to spend, so not everybody's fighting to go first.
 
 **Open**
 

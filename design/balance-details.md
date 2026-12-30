@@ -107,6 +107,37 @@ If everyone who'd be knocked out takes Death or Glory! the first time, without c
 | Difficulty 14 | 79% | 1.8% |
 | Everyone spends 1 of each per Scene | 88% | 3.8% |
 
+## What things are worth
+
+`python3 scripts/value_sim.py` prints these. It takes about 2 minutes. 1 value is +1 to one flip. The script gives the party something extra, sees how much more Headway they make in a Scene, and divides that by what +1 to one flip is worth, averaged over Supports and Spotlights.
+
+**Good Luck** is 2.2 on paper: the best of 2 cards averages 9.2, and one card averages 7. It's worth less on a Spotlight that already has some from Supports.
+
+**Agency.** Everyone starts with 1 more. This is the value of each one:
+
+| It can be spent on | Difficulty 10 | Difficulty 12 | Difficulty 14 |
+|---|---|---|---|
+| Only the Spotlight | 1.5 | 0.7 | 0.5 |
+| The Spotlight and Burning | 4.2 | 2.7 | 1.3 |
+| The Spotlight and replacing | 6.0 | 3.9 | 2.4 |
+| Everything | 7.5 | 3.0 | 1.7 |
+
+- 3 is what it comes to at Difficulty 12 with everything in play, and it's what we're going with. (2026-12-30)
+- "Everything" can come out lower than replacing by itself, because the simulated players always Burn first and don't pick the better one.
+- The numbers at Difficulty 10 look high because +1 to a flip isn't worth much when you hardly ever fail.
+- FlagonQuest prices a card at about 2.7.
+
+**Stamina and Willpower.** Losing one doesn't do anything until it adds up to a Wound, and a Wound doesn't do anything until it knocks you out. So this counts the turns the party misses because somebody's out. A missed turn is worth 3 to 6, and 4.2 if you miss 2 of them.
+
+| Every Scene | Wounds for each point spent | Turns missed for each point | Value |
+|---|---|---|---|
+| One character spends 1 of each | 0.17 | 0.17 | 0.7 |
+| Everyone does | 0.16 | 0.11 | 0.5 |
+
+That's only what it does to flips. It leaves out dying in Death or Glory!, and that people don't like being Wounded, so spending it will feel more expensive than this.
+
+**Skills and Aspects.** A main Skill gets about 3 flips per Scene and a side Skill gets 1. Those are guesses. An Aspect Level is 0.8 Agency per Scene, times 3.
+
 ## Aspects
 
 The [Aspects table](../rulebook/aspects.csv) has a guess for how often each one triggers in a 5-Round Scene, what it costs, and how much Agency you get out of it at each Level. The wording is copied from chapter 5. Change a guess, run `python3 scripts/aspect_balance.py`, and the rest updates.
