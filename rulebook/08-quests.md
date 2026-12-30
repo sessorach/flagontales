@@ -1,6 +1,6 @@
 # Quests
 
-*Draft 1. All of the numbers are "trying out", and so are secret Quests. We haven't written the secret ones for Spades yet, and there's no chart yet for which card gets you which Quest.*
+*Draft 1. All of the numbers are "trying out", and so are secret Quests and the chart.*
 
 Quests are the way that you gain Experience, which helps you grow your abilities and become even stronger. They represent characters undertaking efforts to improve themselves, make friends, grow their influence as merchants, or increase their abilities in any of a number of ways.
 
@@ -17,7 +17,7 @@ Quests, by themselves, are fairly straightforward and only include a bit of info
 
 ## Personal Quests
 
-At the start of a campaign, everyone will gain a **Personal Quest**. The GM shuffles a deck and flips a card for each of you where nobody else can see it, then hands out the Quests that match. On occasion the GM might assign specific Quests to characters instead.
+At the start of a campaign, everyone will gain a **Personal Quest**. The GM shuffles a deck and flips a card for each of you where nobody else can see it, then hands out the Quests that match on [the chart](#the-quest-chart-trying-out). On occasion the GM might assign specific Quests to characters instead.
 
 Your Quest might be something your character wouldn't normally do. That's the idea. If you really don't like your Quest, you may gain a Willpower [Wound](06-stamina-willpower-and-wounds.md#wounds) to have the GM flip another one to replace it. The Wound lasts until the end of the next Chapter you play, and you have to keep the new Quest.
 
@@ -40,6 +40,71 @@ You can tell the party whether your secret Quest is done, but not what it is. If
 The party will almost always have a **Party Quest**. This is a single Quest that the entire party shares, and represents the current overall goal the party has. This will have objectives as determined by the GM for the story, and will be replaced with a new one as the GM sees fit.
 
 Each time the party finishes a big step of their Party Quest, everyone gains 2 Experience. You don't have to wait to Hand it In.
+
+## The Quest Chart *(trying out)*
+
+Find the card the GM flipped for you, and that's your Quest. Hearts are the Friendship Quests, and Jacks, Queens and Kings are secret.
+
+### Clubs
+
+| Card | Quest |
+|---|---|
+| **Ace** | Summon the Courage From Within |
+| **2** | Give It Your All! |
+| **3 or 4** | I Know It Might Sound Strange, But Hear Me Out... |
+| **5 or 6** | Pushing Through the Dark and Uncertain Times |
+| **7 or 8** | I Heard This Really Great Line |
+| **9 or 10** | A Sudden and Terrible Craving |
+| **Jack** | I Bet I Could Jump That |
+| **Queen** | I'm Fine, It's Fine |
+| **King** | It's Not a Competition (But I'm Winning) |
+
+### Hearts
+
+| Card | Quest |
+|---|---|
+| **Ace or 2** | I'm With You in Spirit |
+| **3 or 4** | Wait 'Til the Others Get a Load of This! |
+| **5 or 6** | Alright, Just Like We Practiced! |
+| **7 or 8** | Good Work, I'll Take It From Here |
+| **9 or 10** | Don't Stress It, I'm Here for You |
+| **Jack** | No, No, Go On |
+| **Queen** | You Two Would Really Get Along |
+| **King** | I'd Never Say It to Their Face |
+
+### Diamonds
+
+| Card | Quest |
+|---|---|
+| **Ace** | Rock in a Raging Storm |
+| **2** | That's Not Good; I'd Better Handle This One |
+| **3 or 4** | Maybe if I Split It With Them, They Won't Mind... |
+| **5 or 6** | Looks Like It's Time to Pull My Weight |
+| **7 or 8** | I Feel Like Some Panache Today |
+| **9 or 10** | I Felt Like Being a Bit Spicy Today, What Can I Say |
+| **Jack** | I'll Just Hold Onto This for Now |
+| **Queen** | It Was Like That When I Got Here |
+| **King** | Secret Agent |
+
+### Spades
+
+| Card | Quest |
+|---|---|
+| **Ace or 2** | Focus and Commit to What's Important |
+| **3 or 4** | Anything Worth Doing Is Worth Doing Well |
+| **5 or 6** | Okay, Let's Look Over the Plan Once More... |
+| **7 or 8** | Sometimes I Think, You Know, I'm Better Than That |
+| **9 or 10** | Consider Yourself Lucky, I'm in a Good Mood |
+| **Jack** | There's Something Off About That One |
+| **Queen** | I Read About It Once |
+| **King** | Everything Is Going According to Plan |
+
+### Jokers
+
+| Card | Quest |
+|---|---|
+| **Black Joker** | I Have a Bad Feeling Today Isn't Going to Be My Day |
+| **Red Joker** | Voted Most Likely to Succeed |
 
 ## The Quests
 
@@ -296,6 +361,39 @@ Gain Progress on this when you do something the hard way, with an easier way rig
 - *Counts:* the gate's open, and you climb the wall next to it.
 - *Doesn't count:* the gate's locked, so you climb the wall.
 
+### Everything Is Going According to Plan
+
+*King of Spades, trying out*
+
+At the start of each Scene, secretly tell the GM one thing you think will happen in it. Gain Progress on this if you're right.
+
+*Total Progress required: 2*
+
+- *Counts:* you write down "Ashley hits somebody with a mug", and then spend the whole Scene handing Ashley mugs.
+- *Doesn't count:* you write down "somebody will talk."
+
+### I Read About It Once
+
+*Queen of Spades, trying out*
+
+Gain Progress on this when you confidently explain something you just made up, and somebody believes you.
+
+*Total Progress required: 2*
+
+- *Counts:* you tell the party that ogres are afraid of the color yellow, and Browndog puts on a yellow hat.
+- *Doesn't count:* everybody laughs, and nobody puts on the hat.
+
+### There's Something Off About That One
+
+*Jack of Spades, trying out*
+
+When you get this Quest, pick somebody outside the party who seems perfectly normal. Gain Progress on this when you find "evidence" that they're up to something. You don't have to be right.
+
+*Total Progress required: 3*
+
+- *Counts:* the baker is up before dawn every single day. Who does that?
+- *Doesn't count:* you found the baker standing over a body. That's just evidence.
+
 ## Where these rules came from
 
-Most of the wording is from the 2021 site. Personal Quests paying 5 is from the 2020 balance notes. Those had the main Quest pay 10 every 3 sessions, and now it pays as you go. Secret Quests are new, and so is the GM dealing them out. Replacing a Quest for a Willpower Wound is from 2020, and how long the Wound lasts is new. Most of the Quests are in their 2021 wording, with bigger Progress numbers so they take about a session.
+Most of the wording is from the 2021 site. Personal Quests paying 5 is from the 2020 balance notes. Those had the main Quest pay 10 every 3 sessions, and now it pays as you go. Secret Quests are new, and so is the GM dealing them out. The suits and Jokers on the chart are from 2020, and which number gets which Quest is new. Replacing a Quest for a Willpower Wound is from 2020, and how long the Wound lasts is new. Most of the Quests are in their 2021 wording, with bigger Progress numbers so they take about a session.

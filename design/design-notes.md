@@ -65,7 +65,7 @@ What everything else gets checked against.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
-8. **Quests.** The general rules and all 25 old Quests are drafted. The secret ones are done except for Spades, so there are 3 more to write.
+8. **Quests.** The general rules and all 25 old Quests are drafted. So are 12 secret ones and the chart for which card gets you which. It all needs playtesting.
 9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
@@ -315,17 +315,19 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **Diamonds are about not getting caught,** since it's the Subtle suit. The Queen is It Was Like That When I Got Here, and the Jack is I'll Just Hold Onto This for Now. The Jack says "isn't yours" instead of "steal", so it works for an honest character. Both are in for now, until they get playtested.
 - **Hearts are about the other people in the party,** since it's the Social suit and the regular Hearts are all Friendship Quests. The King is I'd Never Say It to Their Face, the Queen is You Two Would Really Get Along, and the Jack is No, No, Go On. Also in for now.
 - **Clubs are about being stubborn, showing off, and refusing to say why,** since it's the Strong suit. The King is It's Not a Competition (But I'm Winning), the Queen is I'm Fine, It's Fine, and the Jack is I Bet I Could Jump That. Also in for now.
+- **Spades are about being clever, or sounding like it,** since it's the Smart suit. The King is Everything Is Going According to Plan, the Queen is I Read About It Once, and the Jack is There's Something Off About That One. Also in for now.
+- **The chart:** the regular Quests keep their 2020 suits and Jokers, and share the number cards. Most get 2 cards. Clubs and Diamonds have 6 Quests each, so the 2 plainest ones only get 1.
 - **The GM deals the Quests out in secret,** so only the person who gets a secret one knows about it.
 
 **Open**
 
-- Which card gets you which Quest. There might not be enough for all 54, but two number cards could share one.
+- Whether the site gets a Quests page, like Aspects and Knacks have.
 
 **What's in the old drafts**
 
 - The small Progress numbers on the 2021 site were for playing by post, so don't use those. The 2020 ones are for the table.
 
-- The chart that says which card gets you which Quest was never finished. The 2020 draft does group them by suit. The 2022 rulebook doesn't have Quests.
+- The chart was never finished, but the 2020 draft groups the Quests by suit. The 2022 rulebook doesn't have Quests.
 - Wait 'Til the Others Get a Load of This! still works, but it gets harder. If only one friend Supports the Spotlight, everyone else has to sit the Round out.
 
 ## Knacks and items

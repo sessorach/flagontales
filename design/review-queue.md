@@ -51,4 +51,5 @@ Text copied straight from the archive isn't listed, and neither is anything that
 ## [Quests](../rulebook/08-quests.md)
 
 - **How the GM deals them out, and the line about helping people who are stuck.** New.
+- **The Quest Chart.** The suits are yours, and which number gets which Quest is new.
 - **The Party Quest** paying as you go. Approved, but the wording is new.

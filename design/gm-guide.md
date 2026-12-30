@@ -198,3 +198,35 @@ Tie it to whatever the party's already doing. If they're headed to the duke's pa
 - **Mention the easy way out loud.** "There's a ladder" is all it takes.
 - **Make the hard way matter a little.** It should be worth a flip, or at least somebody staring.
 - **Let the party ask why.** The answer is a shrug.
+
+### Everything Is Going According to Plan
+
+*King of Spades.* At the start of each Scene, they secretly tell you one thing that'll happen in it.
+
+- **Ask for it when you set the Scene,** before anybody acts. Notes work well here too.
+- **Say no to the easy ones.** If it'd happen without anybody trying, or it's just what the party's about to do, have them pick again.
+
+| Too easy | Better |
+|---|---|
+| Somebody will talk | Somebody will talk about their mother |
+| We'll get into a fight | Beornhard will throw the first punch |
+| Something will break | The chandelier's coming down |
+
+- **Let them meddle.** Making it come true is the whole point.
+- **Don't help or get in the way.** Run the Scene like you never saw the note.
+
+### I Read About It Once
+
+*Queen of Spades.* They confidently explain something they just made up, and somebody believes them.
+
+- **Know what's made up.** Have them tip you off, so you can keep track of what's true. If a player's about to do something drastic because of it, give them a hint.
+- **Your characters can believe it too.** An innkeeper who's now terrified of yellow hats counts.
+- **Every so often, let one be true.** Nobody will be more surprised than they are.
+
+### There's Something Off About That One
+
+*Jack of Spades.* They pick somebody perfectly normal outside the party, and find "evidence" that they're up to something.
+
+- **Pick somebody who'll stick around.** If the party's leaving town tomorrow, the baker should be coming along.
+- **Give them normal details to work with.** Early mornings, a locked cupboard, a lot of flour.
+- **You can decide they're right.** If the baker really is up to something, even better.

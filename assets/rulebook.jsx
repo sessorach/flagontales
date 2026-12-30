@@ -4,7 +4,7 @@ const { REPO, getText, Header, Footer, LoadError } = window.FT;
 const slug = s => s.toLowerCase().replace(/<[^>]+>|&[^;]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const chapterId = file => file.replace(/^\d+-|\.md$/g, "");
 
-// One chapter's Markdown to HTML. Links to other chapters become jumps on this page, and links to
+// One chapter's Markdown to HTML. Links to a chapter or a section become jumps on this page, and links to
 // anything else in the repo go to GitHub.
 function renderChapter(file, md) {
   const id = chapterId(file);
@@ -22,7 +22,8 @@ function renderChapter(file, md) {
     const chapter = href.match(/^(\d+-[\w-]+\.md)(?:#(.+))?$/);
     let to = href;
     if (chapter) to = `#${chapterId(chapter[1])}${chapter[2] ? `--${chapter[2]}` : ""}`;
-    else if (!/^(https?:|mailto:|#)/.test(href)) to = new URL(href, `${REPO}rulebook/`).href;
+    else if (href.startsWith("#")) to = `#${id}--${href.slice(1)}`;
+    else if (!/^(https?:|mailto:)/.test(href)) to = new URL(href, `${REPO}rulebook/`).href;
     return `<a href="${to}">${this.parser.parseInline(tokens)}</a>`;
   };
   const html = marked.parse(md, { renderer })
