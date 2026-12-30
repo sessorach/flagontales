@@ -1,6 +1,6 @@
 # Quests
 
-*Draft 1. All of the numbers are "trying out", and so are secret Quests. We've only written one secret one so far, and there's no chart yet for which card gets you which Quest.*
+*Draft 1. All of the numbers are "trying out", and so are secret Quests. We've only written the Diamonds ones so far, and there's no chart yet for which card gets you which Quest.*
 
 Quests are the way that you gain Experience, which helps you grow your abilities and become even stronger. They represent characters undertaking efforts to improve themselves, make friends, grow their influence as merchants, or increase their abilities in any of a number of ways.
 
@@ -207,6 +207,28 @@ Gain Progress on this when you complete a step of your secret mission. When you 
 
 - *Counts:* you've been told to get a certain ring off a certain duke, and the party can't work out why you keep offering to shake his hand.
 - *Doesn't count:* you've been told to poison Ashley.
+
+### It Was Like That When I Got Here
+
+*Queen of Diamonds, trying out*
+
+Gain Progress on this when something goes wrong because of you, and somebody outside the party gets the blame.
+
+*Total Progress required: 2*
+
+- *Counts:* you knock over the duke's favorite vase, and the butler gets yelled at.
+- *Doesn't count:* you knock over the vase, and everybody just agrees it was the wind.
+
+### I'll Just Hold Onto This for Now
+
+*Jack of Diamonds, trying out*
+
+Gain Progress on this when you pocket something that isn't yours, and nobody else in the party notices. Tell the GM, but not the party.
+
+*Total Progress required: 3*
+
+- *Counts:* you slip the GM a note that says "I'm taking the spoon."
+- *Doesn't count:* you announce that you're taking the spoon.
 
 ## Where these rules came from
 

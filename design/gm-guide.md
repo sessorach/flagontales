@@ -110,7 +110,7 @@ Expect about 7 per session: 5 from a Personal Quest and 2 from the Party Quest. 
 ## Secret Quests
 
 - **Don't give it away.** If you need to talk to somebody about their secret Quest, talk to a couple of other people in private too.
-- **Count Progress quietly.** Have them pass you a note, or give you a look.
+- **Count Progress quietly.** Give everybody a few index cards at the start, and have them all pass you one now and then, even if it only says "hi". Then nobody can tell who's up to something. Private messages work too.
 - **When somebody acts strange, let it be strange.** Half the fun is the rest of the party deciding not to ask.
 
 ### Secret Agent
@@ -131,3 +131,22 @@ If nobody has an idea, steal one of these:
 | **The cat** | Find the ambassador's missing cat | Return it, and take no credit whatsoever |
 
 Tie it to whatever the party's already doing. If they're headed to the duke's party anyway, that's where the ring is.
+
+### It Was Like That When I Got Here
+
+*Queen of Diamonds.* Something goes wrong because of them, and somebody outside the party gets the blame.
+
+- **Keep somebody blameable nearby.** A clumsy butler, a rival crew, a goat.
+- **Have people jump to conclusions.** If something breaks, somebody important should walk in and yell at whoever's closest.
+- **Let it come back around.** The butler lost his job over that vase, and now he's working for the villain. He's still pretty sure it was you.
+- **It doesn't have to be on purpose.** Failing a flip in a crowded room is a great start.
+
+### I'll Just Hold Onto This for Now
+
+*Jack of Diamonds.* They pocket something that isn't theirs, and nobody else in the party notices.
+
+- **They tell you with a note.** "I'm taking the spoon" is plenty. Nod and move on.
+- **Describe small, pocketable things.** Spoons, keys, a tiny portrait of somebody's aunt. Do it in every room, so it isn't a hint.
+- **Don't make them flip for it,** unless somebody outside the party's watching closely. The party not noticing is the hard part.
+- **It doesn't have to be stealing.** If they're playing somebody very honest, a pinecone from the duke's garden is fine.
+- **Keep a list of what they took.** One of those things should turn out to matter.

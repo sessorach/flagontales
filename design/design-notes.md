@@ -65,7 +65,7 @@ What everything else gets checked against.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
-8. **Quests.** The general rules and all 25 old Quests are drafted. Next is writing 11 more secret ones.
+8. **Quests.** The general rules and all 25 old Quests are drafted. The Diamonds secret ones are done, so there are 9 more to write.
 9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
@@ -312,6 +312,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **The Party Quest pays 2 for each big step,** also about once a session. In 2020 it was 10 every 3 sessions. Paying as you go keeps people from feeling stuck, even if they are a little bit.
 - **You'd be at about 225 total after 25 sessions,** counting what you start with, or closer to 200 if some Quests run long. The 2020 notes aim for 250.
 - **Face cards are secret Quests.** That's 12 cards out of 54, which is enough that it's hard to guess. If you give yours away, you lose your Progress and get a new one.
+- **Diamonds are about not getting caught,** since it's the Subtle suit. The Queen is It Was Like That When I Got Here, and the Jack is I'll Just Hold Onto This for Now. The Jack says "isn't yours" instead of "steal", so it works for an honest character. Both are in for now, until they get playtested.
 - **The GM deals the Quests out in secret,** so only the person who gets a secret one knows about it.
 
 **Open**
