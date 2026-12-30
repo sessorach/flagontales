@@ -64,8 +64,9 @@ What everything else gets checked against.
 4. **How well a Round went.** Drafted.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
-7. **Quests and Experience.**
-8. **Knacks and items.** On the site as the 2022 text, and not gone over yet.
+7. **Building a character and Experience.** Working out what everything's worth.
+8. **Quests.**
+9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
 
@@ -263,7 +264,23 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **Shorter names,** maybe later. Stephen's fine with these for now, and three syllables is a bit much. **Claude** suggested Vigor with Moxie, Marbles or Resolve, and Body with Morale.
 - **What Supporting can cost.** Right now nothing, so only the Spotlight gets hurt.
 
-## Quests and Experience
+## Building a character and Experience
+
+**Settled** (2026-12-30)
+
+- **Everyone starts with 3 Levels of Aspects for free.** They're basically a prerequisite, since it's very difficult to play without them. We don't normally like telling people how to build their character, but after this you can buy whatever you want.
+- **Skills go up to 10.** Cards go from 1 to 13, so a maxed Skill gives you about as much as the difference between a bad card and a good one. FlagonQuest works out about the same.
+
+**Proposed, not settled**
+
+- **Claude:** 35 Experience to start, on top of the free Aspects. It's the old 50, minus the 15 those would've cost.
+- The old costs: a Skill rank costs its number (1, then 2, then 3), an Aspect is 5 per Level, and a Knack is 2 per Level. First we're working out what each of those is worth.
+
+**Open**
+
+- How much Experience a Quest gives. None of the drafts say.
+
+## Quests
 
 Not started.
 
@@ -276,6 +293,7 @@ Not started.
 Not started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. When we go through them, that's what to edit.
 
 - **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
+- On hold until Experience and Quests are done, since it's hard to say if a Knack is worth it without knowing what it costs.
 - They lean on rules we haven't rebuilt: Free Actions and Experience.
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 
