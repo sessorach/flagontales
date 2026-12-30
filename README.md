@@ -2,7 +2,7 @@
 
 A narrative tabletop RPG by Friendly Flagon Games.
 
-The site is at https://sessorach.github.io/flagontales/. You can read the rules there, look through the Aspects and Skills, and make a character.
+The site is at https://sessorach.github.io/flagontales/. You can read the rules there, look through the Aspects, Knacks and items, and make a character.
 
 - [`rulebook/`](rulebook/README.md) is the new version of the rules, rebuilt one mechanic at a time. It's a work in progress.
 - [`design/`](design/design-notes.md) is the running record of every choice we've made and why, plus balance notes, GM notes and a backlog of ideas.
@@ -14,7 +14,7 @@ One entry per day, newest first. `git log` has the details.
 
 ### 2026-12-30 - A site to read it on
 
-Built a site for the game, styled after FlagonQuest's. It has the rulebook, lists of Aspects and Skills, and a character builder and sheet.
+Built a site for the game, styled after FlagonQuest's. It has the rulebook, pages for Aspects, Knacks and items, and a character builder and sheet. Techniques are called Knacks now, and those and the items are still the 2022 text.
 
 ### 2026-12-28 - Easier hero moments
 

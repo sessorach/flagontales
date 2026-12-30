@@ -27,6 +27,11 @@ Text copied straight from the archive isn't listed, and neither is anything that
 
 - **Headway.** New.
 
+## [Knacks](../rulebook/knacks.md) and [Items](../rulebook/items.md)
+
+- **Names swapped in the 2022 text.** The ones that were a judgment call: Living Muse uses Presence (it was Charisma), and Bloody Power, Force of Will and anything that cost a Card use Agency.
+- **The Knacks introduction.** The 2022 line, plus the 2021 explanation of Levels, Multiple and requirements.
+
 ## [Aspects](../rulebook/05-aspects.md)
 
 - **Calling an Aspect.** Partly from 2020. New: the GM saying no, close ones going to the player, Calling not using up your turn, and agreeing on examples.

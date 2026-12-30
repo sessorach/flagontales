@@ -55,7 +55,8 @@ function App() {
       <Header rulebook>
         <a className="btn" href="index.html?tab=build">Builder</a>
         <a className="btn" href="index.html?tab=aspects">Aspects</a>
-        <a className="btn" href="index.html?tab=skills">Skills</a>
+        <a className="btn" href="index.html?tab=knacks">Knacks</a>
+        <a className="btn" href="index.html?tab=items">Items</a>
         <a className="btn" href="index.html?tab=sheet">Character sheet</a>
         <a className="btn" href="index.html?tab=notes">Notes</a>
       </Header>

@@ -64,7 +64,7 @@ What everything else gets checked against.
 5. **Aspects.** Going through the 16 originals one at a time.
 6. **Stamina, Willpower, Wounds, and Death or Glory!**
 7. **Quests and Experience.**
-8. **Techniques and items.**
+8. **Knacks and items.** On the site as the 2022 text, and not gone over yet.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
 
@@ -143,7 +143,7 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 
 **Open**
 
-- How to make a fighter feel well-defined without a fighting Skill. See [Techniques and items](#techniques-and-items).
+- How to make a fighter feel well-defined without a fighting Skill. See [Knacks and items](#knacks-and-items).
 - Climbing and jumping are in both Strength and Agility. That's fine if overlap is the point.
 
 ## How well a Round went
@@ -248,27 +248,31 @@ Not started.
 - One Quest can't happen with a single Spotlight: Looks Like It's Time to Pull My Weight, which is the Quest version of Cynicism.
 - Wait 'Til the Others Get a Load of This! still works, but it gets harder. If only one friend Supports the Spotlight, everyone else has to sit the Round out.
 
-## Techniques and items
+## Knacks and items
 
-Not started.
+Not started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. When we go through them, that's what to edit.
+
+- **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
+- They lean on rules we haven't rebuilt: Free Actions, Stamina, Willpower, Wounds and Experience.
+- Bloody Power and Force of Will turn 1 Stamina or Willpower into 1 Agency, as often as you like. Check those against the Agency numbers first.
 
 - The lists in 2021 and 2022 are mostly the same.
 - The site has an unfinished example of a Round with two Spotlights, which we can skip.
-- The 2020 draft and the 2022 design notes both end with a pile of goblin Techniques (Scatapult, Chow Pals, Caster's Crater) that use different Skills and look like they're from another game.
+- The 2020 draft and the 2022 design notes both end with a pile of goblin Knacks (Scatapult, Chow Pals, Caster's Crater) that use different Skills and look like they're from another game.
 
 **Open: what makes a fighter?**
 
-**Claude:** your Skill says how you fight, and your Techniques say that you're a fighter. All of these are already on the 2021 and 2022 lists:
+**Claude:** your Skill says how you fight, and your Knacks say that you're a fighter. All of these are already on the 2021 and 2022 lists:
 
-- A bruiser uses Strength, with Skin of Stone, Bones of Iron (one Technique, Level 4).
+- A bruiser uses Strength, with Skin of Stone, Bones of Iron (one Knack, Level 4).
 - A duelist uses Agility, with Weapon Master (Level 5) or Lightning Reflexes (Level 4).
 - A dirty fighter uses Cunning, with Lethal Repertoire (Level 2).
 
 Things to watch for:
 
 - Strength could turn into the answer to every fight.
-- A strong character has the same numbers as a trained fighter, so a fighter should probably start with at least one Technique.
-- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 4 more for Tough It Out, which it requires. A cheaper fighting Technique or two would help.
+- A strong character has the same numbers as a trained fighter, so a fighter should probably start with at least one Knack.
+- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 4 more for Tough It Out, which it requires. A cheaper fighting Knack or two would help.
 
 ## Names
 
@@ -277,7 +281,7 @@ Things to watch for:
 | The resource | Agency, settled | Spirit, Anima, Cards |
 | Whoever's running the game | GM, as a placeholder | Story Master, Talespinner (TS), Narrator |
 | Small things you do on the side | Nothing yet | Extra actions, Free actions |
-| What a character can do that others can't | Techniques, until there's a better name | **Claude:** Knacks, Talents, Shticks, Specialties, Claims to Fame |
+| What a character can do that others can't | Knacks, picked 2026-12-30 | Techniques |
 
 Some of the names on the 2021 site have to go, and we haven't listed which ones yet.
 

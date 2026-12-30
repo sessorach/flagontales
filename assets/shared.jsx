@@ -5,6 +5,9 @@
 //   rulebook/README.md    the chapter list: links that look like (01-some-name.md), in order
 //   rulebook/03-skills.md "## Suit: Group", then "### Skill", then text, then "*Example uses: ...*"
 //   rulebook/aspects.csv  the columns named in loadAspects below
+//   rulebook/knacks.md and rulebook/items.md
+//                         text for the top of the page, then "## Type", then "### Name", then maybe a
+//                         "*Level 2, Multiple*" or "*Consumable*" line, the text, and "Requires: ..."
 // If one of those changes shape, the page says what's wrong and doesn't show an empty list.
 window.FT = (() => {
   const REPO = "https://github.com/sessorach/flagontales/blob/main/";
@@ -66,6 +69,31 @@ window.FT = (() => {
     return skills;
   }
 
+  // Knacks and items are laid out the same way. Names are what characters save, so renaming one
+  // means anybody who has it needs to pick it again.
+  async function loadEntries(path) {
+    const [intro, ...groups] = (await getText(path)).split(/\n(?=## )/);
+    const entries = groups.flatMap(g => {
+      const [head, ...blocks] = g.split(/\n(?=### )/);
+      const group = head.split("\n")[0].slice(3).trim();
+      return blocks.map(b => {
+        const [h, ...rest] = b.split("\n");
+        let tags = [], requires = null;
+        const text = rest.join("\n").trim()
+          .replace(/^\*([^*\n]+)\*(?:\n|$)/, (_, t) => { tags = t.split(",").map(x => x.trim()); return ""; })
+          .replace(/^Requires: (.+)$/m, (_, r) => { requires = r.trim(); return ""; })
+          .trim();
+        const level = tags.map(t => t.match(/^Level (\d+)$/)).find(Boolean);
+        const name = h.slice(4).trim();
+        return { id: name, name, group, text, requires, level: level ? Number(level[1]) : null, tags: tags.filter(t => !/^Level /.test(t)) };
+      });
+    });
+    if (!entries.length) throw new Error(`nothing found in ${path}`);
+    return { intro: intro.replace(/^# .+\n/, "").trim(), entries };
+  }
+
+  const Markdown = ({ text }) => <div className="md small" dangerouslySetInnerHTML={{ __html: marked.parse(text) }} />;
+
   const Suit = ({ suit }) => (
     <span className={/Hearts|Diamonds/.test(suit) ? "suit-red" : "suit-black"} title={suit}>{SUIT_GLYPH[suit]}</span>
   );
@@ -103,5 +131,5 @@ window.FT = (() => {
     <div className="load-error"><strong>Couldn't load the rules</strong><p>Error: {error}</p></div>
   );
 
-  return { REPO, getText, loadAspects, loadSkills, Suit, Prose, Header, Footer, LoadError };
+  return { REPO, getText, loadAspects, loadSkills, loadEntries, Markdown, Suit, Prose, Header, Footer, LoadError };
 })();

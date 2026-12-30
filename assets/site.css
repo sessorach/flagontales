@@ -144,6 +144,12 @@ footer { text-align: center; padding: 26px 16px 18px; font-size: 12px; color: va
 .md table { border-collapse: collapse; font-size: 14px; }
 .md th, .md td { border: 0.5px solid var(--line); padding: 6px 12px; text-align: left; }
 .md th { background: var(--card); color: var(--label); }
+.md.small { font-size: 14px; line-height: 1.6; margin-top: 8px; }
+.md.small > :last-child { margin-bottom: 0; }
+.intro { margin-bottom: 14px; }
+.warn { font-size: 14px; color: var(--red); margin-top: 8px; }
+details { margin-top: 8px; font-size: 14px; color: var(--muted); }
+summary { cursor: pointer; }
 
 .print-only { display: none; }
 @media print {
@@ -155,5 +161,5 @@ footer { text-align: center; padding: 26px 16px 18px; font-size: 12px; color: va
   .box { break-inside: avoid; padding: 6px 9px; }
   .suit-grid { grid-template-columns: repeat(4, 1fr); gap: 6px; }
   .stack { gap: 6px; }
-  .aspect p { font-size: 11px; line-height: 1.4; }
+  .aspect p, .md.small { font-size: 11px; line-height: 1.4; }
 }

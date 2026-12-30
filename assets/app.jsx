@@ -1,21 +1,22 @@
 const { useState, useEffect } = React;
-const { loadAspects, loadSkills, Suit, Prose, Header, Footer, LoadError } = window.FT;
+const { loadAspects, loadSkills, loadEntries, Markdown, Suit, Prose, Header, Footer, LoadError } = window.FT;
 
 // From the Skills and Aspects chapters. Change these if the caps change there.
 const MAX_SKILL = 10;
 const MAX_ASPECT = 3;
 
-const TABS = [["build", "Builder"], ["aspects", "Aspects"], ["skills", "Skills"], ["sheet", "Character sheet"], ["notes", "Notes"]];
+const TABS = [["build", "Builder"], ["aspects", "Aspects"], ["knacks", "Knacks"], ["items", "Items"], ["sheet", "Character sheet"], ["notes", "Notes"]];
 const SUITS = ["Clubs", "Hearts", "Diamonds", "Spades"];
 
 /* ── Characters ─────────────────────────────────────────────────────
    Saved in this browser, one list under one key. An Aspect is
    { uid, id, level, note, used }, where id is its ID in aspects.csv,
    note is what you picked for it, and used is how many times you've
-   Called it this Scene. */
+   Called it this Scene. A Knack is { uid, id, note } and an item is
+   { uid, id, qty, note }, where id is its name in knacks.md or items.md. */
 const KEY = "flagontales-characters";
 const uid = () => Math.random().toString(36).slice(2, 10);
-const blank = () => ({ uid: uid(), name: "", concept: "", skills: {}, professions: [], aspects: [], notes: "" });
+const blank = () => ({ uid: uid(), name: "", concept: "", skills: {}, professions: [], aspects: [], knacks: [], items: [], notes: "" });
 
 function loadSaved() {
   try {
@@ -40,6 +41,8 @@ function decode(s) {
     skills: Object.fromEntries(Object.entries(c.skills || {}).map(([k, v]) => [k, clamp(v, MAX_SKILL)])),
     professions: list(c.professions).map(p => ({ uid: uid(), name: str(p.name), ranks: clamp(p.ranks, MAX_SKILL) })),
     aspects: list(c.aspects).map(a => ({ uid: uid(), id: str(a.id), level: clamp(a.level, MAX_ASPECT) || 1, note: str(a.note), used: 0 })),
+    knacks: list(c.knacks).map(k => ({ uid: uid(), id: str(k.id), note: str(k.note) })),
+    items: list(c.items).map(i => ({ uid: uid(), id: str(i.id), qty: clamp(i.qty, 99), note: str(i.note) })),
   };
 }
 
@@ -70,6 +73,7 @@ function Stepper({ value, min = 0, max, onChange, label }) {
 }
 
 function Chips({ label, options, active, onChange }) {
+  if (options.length < 2) return null;
   return (
     <div className="chip-row">
       <span>{label}</span>
@@ -103,6 +107,26 @@ function AspectCard({ a, right, children, brief }) {
     </div>
   );
 }
+
+/* A Knack or an item. The builder folds the text up, since some of it is long. */
+function EntryCard({ e, right, children, fold }) {
+  return (
+    <div className="box aspect">
+      <div className="row spread">
+        <span className="title">{e.name}</span>
+        <div className="row">{e.level && <span className="badge">Lv {e.level}</span>}{right}</div>
+      </div>
+      {e.tags.length > 0 && <div className="tags">{e.tags.map(t => <span key={t} className="tag">{t}</span>)}</div>}
+      {fold ? <details><summary>What it does</summary><Markdown text={e.text} /></details> : <Markdown text={e.text} />}
+      {e.requires && <p><b>Requires:</b> {e.requires}</p>}
+      {children}
+    </div>
+  );
+}
+
+// Look up a saved Knack or item. It might have been renamed or taken out since.
+const find = (book, x) => book.entries.find(e => e.id === x.id) ||
+  { id: x.id, name: x.id, tags: [], level: null, requires: null, text: "This isn't in the rulebook anymore." };
 
 /* Skills by suit. With onChange you get steppers, and without it just the numbers. */
 function SkillGrid({ skills, char, setSkill, setProfessions }) {
@@ -152,7 +176,80 @@ function SkillGrid({ skills, char, setSkill, setProfessions }) {
 }
 
 /* ── Tabs ─────────────────────────────────────────────────────────── */
-function AspectsTab({ aspects, char, add, remove }) {
+function PanelSection({ title, rows, onDrop }) {
+  return (
+    <>
+      <div className="title" style={{ color: "var(--label)", marginTop: 10 }}>{title}</div>
+      {!rows.length && <div className="hint">None yet.</div>}
+      {rows.map(([id, name, badge]) => (
+        <div key={id} className="row spread" style={{ padding: "3px 0", flexWrap: "nowrap", fontSize: 14, color: "var(--body)" }}>
+          <span>{name}</span>
+          <span className="row" style={{ flexWrap: "nowrap", gap: 4 }}>
+            {badge && <span className="badge">{badge}</span>}
+            <button className="x" aria-label={`Remove ${name}`} onClick={() => onDrop(id)}>✕</button>
+          </span>
+        </div>
+      ))}
+    </>
+  );
+}
+
+/* What's on the character so far, next to each list on wide screens. */
+function BuildPanel({ char, aspects, knacks, items, drop }) {
+  return (
+    <aside className="panel build-panel">
+      <div className="eyebrow">{char.name || "Unnamed hero"}</div>
+      <PanelSection title="Aspects" onDrop={id => drop("aspects", id)}
+        rows={char.aspects.map(x => [x.uid, (aspects.find(a => a.id === x.id) || missing(x)).name, `Lv ${x.level}`])} />
+      <PanelSection title="Knacks" onDrop={id => drop("knacks", id)}
+        rows={char.knacks.map(x => [x.uid, x.id, find(knacks, x).level && `Lv ${find(knacks, x).level}`])} />
+      <PanelSection title="Items" onDrop={id => drop("items", id)}
+        rows={char.items.map(x => [x.uid, x.id, x.qty !== 1 && `×${x.qty}`])} />
+    </aside>
+  );
+}
+
+/* The Knacks and Items pages, which work the same way. */
+function EntriesTab({ kind, noun, add, ...shared }) {
+  const { char } = shared;
+  const { intro, entries } = shared[kind];
+  const [search, setSearch] = useState("");
+  const [level, setLevel] = useState(null);
+  const [group, setGroup] = useState(null);
+  const uniq = f => [...new Set(entries.map(f).filter(Boolean))];
+  const shown = entries.filter(e =>
+    (!level || `Level ${e.level}` === level) && (!group || e.group === group) &&
+    [e.name, e.group, e.text, e.requires, ...e.tags].join(" ").toLowerCase().includes(search.toLowerCase()));
+  return (
+    <div className="page">
+      <div className="intro"><Markdown text={intro} /></div>
+      <input type="text" aria-label={`Search ${noun}s`} placeholder={`Search ${noun}s…`} value={search}
+        onChange={e => setSearch(e.target.value)} style={{ marginBottom: 10 }} />
+      <Chips label="Level" options={uniq(e => e.level && `Level ${e.level}`)} active={level} onChange={setLevel} />
+      <Chips label="Type" options={uniq(e => e.group)} active={group} onChange={setGroup} />
+      <div className="count">{shown.length} {noun}{shown.length === 1 ? "" : "s"}</div>
+      <div className="browse-layout">
+        <div className="stack">
+          {!shown.length && <div className="empty">No {noun}s match those filters.</div>}
+          {shown.map(e => {
+            const n = char[kind].filter(x => x.id === e.id).reduce((t, x) => t + (x.qty ?? 1), 0);
+            const again = kind === "items" || e.tags.includes("Multiple");
+            return (
+              <EntryCard key={e.id} e={e} right={<>
+                {n > 0 && <span className="badge">On your sheet{n > 1 ? ` ×${n}` : ""}</span>}
+                {(!n || again) && <button className="btn small" onClick={() => add(e)}>{n ? "+ Add another" : "+ Add"}</button>}
+              </>} />
+            );
+          })}
+        </div>
+        <BuildPanel {...shared} />
+      </div>
+    </div>
+  );
+}
+
+function AspectsTab({ add, ...shared }) {
+  const { aspects, char } = shared;
   const [search, setSearch] = useState("");
   const [when, setWhen] = useState(null);
   const [role, setRole] = useState(null);
@@ -182,54 +279,16 @@ function AspectsTab({ aspects, char, add, remove }) {
             );
           })}
         </div>
-        <aside className="panel build-panel">
-          <div className="eyebrow">{char.name || "Unnamed hero"}</div>
-          {!char.aspects.length && <div className="hint">No Aspects yet. Add some from the list.</div>}
-          {char.aspects.map(x => (
-            <div key={x.uid} className="row spread" style={{ padding: "4px 0", flexWrap: "nowrap" }}>
-              <span className="title">{aspects.find(a => a.id === x.id)?.name || "Missing Aspect"}</span>
-              <span className="row" style={{ flexWrap: "nowrap" }}>
-                <span className="badge">Lv {x.level}</span>
-                <button className="x" aria-label="Remove Aspect" onClick={() => remove(x.uid)}>✕</button>
-              </span>
-            </div>
-          ))}
-        </aside>
+        <BuildPanel {...shared} />
       </div>
     </div>
   );
 }
 
-function SkillsTab({ skills }) {
-  const [search, setSearch] = useState("");
-  const [suit, setSuit] = useState(null);
-  const shown = skills.filter(s => (!suit || s.suit === suit) &&
-    Object.values(s).join(" ").toLowerCase().includes(search.toLowerCase()));
-  return (
-    <div className="page">
-      <input type="text" aria-label="Search Skills" placeholder="Search Skills…" value={search}
-        onChange={e => setSearch(e.target.value)} style={{ marginBottom: 10 }} />
-      <Chips label="Suit" options={SUITS} active={suit} onChange={setSuit} />
-      <div className="count">{shown.length} Skill{shown.length === 1 ? "" : "s"}</div>
-      {!shown.length && <div className="empty">No Skills match those filters.</div>}
-      <div className="suit-grid">
-        {shown.map(s => (
-          <div key={s.name} className="box aspect">
-            <div className="row spread">
-              <span className="title">{s.name}</span><span className="tag"><Suit suit={s.suit} /> {s.group}</span>
-            </div>
-            <Prose text={s.text} />
-            {s.uses && <p className="fluff"><b>Example uses:</b> {s.uses}</p>}
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function BuildTab({ aspects, skills, char, update, patchAspect, removeAspect, goTo }) {
+function BuildTab({ aspects, knacks, items, skills, char, update, patch, drop, goTo }) {
   const ranks = [...Object.values(char.skills), ...char.professions.map(p => p.ranks)].reduce((a, b) => a + b, 0);
   const levels = char.aspects.reduce((n, a) => n + a.level, 0);
+  const knackLevels = char.knacks.reduce((n, k) => n + (find(knacks, k).level || 0), 0);
   return (
     <div className="page">
       <div className="suit-grid" style={{ marginBottom: 20 }}>
@@ -243,6 +302,7 @@ function BuildTab({ aspects, skills, char, update, patchAspect, removeAspect, go
       <div className="panel row" style={{ gap: 22 }}>
         <div><div className="eyebrow" style={{ margin: 0 }}>Skill ranks</div><div style={{ fontSize: 22 }}>{ranks}</div></div>
         <div><div className="eyebrow" style={{ margin: 0 }}>Aspect Levels</div><div style={{ fontSize: 22 }}>{levels}</div></div>
+        <div><div className="eyebrow" style={{ margin: 0 }}>Knack Levels</div><div style={{ fontSize: 22 }}>{knackLevels}</div></div>
         <div className="hint" style={{ flex: "1 1 220px" }}>
           Experience costs aren't settled yet, so there's no budget here. Ask your GM how much you can take.
         </div>
@@ -262,12 +322,49 @@ function BuildTab({ aspects, skills, char, update, patchAspect, removeAspect, go
           return (
             <AspectCard key={x.uid} a={a} brief right={<>
               <span className="hint">Level</span>
-              <Stepper label={`${a.name} Level`} value={x.level} min={1} max={MAX_ASPECT} onChange={level => patchAspect(x.uid, { level, used: 0 })} />
-              <button className="x" aria-label={`Remove ${a.name}`} onClick={() => removeAspect(x.uid)}>✕</button>
+              <Stepper label={`${a.name} Level`} value={x.level} min={1} max={MAX_ASPECT} onChange={level => patch("aspects", x.uid, { level, used: 0 })} />
+              <button className="x" aria-label={`Remove ${a.name}`} onClick={() => drop("aspects", x.uid)}>✕</button>
             </>}>
               <input type="text" aria-label={`${a.name} details`} placeholder="What you picked for it, and what counts…" value={x.note}
-                onChange={e => patchAspect(x.uid, { note: e.target.value })} />
+                onChange={e => patch("aspects", x.uid, { note: e.target.value })} />
             </AspectCard>
+          );
+        })}
+      </div>
+      <div className="row spread">
+        <h2 className="section-title">Knacks</h2>
+        <button className="btn" onClick={() => goTo("knacks")}>+ Add Knacks</button>
+      </div>
+      {!char.knacks.length && <div className="empty">No Knacks yet. Head to the Knacks tab to pick some.</div>}
+      <div className="stack">
+        {char.knacks.map(x => {
+          const e = find(knacks, x);
+          return (
+            <EntryCard key={x.uid} e={e} fold right={
+              <button className="x" aria-label={`Remove ${e.name}`} onClick={() => drop("knacks", x.uid)}>✕</button>}>
+              {e.requires && !char.knacks.some(k => k.id === e.requires) && <div className="warn">You don't have {e.requires} yet.</div>}
+              <input type="text" aria-label={`${e.name} details`} placeholder="Anything you picked for it…" value={x.note}
+                onChange={ev => patch("knacks", x.uid, { note: ev.target.value })} />
+            </EntryCard>
+          );
+        })}
+      </div>
+      <div className="row spread">
+        <h2 className="section-title">Items</h2>
+        <button className="btn" onClick={() => goTo("items")}>+ Add Items</button>
+      </div>
+      {!char.items.length && <div className="empty">No items yet. Head to the Items tab to pick some.</div>}
+      <div className="stack">
+        {char.items.map(x => {
+          const e = find(items, x);
+          return (
+            <EntryCard key={x.uid} e={e} fold right={<>
+              <Stepper label={`${e.name} quantity`} value={x.qty} max={99} onChange={qty => patch("items", x.uid, { qty })} />
+              <button className="x" aria-label={`Remove ${e.name}`} onClick={() => drop("items", x.uid)}>✕</button>
+            </>}>
+              <input type="text" aria-label={`${e.name} details`} placeholder="What it is, or what it's good for…" value={x.note}
+                onChange={ev => patch("items", x.uid, { note: ev.target.value })} />
+            </EntryCard>
           );
         })}
       </div>
@@ -278,7 +375,7 @@ function BuildTab({ aspects, skills, char, update, patchAspect, removeAspect, go
 // For a saved Aspect that's since been taken out of the rulebook.
 const missing = x => ({ id: x.id, name: "Missing Aspect", call: "it comes back to the rulebook, because it isn't there now", payoff: "", type: "" });
 
-function SheetTab({ aspects, skills, char, patchAspect, newScene, copyLink, copied }) {
+function SheetTab({ aspects, knacks, items, skills, char, patch, newScene, copyLink, copied }) {
   return (
     <div className="page">
       <div className="row spread" style={{ borderBottom: "0.5px solid var(--line)", paddingBottom: 14, marginBottom: 20 }}>
@@ -308,12 +405,33 @@ function SheetTab({ aspects, skills, char, patchAspect, newScene, copyLink, copi
                   {Array.from({ length: uses }, (_, i) => (
                     <button key={i} className={`pip${i < x.used ? " used" : ""}`}
                       aria-label={`${a.name} use ${i + 1}, ${i < x.used ? "used" : "ready"}`}
-                      onClick={() => patchAspect(x.uid, { used: i < x.used ? i : i + 1 })} />
+                      onClick={() => patch("aspects", x.uid, { used: i < x.used ? i : i + 1 })} />
                   ))}
                   <span className="no-print">{uses - Math.min(x.used, uses)} of {uses} left this Scene</span>
                 </div>
               )}
             </AspectCard>
+          );
+        })}
+      </div>
+      {char.knacks.length > 0 && <h2 className="section-title">Knacks</h2>}
+      <div className="stack">
+        {char.knacks.map(x => (
+          <EntryCard key={x.uid} e={find(knacks, x)}>{x.note && <p className="fluff"><em>{x.note}</em></p>}</EntryCard>
+        ))}
+      </div>
+      {char.items.length > 0 && <h2 className="section-title">Items</h2>}
+      <div className="stack">
+        {char.items.map(x => {
+          const e = find(items, x);
+          return (
+            <EntryCard key={x.uid} e={e} right={<>
+              <span className="badge">×{x.qty}</span>
+              {e.tags.includes("Consumable") && (
+                <button className="btn small no-print" disabled={!x.qty} aria-label={`Use ${e.name}`}
+                  onClick={() => patch("items", x.uid, { qty: x.qty - 1 })}>Use</button>
+              )}
+            </>}>{x.note && <p className="fluff"><em>{x.note}</em></p>}</EntryCard>
           );
         })}
       </div>
@@ -379,8 +497,8 @@ function App() {
   const [tab, setTab] = useState(tabFromUrl);
 
   useEffect(() => {
-    Promise.all([loadAspects(), loadSkills()])
-      .then(([aspects, skills]) => setData({ aspects, skills }))
+    Promise.all([loadAspects(), loadSkills(), loadEntries("rulebook/knacks.md"), loadEntries("rulebook/items.md")])
+      .then(([aspects, skills, knacks, items]) => setData({ aspects, skills, knacks, items }))
       .catch(e => setError(e.message));
     const back = () => setTab(tabFromUrl());
     addEventListener("popstate", back);
@@ -394,16 +512,23 @@ function App() {
   const char = state.list.find(c => c.uid === state.active) || state.list[0];
   const edit = fn => setState(s => ({ ...s, list: s.list.map(c => (c.uid === char.uid ? { ...c, ...fn(c) } : c)) }));
   const update = change => edit(() => change);
-  const patchAspect = (id, change) => edit(c => ({ aspects: c.aspects.map(a => (a.uid === id ? { ...a, ...change } : a)) }));
-  const removeAspect = id => edit(c => ({ aspects: c.aspects.filter(a => a.uid !== id) }));
-  const addAspect = id => edit(c => ({ aspects: [...c.aspects, { uid: uid(), id, level: 1, note: "", used: 0 }] }));
+  // kind is "aspects", "knacks" or "items".
+  const patch = (kind, id, change) => edit(c => ({ [kind]: c[kind].map(x => (x.uid === id ? { ...x, ...change } : x)) }));
+  const drop = (kind, id) => edit(c => ({ [kind]: c[kind].filter(x => x.uid !== id) }));
+  const add = (kind, x) => edit(c => ({ [kind]: [...c[kind], { uid: uid(), note: "", ...x }] }));
+  // Potions stack up. Tools don't, since each one's a different tool.
+  const addItem = e => {
+    const have = e.tags.includes("Consumable") && char.items.find(x => x.id === e.id);
+    if (have) patch("items", have.uid, { qty: Math.min(99, have.qty + 1) });
+    else add("items", { id: e.id, qty: 1 });
+  };
   const goTo = t => { history.pushState(null, "", `?tab=${t}`); setTab(t); scrollTo(0, 0); };
   const copyLink = async () => {
     const url = `${location.origin}${location.pathname}#c=${encode(char)}`;
     try { await navigator.clipboard.writeText(url); setCopied(true); setTimeout(() => setCopied(false), 1500); }
     catch { prompt("Copy this link:", url); }
   };
-  const shared = { ...data, char, patchAspect, removeAspect };
+  const shared = { ...data, char, patch, drop };
 
   return (
     <div>
@@ -414,8 +539,9 @@ function App() {
       </Header>
       {managing && <CharacterManager state={state} setState={setState} onClose={() => setManaging(false)} />}
       {tab === "build" && <BuildTab {...shared} update={update} goTo={goTo} />}
-      {tab === "aspects" && <AspectsTab {...shared} add={addAspect} remove={removeAspect} />}
-      {tab === "skills" && <SkillsTab {...data} />}
+      {tab === "aspects" && <AspectsTab {...shared} add={id => add("aspects", { id, level: 1, used: 0 })} />}
+      {tab === "knacks" && <EntriesTab key="knacks" {...shared} kind="knacks" noun="Knack" add={e => add("knacks", { id: e.id })} />}
+      {tab === "items" && <EntriesTab key="items" {...shared} kind="items" noun="Item" add={addItem} />}
       {tab === "sheet" && <SheetTab {...shared} copyLink={copyLink} copied={copied}
         newScene={() => edit(c => ({ aspects: c.aspects.map(a => ({ ...a, used: 0 })) }))} />}
       {tab === "notes" && (

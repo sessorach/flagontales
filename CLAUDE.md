@@ -10,6 +10,7 @@ This file is for Claude: where things are, what to update, and habits to keep. W
 |---|---|---|---|
 | `rulebook/*.md` | The current rules | Players | As short as it can be |
 | `rulebook/aspects.csv` | Every Aspect with its numbers, for sorting and comparing | Both | One row each |
+| `rulebook/knacks.md`, `rulebook/items.md` | The 2022 lists with the new names swapped in, until we go through them. The site's Knacks and Items pages come from these | Players | Full text |
 | `rulebook/aspect-ideas.md` | New Aspects nobody has picked yet | Designer | Full drafts |
 | `design/design-notes.md` | Principles, every decision and why, what's open, what was dropped | Both | A line or two each |
 | `design/balance.md` | What the numbers say | Designer | Short bullets |
@@ -33,7 +34,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - **Something gets dropped:** add it to "Tried and dropped" in the design notes, with the reason. Check that list before suggesting something new. Dropped doesn't mean never.
 - **A simulation gets run:** the short answer in `balance.md`, the table and assumptions in `balance-details.md`, and the code in `scripts/`. Don't leave a simulation in a temp folder.
 - **A chapter gets added:** link it in `rulebook/README.md`, which is where the site gets its chapter list.
-- **A cap changes, or the layout of `03-skills.md` or `aspects.csv` does:** check the site too. The caps are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
+- **A cap changes, or the layout of `03-skills.md`, `aspects.csv`, `knacks.md` or `items.md` does:** check the site too. The caps are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
 - **The designer approves or reads some text:** take it off the review queue.
 - **The designer uploads old material:** save a copy in `archive/` and don't just read it. Ask first if it's a big pile.
 - **A long session is about to be compacted or end:** get everything that's been settled into the design notes first.
@@ -45,7 +46,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - **Mark who said it.** Only the designer settles anything. Suggestions are marked **Claude** in the notes until then, and rules that aren't settled are marked "trying out".
 - **Don't put draft notes or review markers in the rulebook,** other than "trying out" and the suggested changes in the Aspects chapter. That's what the review queue is for.
 - **Refactoring a simulation:** run it before and after with the same seed. The numbers should be identical.
-- **Old names to translate on sight** when reading `archive/`: Spirit and Anima are Agency, Story Master and Talespinner are the GM, Scheming is Cunning, Etiquette is Charm, Misdirection is Trickery, Academics is Lore, Arcana and Magic Use are Magic, Practical Lore is Survival.
+- **Old names to translate on sight** when reading `archive/`: Spirit, Anima and (in 2022) Cards are Agency, Techniques are Knacks, Story Master, Talespinner and Narrator are the GM, Scheming is Cunning, Etiquette is Charm, Misdirection is Trickery, Academics is Lore, Arcana and Magic Use are Magic, Charisma is Presence, Good and Bad Circumstances are Good and Bad Luck, Practical Lore is Survival.
 
 ## Writing rules text
 
