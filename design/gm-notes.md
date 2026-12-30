@@ -22,6 +22,11 @@ Loose notes toward a GM guide. The rulebook is for players, so "how should a GM 
 - **3 at once is a Wound.** Save it for a failed Spotlight or something that's a BIG DEAL.
 - **Don't spring Death or Glory! on anybody.** It's the player's call. If somebody takes it, talk about how they'd want to go out before it comes up.
 
+## Quests
+
+- **Deal Quests out in secret.** Flip the cards where nobody can see. If somebody gets a secret one, slide the card over, write it on an index card, or message them if you're playing online.
+- **A big step is about a session's worth.** Tell people what the next one is, so they can see it coming.
+
 ## Skills
 
 - **Ask how they're doing it.** There's no fighting Skill, so holding a doorway might be Grit and a duel on a rooftop might be Agility. If Strength is the answer to every fight, ask more often.

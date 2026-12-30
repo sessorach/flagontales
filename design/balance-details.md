@@ -138,6 +138,19 @@ That's only what it does to flips. It leaves out dying in Death or Glory!, and t
 
 **Skills and Aspects.** A main Skill gets about 3 flips per Scene and a side Skill gets 1. Those are guesses. An Aspect Level is 0.8 Agency per Scene, times 3.
 
+## Growing
+
+The [growth table](balance.md#growing) spends Experience like this:
+
+| Total | Main Skill | Two others | Aspects | Left for Knacks, at 6 each |
+|---|---|---|---|---|
+| 50 | 15 | 12 | 15 | 8 |
+| 100 | 28 | 20 | 25 | 27 |
+| 150 | 36 | 30 | 30 | 54 |
+| 250 | 55 | 56 | 40 | 99 |
+
+The Difficulty goes up by about as much as the main Skill does, so the main Skill keeps succeeding about as often. The Agency part is from the table under [Spending against recovery](#spending-against-recovery): 4 Levels that come up in three quarters of the Rounds already gets it down to 2% of Scenes.
+
 ## Aspects
 
 The [Aspects table](../rulebook/aspects.csv) has a guess for how often each one triggers in a 5-Round Scene, what it costs, and how much Agency you get out of it at each Level. The wording is copied from chapter 5. Change a guess, run `python3 scripts/aspect_balance.py`, and the rest updates.

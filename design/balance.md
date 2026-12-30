@@ -47,6 +47,22 @@ What you get per Scene for your Experience:
 - **A Knack should be worth about 0.7 per Scene for each Level.** Level 3 is about one Good Luck per Scene.
 - **Some Knacks don't have a number.** Eyeball the ones that are about the story.
 
+## Growing
+
+About 7 Experience per session. The totals count the 15 that your free Aspects would've cost, so everyone starts at 50.
+
+| Total Experience | 50 | 100 | 150 | 250 |
+|---|---|---|---|---|
+| **About when** | The start | 7 sessions | 14 sessions | 29 sessions |
+| **Main Skill** | 5 | 7 | 8 | 10 |
+| **Two other Skills** | 3 | 4 | 5 | 7 |
+| **Aspect Levels** | 3 | 5 | 6 | 8 |
+| **Knacks,** at about Level 3 | 1 or 2 | 4 | 9 | 16 |
+| **Difficulty that's still a challenge** | 12 | 14 | 15 | 17 or 18 |
+
+- **You won't run out of things to buy,** but the exciting part is mostly over by 150 to 200. After that it's a lot of Knacks.
+- **Agency stops being scarce first.** At about 5 Aspect Levels each, the party almost never runs dry.
+
 ## Wounds
 
 - **A party of 4 picks up about 0.8 Wounds per Scene,** or 3 over a Chapter of 4 Scenes. A character gets through a Scene without one about 80% of the time.

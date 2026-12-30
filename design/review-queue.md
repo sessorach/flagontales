@@ -47,3 +47,9 @@ Text copied straight from the archive isn't listed, and neither is anything that
 ## [Making a Character](../rulebook/07-making-a-character.md)
 
 - **The line about free Aspects,** and the table of total costs. New.
+
+## [Quests](../rulebook/08-quests.md)
+
+- **How the GM deals them out, and the line about helping people who are stuck.** New.
+- **Replacing a Quest** by starting your next Scene with 2 less Agency. New.
+- **The Party Quest** paying as you go. Approved, but the wording is new.

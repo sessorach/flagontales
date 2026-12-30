@@ -65,7 +65,7 @@ What everything else gets checked against.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
-8. **Quests.**
+8. **Quests.** The general rules are drafted. Next is going through the 25 we have, then writing secret ones.
 9. **Knacks and items.** On the site as the 2022 text, and on hold until the two above are done.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
@@ -276,7 +276,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 - **35 Experience to start,** on top of the free Aspects. It's the old 50, minus the 15 those would've cost.
 - **The old costs stay:** a Skill rank costs its number (1, then 2, then 3), an Aspect is 5 per Level, and a Knack is 2 per Level.
-- **About 5 Experience per Chapter.** That's an Aspect Level or a Level 2 Knack every session.
+- **About 7 Experience per session.** That's an Aspect Level, plus a little to save. See [Quests](#quests).
 - **1 Agency is worth 3 value,** where 1 value is +1 to one flip. That's more than Good Luck, because it's a card you can swap in after the flip, it pays for the Spotlight, and it keeps the party from getting stuck. Turning it into Good Luck is kind of a consolation prize.
 - **Aspects are a great buy on purpose.** They should be one of the most important things you buy, and shape how you play your character.
 - **A Knack should be worth about 0.7 value per Scene for each Level.** The rest of the values are in the [balance notes](balance.md#what-things-are-worth).
@@ -284,7 +284,7 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Open**
 
-- What Quests pay. The 2020 balance notes say 5 for each Quest and 10 for a main one that takes 3 sessions, which goes from 50 to 250 over 24 sessions.
+- **Agency at higher levels.** With about 5 Aspect Levels each, the party almost never runs dry, and Agency being scarce is what gets people to share. It won't matter for the first several sessions.
 
 ## Quests
 
@@ -298,16 +298,24 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 - **The Party Quest is whatever's driving the party right now,** and it gets everyone a steady trickle of Experience.
 - **A campaign is about 25 sessions.** That's one a week for around 6 months.
 
+**Trying out** (2026-12-30)
+
+- **A Personal Quest pays 5,** about once a session, like in 2020.
+- **The Party Quest pays 2 for each big step,** also about once a session. In 2020 it was 10 every 3 sessions. Paying as you go keeps people from feeling stuck, even if they are a little bit.
+- **You'd be at about 225 total after 25 sessions,** counting what you start with, or closer to 200 if some Quests run long. The 2020 notes aim for 250.
+- **Face cards are secret Quests.** That's 12 cards out of 54, which is enough that it's hard to guess. If you give yours away, you lose your Progress and get a new one.
+- **The GM deals the Quests out in secret,** so only the person who gets a secret one knows about it.
+
 **Open**
 
-- What they pay, and what 250 Experience looks like on a character.
-- Secret Quests. Maybe a quarter of them are face down, and there's some kind of penalty for revealing yours. There have to be enough of them that it's hard to guess which one it is.
+- Replacing a Quest you don't like cost 2 Spirit in 2021. Agency goes back to 3 every Scene now, so that'd be free between Scenes. **Claude:** you start your next Scene with 2 less instead.
+- Which card gets you which Quest. There might not be enough for all 54.
 
 **What's in the old drafts**
 
 - The small Progress numbers on the 2021 site were for playing by post, so don't use those. The 2020 ones are for the table.
 
-- Personal Quests come from flipping a card, and the chart that says which card gets you which Quest was never finished. The 2020 draft does group them by suit. The 2022 rulebook doesn't have Quests.
+- The chart that says which card gets you which Quest was never finished. The 2020 draft does group them by suit. The 2022 rulebook doesn't have Quests.
 - One Quest can't happen with a single Spotlight: Looks Like It's Time to Pull My Weight, which is the Quest version of Cynicism.
 - Wait 'Til the Others Get a Load of This! still works, but it gets harder. If only one friend Supports the Spotlight, everyone else has to sit the Round out.
 

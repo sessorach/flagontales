@@ -26,7 +26,7 @@ That's exactly 35 Experience.
 
 ## Spending Experience
 
-Experience is a resource gained by the party, used to improve their various talents. Experience can be spent at any time.
+Experience is a resource gained by the party from [Quests](08-quests.md), used to improve their various talents. Experience can be spent at any time.
 
 | | Cost |
 |---|---|
