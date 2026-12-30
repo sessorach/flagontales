@@ -1,6 +1,6 @@
 # Knacks
 
-*We're going through these one at a time. The rest are still the 2022 text with the new names swapped in, so some of it won't fit the new rules.*
+*We're still going through these. The rest are still the 2022 text with the new names swapped in, so some of it won't fit the new rules.*
 
 Special abilities you learn, do cool things.
 
@@ -44,11 +44,14 @@ Thanks to your intuition and training in secretive arts, others rarely manage to
 
 You can safely eat or drink anything without suffering ill effects. Assuming you can actually swallow it, your body will draw (some kind of) sustenance from anything. You still may gain any of the desired effects from booze or other drugs, but their toxic effects are totally nullified.
 
-### Monkey Aspect
+### Monkey Business
 
 *Level 1*
 
-You might have spent years learning to rock climb, a natural ability to balance and hold things, or you're just really good. Regardless, you have a knack for using all four of your limbs while engaging in acrobatics and climbing. You only need two points of contact to climb, which can be either with your hands or feet. You also have no trouble holding or using objects while climbing or performing similar feats.
+Maybe you spent years learning to rock climb, or maybe you're just really good. Regardless, you have a knack for using all four of your limbs while climbing and doing acrobatics. You only need two points of contact to climb, and they can be hands or feet. You also have no trouble holding or using things while you do it.
+
+- *Counts:* you hang off the chandelier by your knees and pick the lock on the birdcage with both hands.
+- *Doesn't count:* climbing a wall that's smooth as glass. You still need something to hold on to.
 
 ### Lore Master
 

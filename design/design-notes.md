@@ -66,7 +66,7 @@ What everything else gets checked against.
 6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Building a character and Experience.** Drafted.
 8. **Quests.** The general rules and all 25 old Quests are drafted. So are 12 secret ones and the chart for which card gets you which. It all needs playtesting.
-9. **Knacks and items.** On the site as the 2022 text. We're going through the Knacks one at a time.
+9. **Knacks and items.** On the site as the 2022 text. We're going through the Knacks now.
 
 This starts over from the 2020 draft and its agency points, and adds one mechanic at a time from the later versions. The names get sorted out along the way.
 
@@ -333,14 +333,14 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 ## Knacks and items
 
-We're going through all 47 Knacks one at a time, in order. Items aren't started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. That's what to edit.
+We went through the first 5 Knacks one at a time. The other 42 are in batches: the ones to keep, then the ones that need a wording tweak, then the ones that need more work. Items aren't started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. That's what to edit.
 
 - **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
 - A lot of them use Free Actions, which we haven't rebuilt yet.
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 - **Niche, narrative Knacks are cheap.** Most people won't take one unless it fits their character, and it won't come up a ton. When it does, they get to be the one with the silver bullet. (2026-12-30)
 
-**Decided so far** (4 of 47)
+**Decided so far** (5 of 47)
 
 | Knack | Level | What changed |
 |---|---|---|
@@ -348,6 +348,7 @@ We're going through all 47 Knacks one at a time, in order. Items aren't started.
 | **Blindsight** | 1 | Shorter, and it ignores Bad Luck instead of "any problems", to match the other Knacks. |
 | **Covert Operative** | 2 | Was Level 1. Ignoring Bad Luck doesn't make you better at sneaking, it makes you reliable when things are stacked against you. So it's an investment for a proper rogue, and won't save a barbarian who wants to be a little sneakier. |
 | **Eat Anything** | 1 | Nothing. |
+| **Monkey Business** | 1 | Shorter, and it was called Monkey Aspect. "Aspect" already means something, and this name's funnier. |
 
 **From the old drafts**
 
