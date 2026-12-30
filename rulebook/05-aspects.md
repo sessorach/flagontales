@@ -104,9 +104,9 @@ It's serious if somebody there would really rather you didn't, or at least gets 
 
 ### Inquisitive
 
-Call this when your actions successfully take the party's efforts in a new direction or uncover new information. Gain 1 Agency, up to X times per Scene.
+Call this when your actions successfully take the party's efforts in a new direction or uncover new information. Gain X Agency, once per Scene.
 
-If the GM just told the party something they didn't know, or the party is now going somewhere they weren't, it counts.
+If the GM just told the party something they didn't know, or the party is now going somewhere they weren't, it counts. That includes in a fight, if you spot a weak point or a way out.
 
 - *Counts:* you go through the merchant's desk and find letters from the person who hired you.
 - *Doesn't count:* you go through the desk and find out that merchants own quills.
@@ -189,6 +189,7 @@ If you end a Scene without gaining a Wound, gain 1 extra Agency at the start of 
 - **Bravado** used to need you to Excel, and to defeat someone. Now a success is enough, and so is proving someone wrong.
 - **Gambler** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Distaste** pays X Agency once per Scene, and used to pay 1 at a time.
+- **Inquisitive** pays X Agency once per Scene, and used to pay 1 at a time.
 - **Vice** only paid when you Caught Your Breath, and that's now the backup plan for running dry.
 - **Cynicism** paid for Spotlighting in the same Round as someone else, and only one character can Spotlight now. It's for grumbling and helping anyway.
 - **Heroism** used to wait for a Spotlight action to fail in the Round before. Now somebody just has to need saving.
