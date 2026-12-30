@@ -27,7 +27,7 @@ You can communicate with animals through a mix of gestures and speech. They unde
 You can sense things without having to see them. Maybe you have very good hearing, or can feel vibrations in the air; regardless, you could win a game of darts while blindfolded. You ignore Bad Luck from not being able to see, whether it's dark, smoky, or there's a bag over your head. You can't sense things through walls or other solid barriers, though.
 
 - *Counts:* Jackal's flashbang goes off early, and you're the only one still fighting.
-- *Doesn't count:* reading a letter in the dark. You know there's a letter.
+- *Doesn't count:* reading a letter in the dark, although you'll know there's a letter.
 
 ### Covert Operative
 
@@ -51,7 +51,7 @@ You can safely eat or drink anything without suffering ill effects. Assuming you
 Maybe you spent years learning to rock climb, or maybe you're just really good. Regardless, you have a knack for using all four of your limbs while climbing and doing acrobatics. You only need two points of contact to climb, and they can be hands or feet. You also have no trouble holding or using things while you do it.
 
 - *Counts:* you hang off the chandelier by your knees and pick the lock on the birdcage with both hands.
-- *Doesn't count:* climbing a wall that's smooth as glass. You still need something to hold on to.
+- *Doesn't count:* climbing a wall that's smooth as glass, since you still need something to hold on to.
 
 ### Lore Master
 
@@ -111,7 +111,7 @@ Once each Scene, as a Free Action, you may lose 1 Willpower to gain 1 Agency.
 
 *Level 1*
 
-Once each Scene, when you would lose Willpower, you may ignore 1 of that loss. This doesn't work on Willpower you choose to spend.
+Once each Scene, when you would lose Willpower, you may ignore 1 of that loss, unless it's Willpower you're choosing to spend.
 
 ### Lethal Repertoire
 
@@ -129,7 +129,7 @@ You have an extensive knowledge of magic; not of how to use it, exactly, but how
 
 *Level 2*
 
-When you would lose Stamina, you may lose that much Willpower instead, or the other way around. This doesn't work on anything you choose to spend.
+When you would lose Stamina, you may lose that much Willpower instead, or the other way around, unless you're choosing to spend it.
 
 ### Prototype Creation
 
@@ -143,7 +143,7 @@ Based on its construction, note which Skill you use to operate it. This will pro
 
 *Level 1*
 
-Once each Scene, when you would lose Stamina, you may ignore 1 of that loss. This doesn't work on Stamina you choose to spend.
+Once each Scene, when you would lose Stamina, you may ignore 1 of that loss, unless it's Stamina you're choosing to spend.
 
 ### Trick Shot
 

@@ -58,6 +58,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - It's a lighter game than FlagonQuest, so FlagonQuest's stricter rules voice doesn't apply. Jokes, asides and a bit of hedging are fine.
 - As short as it can be while still getting the point across.
 - General rules stay general. If one Aspect works differently, say so on that Aspect.
+- Don't end a rule on a clipped sentence. Tie it into the one before, or if it's a joke, give it its own line after a break.
 - Wording for Agency, cards and Aspects is under "How to word things" in the design notes.
 - Say "twice", then "three times". Not "thrice".
 - Examples use the same characters: Browndog (she), Beornhard (he), Jackal (she), and Ashley (don't use a pronoun).

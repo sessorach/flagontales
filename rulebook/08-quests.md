@@ -19,7 +19,7 @@ Quests, by themselves, are fairly straightforward and only include a bit of info
 
 At the start of a campaign, everyone will gain a **Personal Quest**. The GM shuffles a deck and flips a card for each of you where nobody else can see it, then hands out the Quests that match on [the chart](#the-quest-chart-trying-out). On occasion the GM might assign specific Quests to characters instead.
 
-Your Quest might be something your character wouldn't normally do. That's the idea. If you really don't like your Quest, you may gain a Willpower [Wound](06-stamina-willpower-and-wounds.md#wounds) to have the GM flip another one to replace it. The Wound lasts until the end of the next Chapter you play, and you have to keep the new Quest.
+Your Quest might be something your character wouldn't normally do, and that's the idea. If you really don't like your Quest, you may gain a Willpower [Wound](06-stamina-willpower-and-wounds.md#wounds) to have the GM flip another one to replace it. The Wound lasts until the end of the next Chapter you play, and you have to keep the new Quest.
 
 Once everyone in the party has completed their Personal Quests, the party can **Hand In** their Quests. Everyone gains 5 Experience and a new Personal Quest. Sometimes the party has to wait to Hand In Quests, though, with the GM delaying it until a break in the action happens; in between certain Scenes, at the end of a Chapter, or some other time where the party would have the time to trade in Quests.
 
@@ -39,7 +39,7 @@ You can tell the party whether your secret Quest is done, but not what it is. If
 
 The party will almost always have a **Party Quest**. This is a single Quest that the entire party shares, and represents the current overall goal the party has. This will have objectives as determined by the GM for the story, and will be replaced with a new one as the GM sees fit.
 
-Each time the party finishes a big step of their Party Quest, everyone gains 2 Experience. You don't have to wait to Hand it In.
+Each time the party finishes a big step of their Party Quest, everyone gains 2 Experience right away, without waiting to Hand it In.
 
 ## The Quest Chart *(trying out)*
 
@@ -288,7 +288,7 @@ Gain Progress on this when something goes wrong because of you, and somebody out
 
 *Jack of Diamonds, trying out*
 
-Gain Progress on this when you pocket something that isn't yours, and nobody else in the party notices. Tell the GM, but not the party.
+Gain Progress on this when you pocket something that isn't yours without the rest of the party noticing, and quietly let the GM know.
 
 *Total Progress required: 3*
 
@@ -310,7 +310,7 @@ When you get this Quest, pick somebody else in the party. Gain Progress on this 
 
 *Queen of Hearts, trying out*
 
-Gain Progress on this when you get two other characters to work together, make up, or admit they like each other. At least one has to be in the party.
+Gain Progress on this when you get two other characters to work together, make up, or admit they like each other, as long as at least one of them is in the party.
 
 *Total Progress required: 2*
 
@@ -332,12 +332,12 @@ Gain Progress on this when you get somebody else in the party to tell you someth
 
 *King of Clubs, trying out*
 
-When you get this Quest, pick somebody else in the party. Gain Progress on this when you beat them at something. They don't have to know it was a contest.
+When you get this Quest, pick somebody else in the party. Gain Progress on this when you beat them at something, whether or not they know it was a contest.
 
 *Total Progress required: 3*
 
 - *Counts:* you finish your soup before Ashley does, and nod to yourself.
-- *Doesn't count:* you trip Ashley on the stairs so you get to the top first. You have to actually win.
+- *Doesn't count:* you trip Ashley on the stairs so you get to the top first, since you have to actually win.
 
 ### I'm Fine, It's Fine
 
@@ -387,12 +387,12 @@ Gain Progress on this when you confidently explain something you just made up, a
 
 *Jack of Spades, trying out*
 
-When you get this Quest, pick somebody outside the party who seems perfectly normal. Gain Progress on this when you find "evidence" that they're up to something. You don't have to be right.
+When you get this Quest, pick somebody outside the party who seems perfectly normal. Gain Progress on this when you find "evidence" that they're up to something, whether or not you're right.
 
 *Total Progress required: 3*
 
-- *Counts:* the baker is up before dawn every single day. Who does that?
-- *Doesn't count:* you found the baker standing over a body. That's just evidence.
+- *Counts:* the baker is up before dawn every single day, and who does that?
+- *Doesn't count:* you found the baker standing over a body, because that's just evidence.
 
 ## Where these rules came from
 

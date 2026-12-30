@@ -249,6 +249,12 @@ The names and the sorting are **Claude's** first pass. The Role column in the ta
   3. What you choose, if anything.
   4. Any details, then one that counts and one that doesn't.
 
+**Endings and jokes** (2026-12-30)
+
+- **Don't end a rule on a short, clipped sentence.** If it's part of the rule, tie it into the sentence before it. Not "you have Good Luck. You have to yell the name", but "once per Scene, when you use it, you have Good Luck, but you have to yell the name in the process".
+- **If it's a joke and not part of the rule, it gets its own line,** after a full line break. That works like waiting a beat, and it's what makes it funny.
+- **Dry little quips fit this rulebook,** so keep them.
+
 ## Stamina, Willpower, Wounds, and Death or Glory!
 
 They're there for physical and mental exhaustion, and for some abilities to spend. 7 of each and a Wound for every 3 you're missing is the same in every version.

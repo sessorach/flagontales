@@ -12,7 +12,7 @@ At the end of each Chapter, you may exchange one (1) Level in an Aspect for one 
 
 For Aspects where you choose something for them - a habit or catchphrase, for example - you may choose multiple versions of the same Aspect. These are then treated as separate Aspects, each with its own Level. The GM should work with you to make sure that whatever you choose is going to be relevant enough to the game.
 
-If an Aspect gives you Bad Luck or some other penalty, nothing else can let you ignore, reduce, or remove it. It's part of the story. Good Luck still cancels out Bad Luck like normal.
+If an Aspect gives you Bad Luck or some other penalty, nothing else can let you ignore, reduce, or remove it, since it's part of the story. Good Luck still cancels out Bad Luck like normal.
 
 ## Calling an Aspect
 
@@ -24,7 +24,7 @@ The GM can say no if it really doesn't fit. If it's close, you get the Agency. T
 
 Feel free to take some creative liberties with incorporating them, but in general you should mix up your ideas; certainly, at least, not using the same explanation more than once a Scene. Do not, for example, put 3 Levels in "Afraid of Spiders" and spend every Round doing things because you think spiders might be there.
 
-When you choose an Aspect, come up with one thing that counts and one thing that doesn't, and check them with the GM. The examples below are there to get you started. They're not the only things that count.
+When you choose an Aspect, come up with one thing that counts and one thing that doesn't, and check them with the GM. The examples below are there to get you started, and they're not the only things that count.
 
 ## Any Round
 
@@ -43,7 +43,7 @@ When you choose this Aspect, pick your catchphrase and roughly what it relates t
 
 Call this when you succeed on an action intended, at least in part, to impress others, look flashy, or otherwise show off. Gain 1 Agency.
 
-Describe the showing off before you flip. Somebody has to be there to see it.
+Describe the showing off before you flip, and make sure somebody's there to see it.
 
 - *Counts:* you pick the lock with one hand, behind your back, while looking the prisoner in the eye.
 - *Doesn't count:* you pick the lock, then mention that it was a hard one.
@@ -52,10 +52,10 @@ Describe the showing off before you flip. Somebody has to be there to see it.
 
 Call this when you take an unnecessary risk and it pays off. Gain X Agency.
 
-'Unnecessary' means it isn't the only option with a realistic chance of success. Say what the risk is before you flip. 'Pays off' means you succeed anyway.
+'Unnecessary' means it isn't the only option with a realistic chance of success. 'Pays off' means you succeed anyway, after saying what the risk was before you flipped.
 
 - *Counts:* there are stairs, but you swing down on the chandelier.
-- *Doesn't count:* the stairs are on fire and the chandelier is the only way down. That's just a bad day.
+- *Doesn't count:* the stairs are on fire and the chandelier is the only way down, which is just a bad day.
 
 ### Dedication
 
@@ -90,7 +90,9 @@ Call this when you encounter the object of your distaste, and blatantly express 
 
 When you choose this Aspect, describe what you find distasteful. This can be a situation, a creature of some kind, food, or a type of person; all sorts of things, really. It has to actually be there, and if it can hear you, all the better.
 
-The GM should work with you to pick something that'll come up in most Scenes. Wet socks are awful, but they might not be in this story.
+The GM should work with you to pick something that'll come up in most Scenes.
+
+Wet socks are awful, but they might not be in this story.
 
 - *Counts:* you can't stand nobles, and you tell the Duke what you think of the wallpaper.
 - *Doesn't count:* you complain about nobles in a cave, to your friends, who have heard it.
@@ -129,13 +131,13 @@ Call this when you succeed on two actions in a row in the same Scene. Gain X Age
 Tell everyone how it went exactly the way you planned it. Spending Agency to make sure of it still counts, and is probably what you'd do anyway.
 
 - *Counts:* you scouted the wall perfectly, and now you've climbed it perfectly, and you'd like that noted.
-- *Doesn't count:* you succeed, fail, then succeed again. That's a mess.
+- *Doesn't count:* you succeed, fail, then succeed again, which is just a mess.
 
 ### Survivor
 
 Call this when something bad happens to someone else in your party, and not to you. Gain 1 Agency.
 
-Say how you got out of it.
+When you Call it, say how you got out of it.
 
 If you end a Scene without gaining a Wound, and you haven't hit this Aspect's limit, gain 1 Agency.
 
@@ -161,7 +163,7 @@ You gain this immediately, and can use it for this Spotlight action. Yes, that m
 
 Call this when you succeed at a Spotlight action to show someone up, or to prove someone wrong about you. Gain X Agency.
 
-For this, showing someone up can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them. Say who it's for before you flip. They don't have to know it's a contest.
+For this, showing someone up can be in any kind of challenge, negotiation, game of skill, or situation where you perceive it as a contest or opportunity to show you’re better than them. Say who it's for before you flip, although they don't have to know it's a contest.
 
 - *Counts:* you out-drink the sailor who said you couldn't, or the guard says nobody's ever climbed that wall, so you climb it.
 - *Doesn't count:* you beat a door.
