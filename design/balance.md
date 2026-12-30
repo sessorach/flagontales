@@ -10,6 +10,7 @@ These are simulations, and people at a table talk to each other and plan ahead. 
 - **It works when everyone gets 3 or 4 Agency back per Scene.** That takes about 4 Levels of Aspects that come up often.
 - **New characters run dry in close to half of their Scenes,** counting a Scene if it has even one Round where nobody can Spotlight. That's on purpose, and it gets better as they buy Aspects.
 - **Parties of 3 run dry nearly every Scene.** Letting them Spotlight for 2 brings it down to about a quarter.
+- **Running dry usually costs one Round.** Letting one character go up to 3 hardly changes the numbers for careful players. It's there for parties that spend everything, so they can't get stuck.
 - **Long Scenes run dry too.** At 7 Rounds it's nearly all of them.
 - **Don't pay people for Supporting.** The party never runs low, so the pushy player leads even more and nobody needs the quiet one.
 
@@ -25,6 +26,7 @@ These are simulations, and people at a table talk to each other and plan ahead. 
 - **A party of 4 picks up about 0.8 Wounds per Scene,** or 3 over a Chapter of 4 Scenes. A character gets through a Scene without one about 80% of the time.
 - **Somebody gets knocked out of a Scene in about 1 Chapter out of 5.** The whole party going down hardly ever happens.
 - **Spending on abilities adds up fast.** If everyone spends 1 of each every Scene, it's 2 Wounds per Scene, and somebody's knocked out in nearly every Chapter.
+- **Death or Glory! hardly ever kills anybody.** If everyone takes it when they can, it comes up in about 1 Chapter out of 4. Somebody dies in about 4% of Chapters when everyone spends on abilities every Scene, and almost never otherwise.
 - **Mix up Stamina and Willpower.** If everything's physical, somebody's knocked out in 2 Chapters out of 3.
 - **Parties of 3 get hurt more,** because they run dry more. It's the same fix as for their Agency.
 

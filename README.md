@@ -14,7 +14,7 @@ One entry per day, newest first. `git log` has the details.
 
 ### 2026-12-30 - A site to read it on
 
-Built a site for the game, styled after FlagonQuest's. It has the rulebook, pages for Aspects, Knacks and items, and a character builder and sheet. Techniques are called Knacks now, and those and the items are still the 2022 text. All 16 of the original Aspects are done, and they share one limit on how much Agency you can get from each. Stamina, Willpower and Wounds have a chapter now, mostly the old rules, and the character sheet keeps track of them.
+Built a site for the game, styled after FlagonQuest's. It has the rulebook, pages for Aspects, Knacks and items, and a character builder and sheet. Techniques are called Knacks now, and those and the items are still the 2022 text. All 16 of the original Aspects are done, and they share one limit on how much Agency you can get from each. Stamina, Willpower and Wounds have a chapter now, mostly the old rules and with Death or Glory! back, and the character sheet keeps track of them.
 
 ### 2026-12-28 - Easier hero moments
 

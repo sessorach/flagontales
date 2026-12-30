@@ -20,6 +20,7 @@ Loose notes toward a GM guide. The rulebook is for players, so "how should a GM 
 
 - **Pick whichever one the action would wear out,** and mix it up over a Chapter. A Chapter that's all fighting is a lot harder on people.
 - **3 at once is a Wound.** Save it for a failed Spotlight or something that's a BIG DEAL.
+- **Don't spring Death or Glory! on anybody.** It's the player's call. If somebody takes it, talk about how they'd want to go out before it comes up.
 
 ## Skills
 

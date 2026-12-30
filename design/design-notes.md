@@ -62,7 +62,7 @@ What everything else gets checked against.
 3. **Suits and Skills.** Drafted, with the names penciled in.
 4. **How well a Round went.** Drafted.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
-6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted, except for Death or Glory!
+6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted.
 7. **Quests and Experience.**
 8. **Knacks and items.** On the site as the 2022 text, and not gone over yet.
 
@@ -90,6 +90,11 @@ This starts over from the 2020 draft and its agency points, and adds one mechani
 - **Supporting is the default action,** since it's what people do in every Round they aren't Spotlighting. It doesn't pay by itself, but your Aspects can pay you while you do it. Paying everyone for Supporting tested badly: the party never ran low, so nobody ever needed the quiet player.
 - **Catching Your Breath gets you 1 Agency,** and it's only the backup plan for when the party runs dry.
 - **One character Spotlights each Round.** The 2022 rulebook says this too. The site allowed more than one, and the 2020 draft goes back and forth. It broke Cynicism and one Quest, and none of the Techniques.
+
+**Trying out** (2026-12-30)
+
+- **You can Call Aspects while Catching Your Breath.**
+- **When nobody can Spotlight,** everyone Catches Their Breath, there's no Headway, and everyone loses 1 Stamina or Willpower. If that still doesn't get anybody to 3 Agency, the party picks one character to go up to 3. Resting only gives 1 and a Spotlight costs 3, so a party at 0 could've been stuck for three Rounds.
 
 **Open**
 
@@ -247,11 +252,13 @@ They're there for physical and mental exhaustion, and for some abilities to spen
 
 **Trying out**
 
-- **When nobody can Spotlight, everyone loses 1.** The old rules treat that Round as a failure and don't say who loses anything. One person losing 3 is a Wound every time, and new parties run dry in close to half of their Scenes.
+- **When nobody can Spotlight, everyone loses 1.** The old rules treat that Round as a failure and don't say who loses anything. One person losing 3 is a Wound every time, and new parties run dry in close to half of their Scenes. The rest of that rule is under [Agency](#agency-and-the-spotlight).
+- **Death or Glory! is back,** with the 2021 text. It's in 2020 and the 2022 design notes too, and never made it into the 2022 rulebook. (2026-12-30)
+- **You can't spend your last Stamina or Willpower during Death or Glory!** If you're going out, it should be to something worth telling a story about.
 
 **Open**
 
-- **Death or Glory!** It's in 2020 and 2021, and in the 2022 design notes. It never made it into the 2022 rulebook.
+- **Dying because nobody could Spotlight.** With 2 Wounds in one of them, the 1 that everyone loses could be your last, and that's not much of a story either. **Claude:** it could skip anybody whose life is on the line.
 - **Shorter names,** maybe later. Stephen's fine with these for now, and three syllables is a bit much. **Claude** suggested Vigor with Moxie, Marbles or Resolve, and Body with Morale.
 - **What Supporting can cost.** Right now nothing, so only the Spotlight gets hurt.
 

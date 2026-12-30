@@ -12,6 +12,7 @@ When a Scene starts, the GM decides what the party needs to do to finish it, and
 
 - If the Spotlight succeeds, the party makes 1 Headway.
 - If the Spotlight Excels, the party makes 2 Headway.
+- If [nobody can Spotlight](01-spotlight-and-agency.md#when-nobody-can-spotlight), the party doesn't make any.
 
 Once the party has enough Headway to accomplish what they wanted to, the Scene is concluded with the GM describing what happens.
 

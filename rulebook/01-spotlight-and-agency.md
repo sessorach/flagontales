@@ -58,13 +58,17 @@ During a Scene, your **Aspects** will help you gain Agency. These represent your
 
 ## Catch Your Breath
 
-This is the backup plan, for when you've run dry. Instead of Spotlighting or Supporting, you may spend your turn Catching Your Breath. When you Catch Your Breath, you do not make any flips or affect the Scene as usual. In exchange, you gain 1 Agency.
+This is the backup plan, for when you've run dry. Instead of Spotlighting or Supporting, you may spend your turn Catching Your Breath. When you Catch Your Breath, you do not make any flips or affect the Scene as usual. In exchange, you gain 1 Agency. You can still Call your Aspects while you do this. *(Trying out.)*
 
 Feel free to describe this however you choose. This doesn't have to be literally catching your breath: while poring over books for a night, you might need to rest your eyes for a minute; while searching a haunted house for clues, you might need to retrieve more lantern oil from the wagon.
 
 *(And no, you can't just spend your spare time Catching Your Breath to always have infinite Agency. You have to be in the middle of some kind of trouble - if you're not working hard, you don't have any breath to catch!)*
 
-If nobody in the party can take a Spotlight action in a given Round, instead everyone must Catch Their Breath. When this happens, the party suffers the results of not having succeeded on a Spotlight action that Round.
+## When Nobody Can Spotlight
+
+If nobody in the party can Spotlight, everyone must Catch Their Breath, and the party makes no Headway that Round. Things get worse, and everyone loses 1 Stamina or Willpower.
+
+If nobody has 3 Agency after that, the party picks one character to go up to 3. Say what gets them back on their feet. *(Trying out.)*
 
 ## Example: one Scene, four Rounds
 
@@ -89,9 +93,9 @@ Browndog, Ashley, Beornhard and Jackal have walked into the wrong tavern. Everyo
 
 From the 2020 draft: Agency becoming 3 at the start of each Scene, 3 to Spotlight, 1 for Good Luck, no limit, Aspects as the main way to get it back, Supports going before the Spotlight, and Excelling at 3 or more over the Difficulty.
 
-Borrowed from the 2021 site, because the 2020 draft didn't say: what a successful Support does, what happens when nobody can Spotlight, and Catching Your Breath being worth 1. The 2020 draft mentions Catching Your Breath, in the Vice Aspect, and never explains it.
+Borrowed from the 2021 site, because the 2020 draft didn't say: what a successful Support does, everyone Catching Their Breath when nobody can Spotlight, and Catching Your Breath being worth 1. The 2020 draft mentions Catching Your Breath, in the Vice Aspect, and never explains it.
 
-Settled since then: only one character Spotlights each Round, Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry.
+Settled since then: only one character Spotlights each Round, Supporting is the default, Aspects are the main way to get Agency back, and Catching Your Breath is the backup plan for running dry. Losing 1 Stamina or Willpower when nobody can Spotlight is new, and so is picking somebody to go up to 3.
 
 From the 2022 rulebook: Rounds, Scenes, Chapters and Acts, and meeting the Difficulty exactly counting as a success. The site says it both ways.
 

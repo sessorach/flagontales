@@ -21,16 +21,17 @@ DECK = [(value, suit) for value in range(1, 14) for suit in range(4)]
 
 
 def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, chance=0.5,
-                burn=True, replace=True, outbid=True, careful=True, scenes=SCENES, seed=SEED):
+                burn=True, replace=True, outbid=True, careful=True, rally=True, scenes=SCENES, seed=SEED):
     """Averages over many Scenes.
 
     start, cost: Agency at the start of a Scene, and what it costs to Spotlight.
     levels, chance: each character gains 1 Agency with this chance every Round, up to `levels` a Scene.
     burn, replace, outbid: which of the extra ways to spend Agency are in play.
     careful: players hold back enough to Spotlight, and only spend what's left.
+    rally: if nobody can Spotlight after everyone Catches Their Breath, one character goes up to `cost`.
     """
     rng = random.Random(seed)
-    dry_scenes = led = successes = extra = gained = 0
+    dry_scenes = dry_rounds = led = successes = extra = gained = 0
     headway_per_scene = []
     leads_per_character = []
     logs = []
@@ -85,6 +86,10 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
                 dry = True
                 for hand in hands:
                     hand.append(draw())
+                most = max(hands, key=len)
+                while rally and len(most) < cost:
+                    most.append(draw())
+                dry_rounds += 1
                 log.append((None, 0))
                 continue
 
@@ -129,6 +134,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
 
     return {
         "dry": dry_scenes / scenes,
+        "dry_rounds": dry_rounds / scenes,
         "success": successes / led,
         "extra": extra / scenes,
         "gained": gained / scenes,
@@ -141,7 +147,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
 def show(label, **options):
     s = scene_stats(**options)
     goals = " ".join(f"{goal}:{share:.0%}" for goal, share in s["headway"].items())
-    print(f"{label:42} dry {s['dry']:4.0%}  Spotlight succeeds {s['success']:4.0%}  "
+    print(f"{label:42} dry {s['dry']:4.0%}  dry Rounds {s['dry_rounds']:.2f}  Spotlight succeeds {s['success']:4.0%}  "
           f"extra spent {s['extra']:4.1f}  gained each {s['gained']:.1f}  Headway {goals}")
 
 
@@ -172,6 +178,11 @@ def main():
     for levels, chance in ((0, 0), (2, 0.5), (3, 0.5), (3, 0.75), (4, 0.75)):
         for start in (3, 4):
             show(f"{levels} Levels, {chance:.0%} of Rounds, start with {start}", levels=levels, chance=chance, start=start)
+
+    print("\nWhen nobody can Spotlight, with everything in play")
+    for rally in (False, True):
+        for party in (3, 4):
+            show(f"Party of {party}, {'one goes up to 3' if rally else 'only Catching Their Breath'}", party=party, rally=rally)
 
     print("\nParty size and Scene length")
     show("Party of 3", party=3)

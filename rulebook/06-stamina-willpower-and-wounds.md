@@ -21,7 +21,7 @@ Whoever Spotlights loses some Stamina or Willpower, depending on how it went. Th
 | Succeeds | 2 |
 | Fails | 3 |
 
-If nobody in the party can Spotlight, everyone loses 1 instead. *(Trying out.)*
+If [nobody can Spotlight](01-spotlight-and-agency.md#when-nobody-can-spotlight), everyone loses 1 instead. *(Trying out.)*
 
 Some Knacks have you lose Stamina or Willpower to do something. It all comes out of the same place, so if you wear yourself out showing off, you'll have less left for when things go wrong.
 
@@ -35,6 +35,14 @@ Once you gain a Wound, count what you're missing from the new maximum. You can g
 
 While you are at 0 Stamina or Willpower, you are removed from the Scene and may not take any actions. You're back at the end of the Scene, when you recover.
 
+## Death or Glory! *(trying out)*
+
+If you would be removed from the Scene for losing all of your Stamina or Willpower, instead you may invoke Death or Glory!
+
+Remove two of your Wounds of your choice, gain 3 Agency, and set your Stamina and Willpower to each of their maximums if they're below them. However, for the rest of the Chapter your life is on the line - if you are reduced to 0 Stamina or Willpower, your character will be permanently removed from the game. The exact narrative reason for this should be negotiated with the GM to allow for an appropriate character exit, and may not happen immediately, but the character will not be playable regardless.
+
+While your life is on the line, you can't spend your last Stamina or Willpower on an ability. If you're going out, it should be to something worth telling a story about.
+
 ## Example
 
 Browndog has 7 Stamina. She Spotlights to hold a door shut against an ogre, and fails. That's 3 Stamina gone, which leaves her with 4 and a Wound. Her maximum is 4 now, so she isn't missing any.
@@ -45,4 +53,4 @@ In the next Scene there's another ogre. If she fails again, she'll have a second
 
 ## Where these rules came from
 
-The 7 of each, Wounds, recovering and running out are the same in every version, and the wording is mostly the 2021 site's. How much the Spotlight loses is from a table in the 2020 balance notes. What happens when nobody can Spotlight is new. The older versions also have Death or Glory!, which isn't settled yet.
+The 7 of each, Wounds, recovering and running out are the same in every version, and the wording is mostly the 2021 site's. How much the Spotlight loses is from a table in the 2020 balance notes. What happens when nobody can Spotlight is new. Death or Glory! is the 2021 site's too, and not being able to spend your last Stamina or Willpower during it is new.

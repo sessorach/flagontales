@@ -58,6 +58,18 @@ So starting with 3 cards works if everyone gets 3 or 4 back per Scene, and start
 
 Replacing is a lot stronger than Burning, card for card. With 5 ranks against Difficulty 12 you succeed 54% of the time. Burning one card first makes it 79%. Holding a 7 or better makes it 100%, and you only spend it when you miss. They can still live together, because low cards are only good for Burning.
 
+### When nobody can Spotlight
+
+Everyone Catches Their Breath for 1, and if that doesn't get anybody to 3, one character goes up to 3. The tables above are from before the second part. It doesn't change how many Scenes have a dry Round, only how many Rounds in a row that lasts.
+
+| | Dry Rounds per Scene, without it | With it | Scenes that reach 6 Headway, without it | With it |
+|---|---|---|---|---|
+| Party of 4, careful | 0.46 | 0.46 | 85% | 85% |
+| Party of 3, careful | 0.98 | 0.94 | 55% | 56% |
+| Party of 4, not careful | 1.60 | 1.44 | 72% | 79% |
+
+Careful players almost always have somebody at 2 already, so 1 more is enough.
+
 ## Helping with someone else's flip
 
 This was tried and cut, so it isn't in the script anymore. With one helping card per Round from the whole party, the Spotlight went from succeeding 88% of the time to nearly always at Difficulty 12, and Scenes with a dry Round went from 46% to 54%.
@@ -73,19 +85,27 @@ With 1 Headway for a success and 2 for Excelling, a party of 4 gets to 6 within 
 | | Wounds per Scene, whole party | A character ends the Scene without one | Somebody's knocked out in a Chapter |
 |---|---|---|---|
 | **As written** | 0.81 | 80% | 22% |
-| A dry Round costs nothing | 0.63 | 84% | 11% |
-| A dry Round costs one person 3 | 1.07 | 74% | 39% |
-| One character spends 1 of each per Scene | 1.16 | 71% | 52% |
-| Everyone spends 1 of each per Scene | 2.08 | 49% | 88% |
+| A dry Round costs nothing | 0.63 | 84% | 12% |
+| A dry Round costs one person 3 | 1.07 | 74% | 40% |
+| One character spends 1 of each per Scene | 1.16 | 72% | 54% |
+| Everyone spends 1 of each per Scene | 2.09 | 49% | 88% |
 | Everything's physical | 1.05 | 74% | 67% |
-| Difficulty 14 | 1.87 | 55% | 80% |
+| Difficulty 14 | 1.87 | 55% | 79% |
 | 7 Scenes in a Chapter | 0.79 | 80% | 66% |
-| Party of 3 | 1.31 | 58% | 71% |
+| Party of 3 | 1.30 | 58% | 72% |
 | Party of 5 | 0.54 | 89% | 7% |
-| Losing 2, 3 or 4 instead | 2.11 | 49% | 91% |
+| Losing 2, 3 or 4 instead | 2.11 | 49% | 92% |
 
 - The 2022 design notes aim for about 1 Wound per Scene for a party of 5. This is a bit gentler.
 - Better Aspects don't change much (4 Levels at 75%: 0.82, 80%, 26%). Dry Rounds go away, and more leading makes up for it.
+
+If everyone who'd be knocked out takes Death or Glory! the first time, without counting the 3 Agency:
+
+| | Somebody takes it | Somebody dies |
+|---|---|---|
+| As written | 23% of Chapters | 0.0% |
+| Difficulty 14 | 79% | 1.8% |
+| Everyone spends 1 of each per Scene | 88% | 3.8% |
 
 ## Aspects
 
