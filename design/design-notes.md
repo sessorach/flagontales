@@ -339,11 +339,12 @@ We're going through all 47 Knacks one at a time, in order. Items aren't started.
 - **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 - **Niche, narrative Knacks are cheap.** Most people won't take one unless it fits their character, and it won't come up a ton. When it does, they get to be the one with the silver bullet. (2026-12-30)
 
-**Decided so far** (1 of 47)
+**Decided so far** (2 of 47)
 
 | Knack | Level | What changed |
 |---|---|---|
 | **Beast-speaker** | 1 | Shorter. The old text hedged a lot, and now animals work like anybody else you'd talk to: they might need convincing, or want something for it. |
+| **Blindsight** | 1 | Shorter, and it ignores Bad Luck instead of "any problems", to match the other Knacks. |
 
 **From the old drafts**
 

@@ -24,7 +24,10 @@ You can communicate with animals through a mix of gestures and speech. They unde
 
 *Level 1*
 
-You've learned a trick or two for being able to sense things without having to see them. Maybe you have very good hearing, or know how to focus on vibrations in the air to detect things coming near you; regardless, you could win a game of darts while blindfolded. You ignore any problems you'd have because it's dark, or something's covering your eyes, or obscuring the room like a cloud of smoke... you get the idea. You can't see through walls, boxes, or other solid barriers, though.
+You can sense things without having to see them. Maybe you have very good hearing, or can feel vibrations in the air; regardless, you could win a game of darts while blindfolded. You ignore Bad Luck from not being able to see, whether it's dark, smoky, or there's a bag over your head. You can't sense things through walls or other solid barriers, though.
+
+- *Counts:* Jackal's flashbang goes off early, and you're the only one still fighting.
+- *Doesn't count:* reading a letter in the dark. You know there's a letter.
 
 ### Covert Operative
 
