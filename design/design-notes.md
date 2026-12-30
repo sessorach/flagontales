@@ -62,7 +62,7 @@ What everything else gets checked against.
 3. **Suits and Skills.** Drafted, with the names penciled in.
 4. **How well a Round went.** Drafted.
 5. **Aspects.** All 16 originals are settled. Next is picking from the new ideas.
-6. **Stamina, Willpower, Wounds, and Death or Glory!**
+6. **Stamina, Willpower, Wounds, and Death or Glory!** Drafted, except for Death or Glory!
 7. **Quests and Experience.**
 8. **Knacks and items.** On the site as the 2022 text, and not gone over yet.
 
@@ -236,10 +236,24 @@ The names and the sorting are **Claude's** first pass. The Role column in the ta
 
 ## Stamina, Willpower, Wounds, and Death or Glory!
 
-Not started.
+They're there for physical and mental exhaustion, and for some abilities to spend. 7 of each and a Wound for every 3 you're missing is the same in every version.
 
-- This is the same in every version: 7 of each, with a Wound for every 3 you're missing.
-- Death or Glory! is in 2020 and 2021, and in the 2022 design notes. It never made it into the 2022 rulebook.
+**Settled** (2026-12-30)
+
+- **The old rules stay:** 7 Stamina and 7 Willpower, Wounds at 3 missing, out of the Scene at 0. You recover after each Scene, and Wounds go away at the end of the Chapter.
+- **The Spotlight loses 1 for Excelling, 2 for succeeding and 3 for failing.** The GM picks Stamina or Willpower based on the action. The amounts are from the 2020 balance notes. A failure is a Wound all by itself, and anything less isn't, unless it adds up.
+- **Abilities spend from the same place,** so using them risks a Wound.
+- **Bloody Power and Force of Will work once per Scene.** You recover after every Scene, so with no limit they're mostly free Agency.
+
+**Trying out**
+
+- **When nobody can Spotlight, everyone loses 1.** The old rules treat that Round as a failure and don't say who loses anything. One person losing 3 is a Wound every time, and new parties run dry in close to half of their Scenes.
+
+**Open**
+
+- **Death or Glory!** It's in 2020 and 2021, and in the 2022 design notes. It never made it into the 2022 rulebook.
+- **Shorter names,** maybe later. Stephen's fine with these for now, and three syllables is a bit much. **Claude** suggested Vigor with Moxie, Marbles or Resolve, and Body with Morale.
+- **What Supporting can cost.** Right now nothing, so only the Spotlight gets hurt.
 
 ## Quests and Experience
 
@@ -254,8 +268,8 @@ Not started.
 Not started. [`rulebook/knacks.md`](../rulebook/knacks.md) and [`rulebook/items.md`](../rulebook/items.md) are the 2022 text with the new names swapped in, so the site has something to show. When we go through them, that's what to edit.
 
 - **They're called Knacks** (Stephen, 2026-12-30). They were Techniques.
-- They lean on rules we haven't rebuilt: Free Actions, Stamina, Willpower, Wounds and Experience.
-- Bloody Power and Force of Will turn 1 Stamina or Willpower into 1 Agency, as often as you like. Check those against the Agency numbers first. **Claude:** give any Knack that hands out Agency a limit per Scene too. The number's undecided.
+- They lean on rules we haven't rebuilt: Free Actions and Experience.
+- **Bloody Power and Force of Will are limited to once per Scene** (2026-12-30). See [above](#stamina-willpower-wounds-and-death-or-glory). Any other Knack that hands out Agency should have a limit too.
 
 - The lists in 2021 and 2022 are mostly the same.
 - The site has an unfinished example of a Round with two Spotlights, which we can skip.

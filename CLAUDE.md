@@ -34,7 +34,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 - **Something gets dropped:** add it to "Tried and dropped" in the design notes, with the reason. Check that list before suggesting something new. Dropped doesn't mean never.
 - **A simulation gets run:** the short answer in `balance.md`, the table and assumptions in `balance-details.md`, and the code in `scripts/`. Don't leave a simulation in a temp folder.
 - **A chapter gets added:** link it in `rulebook/README.md`, which is where the site gets its chapter list.
-- **A cap changes, or the layout of `03-skills.md`, `aspects.csv`, `knacks.md` or `items.md` does:** check the site too. The caps are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
+- **A cap or a Stamina, Willpower or Wound number changes, or the layout of `03-skills.md`, `aspects.csv`, `knacks.md` or `items.md` does:** check the site too. Those numbers are at the top of `assets/app.jsx`, and what it expects from the files is at the top of `assets/shared.jsx`.
 - **The designer approves or reads some text:** take it off the review queue.
 - **The designer uploads old material:** save a copy in `archive/` and don't just read it. Ask first if it's a big pile.
 - **A long session is about to be compacted or end:** get everything that's been settled into the design notes first.

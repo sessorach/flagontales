@@ -7,6 +7,7 @@ This is the rebuild of Flagon Tales. It starts over from the 2020 first draft an
 - [Skills](03-skills.md) - what you're good at, and which suit goes with it
 - [Results of the Round](04-results-of-the-round.md) - how the party gets through a Scene
 - [Aspects](05-aspects.md) - the parts of your character that get you Agency back
+- [Stamina, Willpower and Wounds](06-stamina-willpower-and-wounds.md) - how worn out you get, and what happens then
 - [Aspects table](aspects.csv) - the same Aspects as a spreadsheet, with estimates for how often they trigger and what they pay
 - [Knacks](knacks.md) and [Items](items.md) - the 2022 lists with the new names swapped in, not gone over yet
 - [Aspect ideas](aspect-ideas.md) - new Aspects to pick from

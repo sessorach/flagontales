@@ -16,6 +16,11 @@ Loose notes toward a GM guide. The rulebook is for players, so "how should a GM 
 - **Aim for about 5 Rounds in a Scene.** Parties run out of Agency in longer ones.
 - **6 Headway is a normal Scene for a party of 4.** Use less for something quick. *(Trying out.)*
 
+## Stamina and Willpower
+
+- **Pick whichever one the action would wear out,** and mix it up over a Chapter. A Chapter that's all fighting is a lot harder on people.
+- **3 at once is a Wound.** Save it for a failed Spotlight or something that's a BIG DEAL.
+
 ## Skills
 
 - **Ask how they're doing it.** There's no fighting Skill, so holding a doorway might be Grit and a duel on a rooftop might be Agility. If Strength is the answer to every fight, ask more often.

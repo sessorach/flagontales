@@ -20,6 +20,14 @@ These are simulations, and people at a table talk to each other and plan ahead. 
 - **6 Headway is about right for a normal Scene.** A party gets there within 5 Rounds about 85% of the time.
 - **Bad Luck costs about 1 Agency when you Spotlight,** and only about a quarter of that on a throwaway Support.
 
+## Wounds
+
+- **A party of 4 picks up about 0.8 Wounds per Scene,** or 3 over a Chapter of 4 Scenes. A character gets through a Scene without one about 80% of the time.
+- **Somebody gets knocked out of a Scene in about 1 Chapter out of 5.** The whole party going down hardly ever happens.
+- **Spending on abilities adds up fast.** If everyone spends 1 of each every Scene, it's 2 Wounds per Scene, and somebody's knocked out in nearly every Chapter.
+- **Mix up Stamina and Willpower.** If everything's physical, somebody's knocked out in 2 Chapters out of 3.
+- **Parties of 3 get hurt more,** because they run dry more. It's the same fix as for their Agency.
+
 ## Aspects
 
 - **The target is 0.8 Agency per Level per Scene,** so 2.4 at Level 3. It comes from the 2020 balance notes.

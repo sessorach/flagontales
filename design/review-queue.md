@@ -36,3 +36,9 @@ Text copied straight from the archive isn't listed, and neither is anything that
 
 - **Calling an Aspect.** Partly from 2020. New: the GM saying no, close ones going to the player, Calling not using up your turn, and agreeing on examples.
 - **Distaste.** New lines about picking something that'll come up.
+
+## [Stamina, Willpower and Wounds](../rulebook/06-stamina-willpower-and-wounds.md)
+
+- **Losing Them.** The amounts are approved. The wording is new, and so is everyone losing 1 when nobody can Spotlight.
+- **Counting from the new maximum,** under Wounds. New line, to clear that up.
+- **Example.** New.

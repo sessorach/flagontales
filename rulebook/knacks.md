@@ -74,7 +74,7 @@ At the start of each Chapter, you have a swarm of vermin following you. Unfortun
 
 *Level 2*
 
-As a Free Action, you may lose 1 Stamina to gain 1 Agency.
+Once each Scene, as a Free Action, you may lose 1 Stamina to gain 1 Agency.
 
 ### Cold Open
 
@@ -94,7 +94,7 @@ Whenever you start talking about something, you have a knack to just... keep... 
 
 *Level 2*
 
-As a Free Action, you may lose 1 Willpower to gain 1 Agency.
+Once each Scene, as a Free Action, you may lose 1 Willpower to gain 1 Agency.
 
 ### Hardened Resolve
 

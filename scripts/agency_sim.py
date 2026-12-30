@@ -33,6 +33,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
     dry_scenes = led = successes = extra = gained = 0
     headway_per_scene = []
     leads_per_character = []
+    logs = []
 
     for _ in range(scenes):
         deck, discard = DECK[:], []
@@ -73,6 +74,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
         leads = [0] * party
         dry = False
         headway = 0
+        log = []
         for _ in range(rounds):
             for who in range(party):
                 if used[who] < levels and rng.random() < chance:
@@ -83,6 +85,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
                 dry = True
                 for hand in hands:
                     hand.append(draw())
+                log.append((None, 0))
                 continue
 
             middle = [who for who in able if who not in (0, party - 1)] or able
@@ -115,9 +118,11 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
             total = flip(lead, ranks + matches, good_luck)
             led += 1
             leads[lead] += 1
+            log.append((lead, (total >= difficulty) + (total >= difficulty + EXCEL)))
             successes += total >= difficulty
             headway += (total >= difficulty) + (total >= difficulty + EXCEL)
         dry_scenes += dry
+        logs.append(log)
         gained += sum(used) / party
         headway_per_scene.append(headway)
         leads_per_character.extend(leads)
@@ -128,6 +133,7 @@ def scene_stats(party=4, start=3, cost=3, rounds=5, difficulty=12, levels=3, cha
         "extra": extra / scenes,
         "gained": gained / scenes,
         "leads": {n: leads_per_character.count(n) / len(leads_per_character) for n in range(rounds + 1)},
+        "logs": logs,  # per Scene, a (who led, Headway) pair for each Round, or (None, 0) if nobody could
         "headway": {goal: sum(h >= goal for h in headway_per_scene) / scenes for goal in (5, 6, 7, 8)},
     }
 

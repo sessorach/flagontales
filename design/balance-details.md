@@ -66,6 +66,27 @@ This was tried and cut, so it isn't in the script anymore. With one helping card
 
 With 1 Headway for a success and 2 for Excelling, a party of 4 gets to 6 within 5 Rounds in 85% of Scenes, and to 7 in 65%.
 
+## Wounds
+
+`python3 scripts/wound_sim.py` prints these. It takes the Rounds from the Agency simulation, with a starting hand of 3 and 3 Levels of Aspects, and plays 4 Scenes to a Chapter. The Spotlight loses 1, 2 or 3, and it's a coin flip whether that's Stamina or Willpower. When nobody can Spotlight, everyone loses 1. There's no healing, and nobody holds back because they're hurt.
+
+| | Wounds per Scene, whole party | A character ends the Scene without one | Somebody's knocked out in a Chapter |
+|---|---|---|---|
+| **As written** | 0.81 | 80% | 22% |
+| A dry Round costs nothing | 0.63 | 84% | 11% |
+| A dry Round costs one person 3 | 1.07 | 74% | 39% |
+| One character spends 1 of each per Scene | 1.16 | 71% | 52% |
+| Everyone spends 1 of each per Scene | 2.08 | 49% | 88% |
+| Everything's physical | 1.05 | 74% | 67% |
+| Difficulty 14 | 1.87 | 55% | 80% |
+| 7 Scenes in a Chapter | 0.79 | 80% | 66% |
+| Party of 3 | 1.31 | 58% | 71% |
+| Party of 5 | 0.54 | 89% | 7% |
+| Losing 2, 3 or 4 instead | 2.11 | 49% | 91% |
+
+- The 2022 design notes aim for about 1 Wound per Scene for a party of 5. This is a bit gentler.
+- Better Aspects don't change much (4 Levels at 75%: 0.82, 80%, 26%). Dry Rounds go away, and more leading makes up for it.
+
 ## Aspects
 
 The [Aspects table](../rulebook/aspects.csv) has a guess for how often each one triggers in a 5-Round Scene, what it costs, and how much Agency you get out of it at each Level. The wording is copied from chapter 5. Change a guess, run `python3 scripts/aspect_balance.py`, and the rest updates.
@@ -77,7 +98,7 @@ The target is 0.8 Agency per Level per Scene. The 2020 balance notes say a Level
 - Catchphrase, Jokester, Dedication, Flourish, Gambler, Distaste, Perfectionist and Higher Purpose are about right.
 - Bad Luck costs about 1 Agency when you Spotlight, because burning 1 is what cancels it. On a throwaway Support it costs very little: you spike your own action, embarrass everybody, and get the Agency anyway. I count it as about a quarter of an Agency, which puts Rage on target and Vice a bit under.
 - Inquisitive and Kind Heart come up once or twice a Scene. Paying 1 at a time, anything past Level 2 was mostly wasted. As Windfalls they're right on target at every Level.
-- Survivor is counted at 2 bad things per Scene, and a 50% chance of ending without a Wound. The bonus is 1 Agency, and only if you haven't hit the limit. Both numbers are guesses until the Wound rules are done.
+- Survivor is counted at 2 bad things per Scene, which is a guess, and an 80% chance of ending without a Wound, which is from the [Wounds](#wounds) simulation. The bonus is 1 Agency, and only if you haven't hit the limit.
 - Dedication is counted at 2.5 times per Scene. You Support in about 4 Rounds out of 5, so that's somebody giving you something to do in 3 out of 5 of those.
 - Cynicism is counted at 2 times per Scene. You Support in about 4 Rounds out of 5, so that's finding something new to complain about in half of them.
 

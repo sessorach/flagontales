@@ -4,7 +4,7 @@
 
 Depending on the result of the Spotlight action, the party may make progress towards their goal for the Scene. Excelling will grant extra progress, mitigate some of the consequences for the party, or something similar. If the Spotlight doesn't succeed, the results are worse.
 
-Regardless of outcome, there is always some expenditure of effort. This usually takes the form of Stamina or Willpower loss, often for the Spotlight. However, it's usually more manageable the better your results. *(How much gets worked out along with Stamina and Willpower.)*
+Regardless of outcome, there is always some expenditure of effort. This usually takes the form of Stamina or Willpower loss, often for the Spotlight. However, it's usually more manageable the better your results. [Stamina, Willpower and Wounds](06-stamina-willpower-and-wounds.md) has how much.
 
 ## Headway *(trying out)*
 

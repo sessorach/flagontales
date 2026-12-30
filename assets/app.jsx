@@ -5,6 +5,12 @@ const { loadAspects, loadSkills, loadEntries, Markdown, Suit, Prose, Header, Foo
 const MAX_SKILL = 10;
 const MAX_ASPECT = 3;
 
+// From the Stamina, Willpower and Wounds chapter.
+const TRACKS = [["stamina", "Stamina"], ["willpower", "Willpower"]];
+const MAX_WOUNDS = 2;
+const trackMax = wounds => 7 - 3 * wounds;
+const fresh = () => ({ now: trackMax(0), wounds: 0 });
+
 const TABS = [["build", "Builder"], ["aspects", "Aspects"], ["knacks", "Knacks"], ["items", "Items"], ["sheet", "Character sheet"], ["notes", "Notes"]];
 const SUITS = ["Clubs", "Hearts", "Diamonds", "Spades"];
 
@@ -13,10 +19,11 @@ const SUITS = ["Clubs", "Hearts", "Diamonds", "Spades"];
    { uid, id, level, note, used }, where id is its ID in aspects.csv,
    note is what you picked for it, and used is how many times you've
    Called it this Scene. A Knack is { uid, id, note } and an item is
-   { uid, id, qty, note }, where id is its name in knacks.md or items.md. */
+   { uid, id, qty, note }, where id is its name in knacks.md or items.md.
+   Stamina and Willpower are { now, wounds }. A shared link leaves them out. */
 const KEY = "flagontales-characters";
 const uid = () => Math.random().toString(36).slice(2, 10);
-const blank = () => ({ uid: uid(), name: "", concept: "", skills: {}, professions: [], aspects: [], knacks: [], items: [], notes: "" });
+const blank = () => ({ uid: uid(), name: "", concept: "", skills: {}, professions: [], aspects: [], knacks: [], items: [], notes: "", stamina: fresh(), willpower: fresh() });
 
 function loadSaved() {
   try {
@@ -375,7 +382,32 @@ function BuildTab({ aspects, knacks, items, skills, char, update, patch, drop, g
 // For a saved Aspect that's since been taken out of the rulebook.
 const missing = x => ({ id: x.id, name: "Missing Aspect", call: "it comes back to the rulebook, because it isn't there now", payoff: "", type: "" });
 
-function SheetTab({ aspects, knacks, items, skills, char, patch, newScene, copyLink, copied }) {
+function Track({ name, value, onChange }) {
+  const { now, wounds } = value;
+  const max = trackMax(wounds);
+  const set = n => {
+    // Missing 3 or more is a Wound, which lowers the maximum.
+    let w = wounds;
+    while (n < now && w < MAX_WOUNDS && trackMax(w) - n >= 3) w++;
+    onChange({ now: n, wounds: w });
+  };
+  return (
+    <div className="box">
+      <div className="row spread">
+        <span className="title">{name}</span>
+        <div className="row"><Stepper value={now} max={max} label={name} onChange={set} /><span className="hint">of {max}</span></div>
+      </div>
+      <div className="row spread" style={{ marginTop: 8 }}>
+        <span>Wounds</span>
+        <Stepper value={wounds} max={MAX_WOUNDS} label={`${name} Wounds`}
+          onChange={w => onChange({ now: Math.min(now, trackMax(w)), wounds: w })} />
+      </div>
+      {now === 0 && <p className="hint">You're out of the Scene.</p>}
+    </div>
+  );
+}
+
+function SheetTab({ aspects, knacks, items, skills, char, patch, update, newScene, newChapter, copyLink, copied }) {
   return (
     <div className="page">
       <div className="row spread" style={{ borderBottom: "0.5px solid var(--line)", paddingBottom: 14, marginBottom: 20 }}>
@@ -384,12 +416,17 @@ function SheetTab({ aspects, knacks, items, skills, char, patch, newScene, copyL
           {char.concept && <div style={{ fontSize: 15, color: "var(--muted)", fontStyle: "italic", marginTop: 3 }}>{char.concept}</div>}
         </div>
         <div className="row no-print">
-          <button className="btn" title="Resets how many times you've Called each Aspect" onClick={newScene}>New Scene</button>
+          <button className="btn" title="Resets your Aspects, and recovers Stamina and Willpower" onClick={newScene}>New Scene</button>
+          <button className="btn" title="A new Scene, and removes your Wounds too" onClick={newChapter}>New Chapter</button>
           <button className="btn" onClick={copyLink}>{copied ? "Copied" : "Copy link"}</button>
           <button className="btn" onClick={() => window.print()}>Print / Save as PDF</button>
         </div>
       </div>
       <SkillGrid skills={skills} char={char} />
+      <h2 className="section-title">Stamina and Willpower</h2>
+      <div className="suit-grid">
+        {TRACKS.map(([k, name]) => <Track key={k} name={name} value={char[k]} onChange={v => update({ [k]: v })} />)}
+      </div>
       <h2 className="section-title">Aspects</h2>
       {char.aspects.length > 0 && <p className="hint">Each Aspect can give you up to its Level in Agency per Scene. After that, you can still Call it for fun.</p>}
       {!char.aspects.length && <div className="empty">No Aspects yet.</div>}
@@ -525,6 +562,13 @@ function App() {
     if (have) patch("items", have.uid, { qty: Math.min(99, have.qty + 1) });
     else add("items", { id: e.id, qty: 1 });
   };
+  const rest = heal => edit(c => ({
+    aspects: c.aspects.map(a => ({ ...a, used: 0 })),
+    ...Object.fromEntries(TRACKS.map(([k]) => {
+      const wounds = heal ? 0 : c[k].wounds;
+      return [k, { now: trackMax(wounds), wounds }];
+    })),
+  }));
   const goTo = t => { history.pushState(null, "", `?tab=${t}`); setTab(t); scrollTo(0, 0); };
   const copyLink = async () => {
     const url = `${location.origin}${location.pathname}#c=${encode(char)}`;
@@ -545,8 +589,8 @@ function App() {
       {tab === "aspects" && <AspectsTab {...shared} add={id => add("aspects", { id, level: 1, used: 0 })} />}
       {tab === "knacks" && <EntriesTab key="knacks" {...shared} kind="knacks" noun="Knack" add={e => add("knacks", { id: e.id })} />}
       {tab === "items" && <EntriesTab key="items" {...shared} kind="items" noun="Item" add={addItem} />}
-      {tab === "sheet" && <SheetTab {...shared} copyLink={copyLink} copied={copied}
-        newScene={() => edit(c => ({ aspects: c.aspects.map(a => ({ ...a, used: 0 })) }))} />}
+      {tab === "sheet" && <SheetTab {...shared} update={update} copyLink={copyLink} copied={copied}
+        newScene={() => rest(false)} newChapter={() => rest(true)} />}
       {tab === "notes" && (
         <div className="page">
           <div className="eyebrow">Notes</div>
