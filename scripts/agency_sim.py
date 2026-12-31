@@ -21,7 +21,7 @@ DECK = [(value, suit) for value in range(1, 14) for suit in range(4)]
 
 
 def scene_stats(party=4, start=3, refill=2, keep=True, chapter=4, cost=3, rounds=5, difficulty=12, levels=3, chance=0.5,
-                burn=True, replace=True, outbid=True, careful=True, rally=True, bonus=0, absent=0, scenes=SCENES, seed=SEED):
+                burn=True, replace=True, outbid=True, careful=True, rally=True, bonus=0, absent=0, knack=None, holder=0, scenes=SCENES, seed=SEED):
     """Averages over many Scenes.
 
     start, refill: Agency gained at the start of a Chapter, and at the start of each Scene after the first.
@@ -35,6 +35,9 @@ def scene_stats(party=4, start=3, refill=2, keep=True, chapter=4, cost=3, rounds
     rally: if nobody can Spotlight after everyone Catches Their Breath, one character goes up to `cost`.
     bonus: added to every flip.
     absent: seat 1 is out of the Scene for this many Rounds at the end.
+    knack, holder: one character has "guiding hand" (once a Scene, replaces the Spotlight's failed flip if
+        they have a card that works and don't need it to lead, or "guiding hand, freely" to not worry about that), "moral support" (+1 for the Spotlight when
+        their Support fails), or "signature move" (Good Luck the first time they lead in a Scene).
     """
     rng = random.Random(seed)
     dry_scenes = dry_rounds = led = successes = extra = gained = 0
@@ -93,6 +96,7 @@ def scene_stats(party=4, start=3, refill=2, keep=True, chapter=4, cost=3, rounds
         dry = False
         headway = 0
         log = []
+        knack_ready = True
         for number in range(rounds):
             here = [who for who in range(party) if who != 1 or number < rounds - absent]
             for who in here:
@@ -137,8 +141,23 @@ def scene_stats(party=4, start=3, refill=2, keep=True, chapter=4, cost=3, rounds
                 if who != lead:
                     total = flip(who, skills[who][0], 0)
                     good_luck += (total >= difficulty) + (total >= difficulty + EXCEL)
+                    if knack == "moral support" and who == holder and total < difficulty:
+                        matches += 1
             discard.extend(paid)
+            if knack == "signature move" and lead == holder and knack_ready:
+                good_luck += 1
+                knack_ready = False
             total = flip(lead, ranks + matches, good_luck)
+            keep_back = cost if knack == "guiding hand" else 0
+            if knack in ("guiding hand", "guiding hand, freely") and lead != holder and knack_ready and total < difficulty and len(hands[holder]) > keep_back:
+                saves = [card for card in hands[holder] if card[0] + ranks + matches >= difficulty]
+                if saves:
+                    card = min(saves)
+                    hands[holder].remove(card)
+                    discard.append(card)
+                    extra += 1
+                    total = card[0] + ranks + matches
+                    knack_ready = False
             led += 1
             leads[lead] += 1
             log.append((lead, (total >= difficulty) + (total >= difficulty + EXCEL)))

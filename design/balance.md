@@ -49,6 +49,7 @@ What you get per Scene for your Experience:
 - **Aspects beat it on purpose.** They're supposed to be one of the best things you can buy.
 - **A Knack should be worth about 0.7 per Scene for each Level.** Level 3 is about one Good Luck per Scene.
 - **Knacks that keep you standing depend on the party.** Tough It Out, Mind and Body and Medical Training are about right if everyone spends on abilities, and not worth much if nobody does.
+- **Knacks that help the Spotlight's flip are worth more than they look.** Moral Support and Guiding Hand are both strong for their Level.
 - **Some Knacks don't have a number.** Eyeball the ones that are about the story.
 
 ## Growing

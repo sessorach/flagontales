@@ -29,20 +29,29 @@ You can sense things without having to see them. Maybe you have very good hearin
 - *Counts:* Jackal's flashbang goes off early, and you're the only one still fighting.
 - *Doesn't count:* reading a letter in the dark, although you'll know there's a letter.
 
-### Covert Operative
+### Bodyguard
 
-*Level 2*
+*Level 1, trying out*
 
-Thanks to your intuition and training in secretive arts, others rarely manage to eavesdrop on you or notice your machinations. As a result, you ignore Bad Luck for anything secret or stealthy you do.
-
-- *Counts:* you sneak across a creaky floor in armor, or plot a robbery out loud in a crowded tavern.
-- *Doesn't count:* you've already been spotted, and now you're running.
+Once per Scene, when you're Supporting the Spotlight, you can take their Stamina or Willpower loss for them, as long as you can explain how you got in the way.
 
 ### Eat Anything
 
 *Level 1*
 
 You can safely eat or drink anything without suffering ill effects. Assuming you can actually swallow it, your body will draw (some kind of) sustenance from anything. You still may gain any of the desired effects from booze or other drugs, but their toxic effects are totally nullified.
+
+### Hardened Resolve
+
+*Level 1*
+
+Once each Scene, when you would lose Willpower, you may ignore 1 of that loss, unless it's Willpower you're choosing to spend.
+
+### Lore Master
+
+*Level 1, Multiple*
+
+Once per Chapter, you can ask the GM for a tidbit of information about something in particular. You don't have any control over the nature of the fact you get, but you can specify the subject to some degree. Faced with a ferocious beast, you could try to recall what it likes - it might be food, or a certain color, or ripping people limb from limb.
 
 ### Monkey Business
 
@@ -53,11 +62,29 @@ Maybe you spent years learning to rock climb, or maybe you're just really good. 
 - *Counts:* you hang off the chandelier by your knees and pick the lock on the birdcage with both hands.
 - *Doesn't count:* climbing a wall that's smooth as glass, since you still need something to hold on to.
 
-### Lore Master
+### On a Roll
 
-*Level 1, Multiple*
+*Level 1, trying out*
 
-Once per Chapter, you can ask the GM for a tidbit of information about something in particular. You don't have any control over the nature of the fact you get, but you can specify the subject to some degree. Faced with a ferocious beast, you could try to recall what it likes - it might be food, or a certain color, or ripping people limb from limb.
+When the 3 cards you spend to Spotlight are three in a row, like a 6, 7 and 8, put one of them back in your hand.
+
+### One for the Road
+
+*Level 1, trying out*
+
+At the end of each Chapter, you may keep one card from your hand.
+
+### Size Them Up
+
+*Level 1, trying out*
+
+At a glance, you can tell how good somebody is in a fight, and which side they favor. Once per Scene, you can ask the GM what they're trying to protect.
+
+### Tough It Out
+
+*Level 1*
+
+Once each Scene, when you would lose Stamina, you may ignore 1 of that loss, unless it's Stamina you're choosing to spend.
 
 ### Trusty Follower
 
@@ -81,12 +108,6 @@ You can charm rats, roaches, or other vermin to follow you and do your bidding. 
 
 At the start of each Chapter, you have a swarm of vermin following you. Unfortunately, many situations can kill them. Thankfully, if this happens, you can spend 1 Agency as a Free Action to gather another one.
 
-### Bloody Power
-
-*Level 3*
-
-Once each Scene, as a Free Action, you may lose 1 Stamina to gain 1 Agency.
-
 ### Cold Open
 
 *Level 2*
@@ -95,23 +116,26 @@ You have a warm manner and a knack for catching people's attention. When you fir
 
 Regardless, this makes approaching new people always a viable option for you, and unless something else would cause you trouble then you ignore Bad Luck while doing so.
 
+### Covert Operative
+
+*Level 2*
+
+Thanks to your intuition and training in secretive arts, others rarely manage to eavesdrop on you or notice your machinations. As a result, you ignore Bad Luck for anything secret or stealthy you do.
+
+- *Counts:* you sneak across a creaky floor in armor, or plot a robbery out loud in a crowded tavern.
+- *Doesn't count:* you've already been spotted, and now you're running.
+
 ### Dazzling Droning Discourse
 
 *Level 2*
 
 Whenever you start talking about something, you have a knack to just... keep... going. Whether or not you're good at keeping that in check is another thing entirely, but it can be a very useful ability to speak extemporaneously basically forever. When you're doing something that is helped by you speaking at length, sounding like an expert or otherwise impressive, you have Good Luck. This might be an action to convince someone you're an expert at something, distract them by overloading them with too much information, or get them to leave you alone by ignoring social conventions and rambling on.
 
-### Force of Will
+### Erudite Contemplation
 
-*Level 3*
+*Level 2*
 
-Once each Scene, as a Free Action, you may lose 1 Willpower to gain 1 Agency.
-
-### Hardened Resolve
-
-*Level 1*
-
-Once each Scene, when you would lose Willpower, you may ignore 1 of that loss, unless it's Willpower you're choosing to spend.
+When you Catch Your Breath, you can also rack your brain for insight into what's going on. Make a flip with Good Luck, usually with Lore. If you succeed, the GM gives you a hint that you or a friend can use next Round.
 
 ### Lethal Repertoire
 
@@ -125,11 +149,27 @@ You know how to use virtually anything as a weapon, even if you've never seen it
 
 You have an extensive knowledge of magic; not of how to use it, exactly, but how to ruin it. Regardless of your own ability to cast spells, you can recognize when someone else is doing it and what would upset them. As a result, you enjoy the benefits of Good Luck whenever you are directly interfering with a magic user or a magical device.
 
+### Medical Training
+
+*Level 2, Multiple*
+
+Once per Scene, as a Free Action, you can give someone some quick healing. They gain 1 Stamina, up to their current maximum. This can be done with bandages, medicine, magic, or whatever else really.
+
+Once per Chapter, between Scenes, you can also remove a Stamina Wound from someone.
+
 ### Mind and Body
 
 *Level 2*
 
 When you would lose Stamina, you may lose that much Willpower instead, or the other way around, unless you're choosing to spend it.
+
+### Moral Support
+
+*Level 2, trying out*
+
+When you're Supporting the Spotlight, they get +1 to their flip even if your Support fails.
+
+It's the thought that counts.
 
 ### Prototype Creation
 
@@ -139,18 +179,6 @@ You have learned how to create and maintain a new, fascinating device. Describe 
 
 Based on its construction, note which Skill you use to operate it. This will probably be Tinkering or Lore, but certain Professions or other Skills might apply.
 
-### Tough It Out
-
-*Level 1*
-
-Once each Scene, when you would lose Stamina, you may ignore 1 of that loss, unless it's Stamina you're choosing to spend.
-
-### Trick Shot
-
-*Level 2*
-
-You ignore any Bad Luck for trick shots. 'Shots' means anything thrown, shot, fired, or otherwise physically launched at a target. 'Trick' means that it would normally suffer because you're trying to hit a small target, bank the shot off of a wall or do some other ricochet trick, or something like that. If a shot is hard to make because it's dark, or something else that can't be fixed by a weird trick shot, then this won't apply. However, if you can think of any way to make the trick shot work, and the GM agrees, you're good.
-
 ### Scrapcraft
 
 *Level 2*
@@ -158,6 +186,18 @@ You ignore any Bad Luck for trick shots. 'Shots' means anything thrown, shot, fi
 You have a habit of keeping small parts and scraps from various projects. Wires, nails, a little wooden block; no real rhyme or reason to it, but it comes in handy. Once per Scene, you can put together a small mechanical contraption, like a trap, a snare, or a pulley. It can't be larger than an average-sized dog, and it lasts for the rest of the Scene. You can spend 1 Agency to discover you have enough parts for another one.
 
 You also always have something to pick locks or fiddle with small devices, so you ignore Bad Luck from not having the right tools.
+
+### Signature Move
+
+*Level 2, trying out*
+
+When you learn this, choose your move, and give it a name. Once per Scene, when you use it, you have Good Luck, but you have to yell the name in the process.
+
+### Trick Shot
+
+*Level 2*
+
+You ignore any Bad Luck for trick shots. 'Shots' means anything thrown, shot, fired, or otherwise physically launched at a target. 'Trick' means that it would normally suffer because you're trying to hit a small target, bank the shot off of a wall or do some other ricochet trick, or something like that. If a shot is hard to make because it's dark, or something else that can't be fixed by a weird trick shot, then this won't apply. However, if you can think of any way to make the trick shot work, and the GM agrees, you're good.
 
 ### Always Prepared
 
@@ -167,6 +207,12 @@ As a Free Action, you may spend 1 Agency and reveal that you have made some usef
 
 The preparation provides a strong case for Good Luck, if someone can explain how it benefits their action. It lasts until the end of the current Chapter, if nothing would otherwise affect it.
 
+### Bloody Power
+
+*Level 3*
+
+Once each Scene, as a Free Action, you may lose 1 Stamina to gain 1 Agency.
+
 ### Expert Expectoration
 
 *Level 3*
@@ -175,11 +221,23 @@ Your mastery over your gullet makes even trained fire breathers jealous. You nev
 
 These uses almost always involve Grit.
 
+### Force of Will
+
+*Level 3*
+
+Once each Scene, as a Free Action, you may lose 1 Willpower to gain 1 Agency.
+
 ### Grenadier
 
 *Level 3*
 
 You are well-trained in the creation and use of alchemical grenades. These include acid, incendiary flasks, flash-bombs, and similar devices used to attack or damage people and things. These generally use either the Lore or Survival Skills. In addition, you have Good Luck whenever identifying or handling such devices.
+
+### Guiding Hand
+
+*Level 3, trying out*
+
+Once per Scene, when you're Supporting the Spotlight, you can discard a card to replace their flip with it, as long as you can explain how you helped.
 
 ### Master of Disguise
 
@@ -188,14 +246,6 @@ You are well-trained in the creation and use of alchemical grenades. These inclu
 You can adopt disguises in the blink of an eye, as long as you have a moment of privacy where you aren't being observed by the people you're trying to fool. As long as you can get to a place that's hidden from onlookers and where it wouldn't be obvious it's still you (hiding in a small closet, etc.) you don't need any special preparation to apply a disguise.
 
 Furthermore, if your disguise is partially removed or seen through, nobody will be able to tell who you actually are. As long as some part of the disguise remains concealing part of your face or other important information - your headband stays in place, and any identifying tattoos are still hidden - then onlookers will only know that you're some kind of imposter, and nothing more aside from very basic information about your height, etc. (as far as they can tell).
-
-### Medical Training
-
-*Level 2, Multiple*
-
-Once per Scene, as a Free Action, you can give someone some quick healing. They gain 1 Stamina, up to their current maximum. This can be done with bandages, medicine, magic, or whatever else really.
-
-Once per Chapter, between Scenes, you can also remove a Stamina Wound from someone.
 
 ### Pyromaniac
 
@@ -231,20 +281,6 @@ You never show any signs of being frustrated, annoyed, surprised, or upset in an
 
 Requires: Hardened Resolve
 
-### Erudite Contemplation
-
-*Level 2*
-
-When you Catch Your Breath, you can also rack your brain for insight into what's going on. Make a flip with Good Luck, usually with Lore. If you succeed, the GM gives you a hint that you or a friend can use next Round.
-
-### Skin of Stone, Bones of Iron
-
-*Level 4*
-
-Your body is tough, inside and out. You shrug off poison, blades, fire, and acid much better than anyone should, and your bare hands can dent metal. When that directly helps your action, you have Good Luck. You also ignore Bad Luck from anything you can tough out, or from fighting without a weapon.
-
-Requires: Tough It Out
-
 ### Lightning Reflexes
 
 *Level 4*
@@ -260,6 +296,14 @@ You can also have your action happen in response to anything since your last tur
 When you learn this, work out an explanation of the scheme with the GM, as well as what Skill you use for it.
 
 At the start of each Chapter, you gain some money or other goods from an ongoing grift or scheme. Make a flip using the relevant Skill to determine the extent of your haul; particularly low or high results will bring interesting results!
+
+### Skin of Stone, Bones of Iron
+
+*Level 4*
+
+Your body is tough, inside and out. You shrug off poison, blades, fire, and acid much better than anyone should, and your bare hands can dent metal. When that directly helps your action, you have Good Luck. You also ignore Bad Luck from anything you can tough out, or from fighting without a weapon.
+
+Requires: Tough It Out
 
 ### Vanish
 

@@ -384,9 +384,24 @@ These 29 stay exactly how they are:
 | 4 | Racketeer, Vanish, Gravity Magic |
 | 5 | Assassin, Living Muse, One and a Hundred Faceless Faces, Weapon Master, Space-Warping Magic |
 
+**New ones, trying out** (2026-12-31)
+
+| Knack | Level | What it's for |
+|---|---|---|
+| **Size Them Up** | 1 | Cheap fighting Knack |
+| **Bodyguard** | 1 | Cheap fighting Knack, and it's for Supporting |
+| **Signature Move** | 2 | Cheap fighting Knack |
+| **One for the Road** | 1 | The one exception to losing all your Agency at the end of a Chapter |
+| **On a Roll** | 1 | What's left of the 2022 runs. It hits about 1 time in 10 with 4 cards, and 1 in 5 with 5, or about twice that if you count Jokers as wild. |
+| **Guiding Hand** | 3 | Spending a card on somebody else's flip. It was too strong as a rule for everyone. |
+| **Moral Support** | 2 | Supporting pays off even when it fails |
+
+- **Claude:** Moral Support and Guiding Hand look too cheap in the [simulation](balance-details.md#knacks). Level 3 and Level 5 would be closer.
+- **Claude:** Bodyguard spreads Wounds around, so two or three in a party could make it a lot tougher.
+
 **Still to do**
 
-- New ones for what's missing, starting with cheap fighting Knacks and new things to do with Agency.
+- More new ones: Magic and Social next.
 - Playtest Mind and Body and Medical Training first. Their prices are eyeballed, with a rough check in the [balance details](balance-details.md#knacks).
 
 **From the old drafts**
@@ -424,8 +439,8 @@ Some of the names on the 2021 site have to go, and we haven't listed which ones 
 
 These got a real look. That doesn't mean they can never come back.
 
-- **Runs and the Card Pool** (2022). Everyone added cards to a pool, and the longest run of values decided how well the Round went. They'd mostly happen by chance, and the suits are already the random bonus. Building runs on purpose is in the [backlog](backlog.md) as an ability.
-- **Spending a card on someone else's flip.** The Spotlight almost never failed, because somebody usually had a high enough card. Also in the backlog as an ability.
+- **Runs and the Card Pool** (2022). Everyone added cards to a pool, and the longest run of values decided how well the Round went. They'd mostly happen by chance, and the suits are already the random bonus. What's left of them is a Knack, On a Roll.
+- **Spending a card on someone else's flip.** The Spotlight almost never failed, because somebody usually had a high enough card. It's back as a Knack, Guiding Hand, but only once per Scene.
 - **Going back to 3 Agency every Scene** (2020). If you just missed your chance to lead, or you've been saving up for the right moment, discarding down to 3 while everyone else resets feels very bad.
 - **Starting with 4.** It ran dry less, but Aspects are supposed to do that job.
 - **Giving the winner's bid to the player they outbid.** The bid is supposed to be your own commitment, so it goes into your own flip.

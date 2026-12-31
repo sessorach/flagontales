@@ -62,6 +62,16 @@ def show_stamina():
         print(f"  {label:44} {wounds:.2f} Wounds and {missed:.2f} turns each, value {missed * turn:.2f}")
 
 
+def show_knacks():
+    unit = one_flip()
+    base = headway()
+    print("\nNew Knacks, value per Scene, averaged over who has it")
+    for knack in ("moral support", "signature move", "guiding hand", "guiding hand, freely"):
+        gain = sum(headway(knack=knack, holder=who) for who in range(PARTY)) / PARTY - base
+        print(f"  {knack:22} {gain / unit:.1f}")
+
+
 if __name__ == "__main__":
     show_agency()
     show_stamina()
+    show_knacks()

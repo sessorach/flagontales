@@ -186,6 +186,21 @@ These three are hard to price, so `wound_sim.py` gives one character the Knack a
 - Hardened Resolve is the same as Tough It Out.
 - The medic heals somebody who's 1 away from a Wound, and removes the first Stamina Wound they can.
 
+The new Knacks from `value_sim.py`, for a party of 4, averaged over who has it:
+
+| | Level | Value per Scene at Difficulty 12 |
+|---|---|---|
+| Signature Move | 2 | 2.9 |
+| Moral Support | 2 | 4.8 |
+| Guiding Hand, holding back 3 to lead | 3 | 0.2 |
+| Guiding Hand, whenever it helps | 3 | 8 |
+
+- The targets are 1.4 for Level 2, 2.1 for Level 3 and 3.5 for Level 5.
+- They all come out high because they're for the Spotlight's flip, and that matters more than an average one. Signature Move is Good Luck once per Scene, which is 2.2 on paper. So compare them to each other more than to the targets.
+- Signature Move is counted as working every time you first lead in a Scene. If your move only fits some of the time, it's worth less.
+- Moral Support helps whenever your Support fails, and that's about half the time.
+- Guiding Hand depends on whether you hold back enough to lead. If you don't care about leading, the Spotlight goes from succeeding 87% of the time to 93%.
+
 ## Growing
 
 The [growth table](balance.md#growing) spends Experience like this:
