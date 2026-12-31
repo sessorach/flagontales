@@ -386,12 +386,14 @@ These 29 stay exactly how they are:
 
 **Requirements** (2026-12-31)
 
-- **Most Knacks need ranks in a Skill, like FlagonQuest's Techniques.** It keeps the big ones part of who your character is. It isn't a tree where Knacks lead into each other.
-- **Trying out: the ranks match the Knack's Level.** A new character with 5 ranks in their best Skill can still start with a Level 5 Knack that fits them.
-- FlagonQuest gives nearly every Technique a Skill requirement, cheap ones too, so Levels 1 and 2 have them here. Rank 1 only costs 1 Experience.
-- About half of FlagonQuest's need a second Skill. **Claude:** we don't, since you start with 35 Experience to its 75.
-- **Needing another Knack stays rare,** because you pay twice. It's only Skin of Stone and Unshakeable Demeanor. **Claude:** those two need ranks as well, or a Level 4 Knack would only take a Level 1 one.
-- **No requirement if no Skill fits:** Always Prepared, Bloody Power, Force of Will, Guiding Hand, Mind and Body, Moral Support, On a Roll, One for the Road, Signature Move, and Trusty Follower.
+- **Every Knack needs ranks in a Skill that fits it.** They're mostly a formality, since people will want Magic for the Magic ones anyway, but they set a standard. They also leave room for widely useful Knacks that are only worth it if they fit your archetype.
+- **It isn't a tree** where Knacks lead into each other. It's like FlagonQuest's Techniques, but simpler.
+- **One Skill: the Knack's Level plus 1.** Level 1 takes 2 ranks, so you have at least some investment in it. Level 5 takes 6, so you have to be pretty invested. This replaced ranks equal to the Level.
+- **A split between two Skills: the Knack's Level in both.** Only use it when the Knack's identity is really split. It's Beast-speaker, Smuggler, and Mind and Body.
+- **Knacks that trade resources need one too,** so they aren't open to everybody.
+- **Trying out:** which Skill goes with which Knack. **Claude:** "either one" requirements use the Level plus 1 as well.
+- **Needing another Knack stays rare,** because you pay twice. It's only Skin of Stone and Unshakeable Demeanor.
+- **What it means for new characters:** the quick build has 5 ranks in its best Skill, so it can take up to a Level 4 Knack. You can still start with a Level 5 one if you put 6 ranks in the Skill, and that's 31 of your 35 Experience.
 - **Open:** should One and a Hundred Faceless Faces need Master of Disguise too? **Claude:** probably, since it's the bigger version of it.
 
 **New ones, trying out** (2026-12-31)

@@ -32,7 +32,7 @@ Experience is a resource gained by the party from [Quests](08-quests.md), used t
 |---|---|
 | **Skills** | Each rank in a Skill costs Experience equal to that rank. The first rank costs 1 Experience, the second costs 2, and so on. |
 | **Aspects** | Each Level of an Aspect costs 5 Experience. |
-| **Knacks** | Each Knack costs Experience equal to 2 times its Level. A Level 2 Knack costs 4 Experience, a Level 3 one costs 6, and so on. Most of them also need ranks in a Skill. |
+| **Knacks** | Each Knack costs Experience equal to 2 times its Level. A Level 2 Knack costs 4 Experience, a Level 3 one costs 6, and so on. They also need ranks in a Skill. |
 
 You have to buy each rank of a Skill before the next one, so this is what it takes to get there from nothing:
 

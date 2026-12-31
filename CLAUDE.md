@@ -30,7 +30,7 @@ All in the same commit. A separate catch-up pass is how notes go stale.
 
 - **A decision gets made:** the rule, the design notes (what, why, and what it replaced), and the review queue if there's new wording the designer hasn't seen.
 - **An Aspect changes:** `05-aspects.md`, the inputs and Decision column in `aspects.csv`, the table in the design notes, and `balance.md` if it moved. Then run `python3 scripts/aspect_balance.py`, which copies the text into the CSV and stops if the names don't match.
-- **A Knack gets added or changes Level:** its requirement too. The ranks match the Level, unless no Skill fits.
+- **A Knack gets added or changes Level:** its requirement too. That's 1 more rank than its Level in one Skill, or ranks equal to its Level in two if it's really split.
 - **An Aspect idea gets picked:** move it from `aspect-ideas.md` to the chapter and add its CSV row. Don't leave a copy behind.
 - **Something gets dropped:** add it to "Tried and dropped" in the design notes, with the reason. Check that list before suggesting something new. Dropped doesn't mean never.
 - **A simulation gets run:** the short answer in `balance.md`, the table and assumptions in `balance-details.md`, and the code in `scripts/`. Don't leave a simulation in a temp folder.
