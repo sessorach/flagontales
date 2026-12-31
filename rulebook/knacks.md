@@ -8,7 +8,7 @@ Each Knack has a Level, between 1 and 5. This determines its power, as well as h
 
 Most Knacks can only be learned one time. However, some Knacks are noted as "Multiple". You may learn these more than once, and their effects stack.
 
-Some Knacks list requirements that you must meet to learn them.
+Most Knacks list requirements that you must meet to learn them. "Stealth 3" means you need 3 ranks in Stealth, and "(Stealth or Trickery) 3" means you need 3 ranks in either one.
 
 ## General
 
@@ -20,6 +20,8 @@ You can communicate with animals through a mix of gestures and speech. They unde
 
 *Example:* you ask the guard dog if anybody came through here, and it wants to know if you have any meat.
 
+Requires: (Survival or Charm) 1
+
 ### Blindsight
 
 *Level 1*
@@ -29,11 +31,15 @@ You can sense things without having to see them. Maybe you have very good hearin
 - *Counts:* Jackal's flashbang goes off early, and you're the only one still fighting.
 - *Doesn't count:* reading a letter in the dark, although you'll know there's a letter.
 
+Requires: Intuition 1
+
 ### Bodyguard
 
 *Level 1, trying out*
 
 Once per Scene, when you're Supporting the Spotlight, you can take their Stamina or Willpower loss for them, as long as you can explain how you got in the way.
+
+Requires: (Grit or Daring) 1
 
 ### Eat Anything
 
@@ -41,17 +47,23 @@ Once per Scene, when you're Supporting the Spotlight, you can take their Stamina
 
 You can safely eat or drink anything without suffering ill effects. Assuming you can actually swallow it, your body will draw (some kind of) sustenance from anything. You still may gain any of the desired effects from booze or other drugs, but their toxic effects are totally nullified.
 
+Requires: Grit 1
+
 ### Hardened Resolve
 
 *Level 1*
 
 Once each Scene, when you would lose Willpower, you may ignore 1 of that loss, unless it's Willpower you're choosing to spend.
 
+Requires: Grit 1
+
 ### Lore Master
 
 *Level 1, Multiple*
 
 Once per Chapter, you can ask the GM for a tidbit of information about something in particular. You don't have any control over the nature of the fact you get, but you can specify the subject to some degree. Faced with a ferocious beast, you could try to recall what it likes - it might be food, or a certain color, or ripping people limb from limb.
+
+Requires: Lore 1
 
 ### Monkey Business
 
@@ -61,6 +73,8 @@ Maybe you spent years learning to rock climb, or maybe you're just really good. 
 
 - *Counts:* you hang off the chandelier by your knees and pick the lock on the birdcage with both hands.
 - *Doesn't count:* climbing a wall that's smooth as glass, since you still need something to hold on to.
+
+Requires: Agility 1
 
 ### On a Roll
 
@@ -80,11 +94,15 @@ At the end of each Chapter, you may keep one card from your hand.
 
 At a glance, you can tell how good somebody is in a fight, and which side they favor. Once per Scene, you can ask the GM what they're trying to protect.
 
+Requires: Intuition 1
+
 ### Tough It Out
 
 *Level 1*
 
 Once each Scene, when you would lose Stamina, you may ignore 1 of that loss, unless it's Stamina you're choosing to spend.
+
+Requires: Grit 1
 
 ### Trusty Follower
 
@@ -108,6 +126,8 @@ You can charm rats, roaches, or other vermin to follow you and do your bidding. 
 
 At the start of each Chapter, you have a swarm of vermin following you. Unfortunately, many situations can kill them. Thankfully, if this happens, you can spend 1 Agency as a Free Action to gather another one.
 
+Requires: (Survival or Charm) 1
+
 ### Cold Open
 
 *Level 2*
@@ -115,6 +135,8 @@ At the start of each Chapter, you have a swarm of vermin following you. Unfortun
 You have a warm manner and a knack for catching people's attention. When you first meet someone, even if they'd rather ignore you, they'll listen and hear you out if you have something to say. This might get you an audience with a person who wouldn't normally give you the time of day - assuming they're not important enough to have guards or a secretary or something.
 
 Regardless, this makes approaching new people always a viable option for you, and unless something else would cause you trouble then you ignore Bad Luck while doing so.
+
+Requires: Charm 2
 
 ### Covert Operative
 
@@ -125,11 +147,15 @@ Thanks to your intuition and training in secretive arts, others rarely manage to
 - *Counts:* you sneak across a creaky floor in armor, or plot a robbery out loud in a crowded tavern.
 - *Doesn't count:* you've already been spotted, and now you're running.
 
+Requires: (Stealth or Cunning) 2
+
 ### Dazzling Droning Discourse
 
 *Level 2*
 
 Whenever you start talking about something, you have a knack to just... keep... going. Whether or not you're good at keeping that in check is another thing entirely, but it can be a very useful ability to speak extemporaneously basically forever. When you're doing something that is helped by you speaking at length, sounding like an expert or otherwise impressive, you have Good Luck. This might be an action to convince someone you're an expert at something, distract them by overloading them with too much information, or get them to leave you alone by ignoring social conventions and rambling on.
+
+Requires: (Persuasion or Presence) 2
 
 ### Erudite Contemplation
 
@@ -137,17 +163,23 @@ Whenever you start talking about something, you have a knack to just... keep... 
 
 When you Catch Your Breath, you can also rack your brain for insight into what's going on. Make a flip with Good Luck, usually with Lore. If you succeed, the GM gives you a hint that you or a friend can use next Round.
 
+Requires: Lore 2
+
 ### Lethal Repertoire
 
 *Level 2*
 
 You know how to use virtually anything as a weapon, even if you've never seen it before. As a result, you also ignore Bad Luck for using improvised weapons - in your hands, a chair is almost as deadly as a cutlass.
 
+Requires: (Strength, Agility, or Cunning) 2
+
 ### Mage Hunter
 
 *Level 2*
 
 You have an extensive knowledge of magic; not of how to use it, exactly, but how to ruin it. Regardless of your own ability to cast spells, you can recognize when someone else is doing it and what would upset them. As a result, you enjoy the benefits of Good Luck whenever you are directly interfering with a magic user or a magical device.
+
+Requires: Magic 2
 
 ### Medical Training
 
@@ -156,6 +188,8 @@ You have an extensive knowledge of magic; not of how to use it, exactly, but how
 Once per Scene, as a Free Action, you can give someone some quick healing. They gain 1 Stamina, up to their current maximum. This can be done with bandages, medicine, magic, or whatever else really.
 
 Once per Chapter, between Scenes, you can also remove a Stamina Wound from someone.
+
+Requires: Survival 2
 
 ### Mind and Body
 
@@ -179,6 +213,8 @@ You have learned how to create and maintain a new, fascinating device. Describe 
 
 Based on its construction, note which Skill you use to operate it. This will probably be Tinkering or Lore, but certain Professions or other Skills might apply.
 
+Requires: 2 ranks in the Skill you use to operate it
+
 ### Scrapcraft
 
 *Level 2*
@@ -186,6 +222,8 @@ Based on its construction, note which Skill you use to operate it. This will pro
 You have a habit of keeping small parts and scraps from various projects. Wires, nails, a little wooden block; no real rhyme or reason to it, but it comes in handy. Once per Scene, you can put together a small mechanical contraption, like a trap, a snare, or a pulley. It can't be larger than an average-sized dog, and it lasts for the rest of the Scene. You can spend 1 Agency to discover you have enough parts for another one.
 
 You also always have something to pick locks or fiddle with small devices, so you ignore Bad Luck from not having the right tools.
+
+Requires: Tinkering 2
 
 ### Signature Move
 
@@ -198,6 +236,8 @@ When you learn this, choose your move, and give it a name. Once per Scene, when 
 *Level 2*
 
 You ignore any Bad Luck for trick shots. 'Shots' means anything thrown, shot, fired, or otherwise physically launched at a target. 'Trick' means that it would normally suffer because you're trying to hit a small target, bank the shot off of a wall or do some other ricochet trick, or something like that. If a shot is hard to make because it's dark, or something else that can't be fixed by a weird trick shot, then this won't apply. However, if you can think of any way to make the trick shot work, and the GM agrees, you're good.
+
+Requires: Agility 2
 
 ### Always Prepared
 
@@ -221,6 +261,8 @@ Your mastery over your gullet makes even trained fire breathers jealous. You nev
 
 These uses almost always involve Grit.
 
+Requires: Grit 3
+
 ### Force of Will
 
 *Level 3*
@@ -232,6 +274,8 @@ Once each Scene, as a Free Action, you may lose 1 Willpower to gain 1 Agency.
 *Level 3*
 
 You are well-trained in the creation and use of alchemical grenades. These include acid, incendiary flasks, flash-bombs, and similar devices used to attack or damage people and things. These generally use either the Lore or Survival Skills. In addition, you have Good Luck whenever identifying or handling such devices.
+
+Requires: (Lore or Survival) 3
 
 ### Guiding Hand
 
@@ -247,6 +291,8 @@ You can adopt disguises in the blink of an eye, as long as you have a moment of 
 
 Furthermore, if your disguise is partially removed or seen through, nobody will be able to tell who you actually are. As long as some part of the disguise remains concealing part of your face or other important information - your headband stays in place, and any identifying tattoos are still hidden - then onlookers will only know that you're some kind of imposter, and nothing more aside from very basic information about your height, etc. (as far as they can tell).
 
+Requires: Trickery 3
+
 ### Pyromaniac
 
 *Level 3*
@@ -261,11 +307,15 @@ A master of fire, you enjoy the following:
 
 - At a glance, you can instantly tell how flammable a given object or creature is.
 
+Requires: (Survival or Tinkering) 3
+
 ### Rumormonger
 
 *Level 3*
 
 You ignore Bad Luck when spreading rumors, no matter how credible or accurate. Furthermore, when your actions to do so are successful, the rumors will take on life of their own and continue to spread, even after the current Scene or Chapter. This may allow them to be referenced in the future, to great effect.
+
+Requires: (Persuasion or Trickery) 3
 
 ### Smuggler
 
@@ -273,13 +323,15 @@ You ignore Bad Luck when spreading rumors, no matter how credible or accurate. F
 
 Between your cunning and dexterity, you can hide contraband in a way that seems impossible to others. Any of your equipment or belongings can be hidden on your person, making them totally concealed to observers. Furthermore, even an invasive search won't turn them up; you've seen how pat-downs and strip searches go, and know just where to shift items to blend in with your clothing. This only applies to items that you could normally carry on yourself, without the use of a backpack or other large bag. A coin purse or small pouch is fine, but a larger knapsack or briefcase is too much.
 
+Requires: (Stealth or Trickery) 3
+
 ### Unshakeable Demeanor
 
 *Level 3*
 
 You never show any signs of being frustrated, annoyed, surprised, or upset in any way. You ignore Bad Luck that would be due to fear, panic, discomfort, nerves... basically anything affecting your mental state in an indirect manner such as that. Furthermore, in situations where you specifically leverage your unnatural poise and calm, you have Good Luck.
 
-Requires: Hardened Resolve
+Requires: Hardened Resolve, (Grit or Presence) 3
 
 ### Lightning Reflexes
 
@@ -289,6 +341,8 @@ You react to things so fast that you sometimes catch yourself off-guard. When sp
 
 You can also have your action happen in response to anything since your last turn. You can't stop or change what the GM described, but you can already have been moving. If someone kicks the door open and charges in, you were hiding behind it.
 
+Requires: Agility 4
+
 ### Racketeer
 
 *Level 4*
@@ -297,19 +351,23 @@ When you learn this, work out an explanation of the scheme with the GM, as well 
 
 At the start of each Chapter, you gain some money or other goods from an ongoing grift or scheme. Make a flip using the relevant Skill to determine the extent of your haul; particularly low or high results will bring interesting results!
 
+Requires: 4 ranks in the Skill you use for it
+
 ### Skin of Stone, Bones of Iron
 
 *Level 4*
 
 Your body is tough, inside and out. You shrug off poison, blades, fire, and acid much better than anyone should, and your bare hands can dent metal. When that directly helps your action, you have Good Luck. You also ignore Bad Luck from anything you can tough out, or from fighting without a weapon.
 
-Requires: Tough It Out
+Requires: Tough It Out, (Strength or Grit) 4
 
 ### Vanish
 
 *Level 4*
 
 Even when your infiltration skills fail you, you're hardly out of options. You've perfected the use of a billowing cloak, smoke bombs, or something else that obscures sight of you for just a moment - but that moment is all you need to disappear from sight. Whenever you fail an action to sneak, or if you would be discovered for any other reason while hiding, you can choose to vanish and avoid any extra consequences for being found. This won't necessarily get you any closer to your goal, and whoever found you will still know you're somewhere around, but they will have no idea what direction you went and otherwise have no advantage over someone who's just on high alert for you.
+
+Requires: Stealth 4
 
 ### Assassin
 
@@ -319,11 +377,15 @@ Trained in the deadly arts of infiltration and assassination, when you have the 
 
 Further, you can take extra advantage of the trust of others. When attacking someone who believes you to be a friend or ally, if you would Succeed you automatically Excel.
 
+Requires: (Stealth or Trickery) 5
+
 ### Living Muse
 
 *Level 5*
 
 You are an inspiration to your friends, and manage to lift hearts and steel wills even under strange and menacing conditions. You can Support with Presence in any situation by just giving a knowing wink, a thumbs-up, a cool speech; it all carries the most emotional gravity you can muster, at least in the hearts of your friends. Additionally, you ignore Bad Luck when Supporting with Presence.
+
+Requires: Presence 5
 
 ### One and a Hundred Faceless Faces
 
@@ -333,6 +395,8 @@ You can don a disguise that looks utterly unremarkable - appearing to be a commo
 
 You can do this without any particular tools or resources; you are confident you could accomplish this while completely naked (although you may or may not have tried). The disguise is completely foolproof, failing to be removed by torrential downpour, a hurricane, or anything else. You will never fail to apply it perfectly to yourself, and can always act totally in character while doing so. Finally, while this disguise itself might not convince people to do things for you, if somehow it would be relevant to any of your actions then you have Good Luck to that action.
 
+Requires: Trickery 5
+
 ### Weapon Master
 
 *Level 5*
@@ -340,6 +404,8 @@ You can do this without any particular tools or resources; you are confident you
 When using your signature weapon for almost anything, you always count as having Good Luck.
 
 When you learn this, choose your signature weapon. This is a specific type of weapon, such as a particular style of sword, a long spear, or something like that.
+
+Requires: 5 ranks in the Skill you fight with
 
 ## Magic
 
@@ -351,6 +417,8 @@ Magic has little use by itself, but dedication to the arcane arts can bring powe
 
 In addition to the usual magical tricks that every arcanist learns, you have practiced and perfected a wide range of simple, entertaining invocations. You can make very small objects gently levitate; create small, crude illusionary images; generate little bursts of flashing lights; any trick of such a nature is within your grasp. While this is mostly relevant for entertaining or impressing others, you might be able to find other uses for these tricks. Regardless, they are unlikely in most cases to be enough to replace a tool or meaningfully harm anyone.
 
+Requires: Magic 1
+
 ### Power Word Magic
 
 *Level 1, Multiple*
@@ -358,6 +426,8 @@ In addition to the usual magical tricks that every arcanist learns, you have pra
 You learn a magical Power Word that you can invoke with Magic. Unlike other magic, which might be very flexible and useful, Power Words are very strict - they ONLY do what they say. Skilled practitioners will get creative with their uses of them, of course, but the Power Words are each limited to one specific effect they produce. Even in their area of specialty, they're not perfect - Power Word: Stop is not likely to be able to halt a speeding wagon, unless someone is supremely skilled at magic.
 
 The Power Words are: Nudge, Stop, Gust, Desiccate, Moisten, Reflect, Ferment, Loquacity, Entropy, Acid, and Base.
+
+Requires: Magic 1
 
 ### Animate Dead
 
@@ -367,11 +437,15 @@ You have learned the grim art of basic necromancy, able to animate corpses. Curi
 
 At the start of each Chapter, you may animate up to 3 skeletons of common creatures, like a humanoid, wolf, or cat. You can animate any others you come across, too. When a skeleton does most of the work for your action, use Magic, with Bad Luck. If that work was fighting, breaking things, or heavy lifting, the skeleton falls apart at the end of the Scene.
 
+Requires: Magic 2
+
 ### Enhancement Magic
 
 *Level 2*
 
 You can use Magic to Support anyone who's using a Clubs Skill.
+
+Requires: Magic 2
 
 ### Illusion Magic
 
@@ -379,11 +453,15 @@ You can use Magic to Support anyone who's using a Clubs Skill.
 
 You can use Magic to create illusionary images and sounds, no matter the situation. They might not stand up to a lot of scrutiny, but they make good distractions, or can sway someone who won't look too closely.
 
+Requires: Magic 3
+
 ### Nature Magic
 
 *Level 3*
 
 You can use Magic to command and shape the natural world. Your touch can cause flowers to bloom, vines to wither, animals to cower, and more! While none of these effects are tremendously powerful, you can exert a moderate influence on many natural things.
+
+Requires: Magic 3
 
 ### War Magic
 
@@ -393,11 +471,15 @@ You can use Magic to make magical blasts, weapons, shields, and all kinds of thi
 
 When you learn this, detail the kind of war magic you know; does it involve fire or a similar element? This can potentially impact other uses of this Knack, although it will usually be limited to combat situations.
 
+Requires: Magic 3
+
 ### Gravity Magic
 
 *Level 4*
 
 Your Magic extends to the peculiar and envied art of gravity manipulation. At its core, this means you can amplify or nullify the force of gravity on something, or something kind of in-between. Nullifying gravity means something will gently float when force is applied to it, and amplifying gravity will usually slow down creatures or cause objects to sink into soft surfaces. You can't make gravity flow in a different direction, though, and can only increase or decrease existing gravity in its normal direction.
+
+Requires: Magic 4
 
 ### Space-Warping Magic
 
@@ -414,3 +496,5 @@ You must affect an entire object, not just part of it; when affecting a collecti
 You must know where each thing you're swapping is, and if you can't see them or don't have a very good idea of exactly where they are then it's harder
 
 The spell is more difficult the farther away they are; anything outside your immediate surroundings usually incurs Bad Luck, and much beyond that is near impossible
+
+Requires: Magic 5

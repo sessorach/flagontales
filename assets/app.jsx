@@ -144,6 +144,15 @@ function EntryCard({ e, right, children, fold }) {
 const find = (book, x) => book.entries.find(e => e.id === x.id) ||
   { id: x.id, name: x.id, tags: [], level: null, requires: null, text: "This isn't in the rulebook anymore." };
 
+/* What a character still needs for a Knack. Each part is "Stealth 3", "(Stealth or Trickery) 3", or the
+   name of another Knack. "5 ranks in the Skill you fight with" is up to the player, so it's skipped. */
+const missingFor = (requires, char) => (requires || "").split(/,\s*(?![^(]*\))/).filter(part => {
+  if (!part || /^\d/.test(part)) return false;
+  const [, any, one, ranks] = part.match(/^(?:\((.+)\)|(\S+)) (\d+)$/) || [];
+  if (!ranks) return !char.knacks.some(k => k.id === part);
+  return !(any || one).split(/,?\s+or\s+|,\s*/).some(skill => (char.skills[skill] || 0) >= Number(ranks));
+});
+
 /* Skills by suit. With onChange you get steppers, and without it just the numbers. */
 function SkillGrid({ skills, char, setSkill, setProfessions }) {
   const edit = !!setSkill;
@@ -369,7 +378,7 @@ function BuildTab({ aspects, knacks, items, skills, char, update, patch, drop, g
           return (
             <EntryCard key={x.uid} e={e} fold right={
               <button className="x" aria-label={`Remove ${e.name}`} onClick={() => drop("knacks", x.uid)}>✕</button>}>
-              {e.requires && !char.knacks.some(k => k.id === e.requires) && <div className="warn">You don't have {e.requires} yet.</div>}
+              {missingFor(e.requires, char).map(part => <div key={part} className="warn">You don't have {part} yet.</div>)}
               <input type="text" aria-label={`${e.name} details`} placeholder="Anything you picked for it…" value={x.note}
                 onChange={ev => patch("knacks", x.uid, { note: ev.target.value })} />
             </EntryCard>

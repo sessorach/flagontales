@@ -14,7 +14,7 @@ One entry per day, newest first. `git log` has the details.
 
 ### 2026-12-31 - New Knacks
 
-Added 7 new Knacks to try out: cheap ones for fighting, things to do with the cards in your hand, and ways to help when you're Supporting.
+Added 7 new Knacks to try out: cheap ones for fighting, things to do with the cards in your hand, and ways to help when you're Supporting. Most Knacks need ranks in a Skill now, and the builder tells you what you're missing.
 
 ### 2026-12-30 - A site to read it on
 

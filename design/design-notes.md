@@ -384,6 +384,16 @@ These 29 stay exactly how they are:
 | 4 | Racketeer, Vanish, Gravity Magic |
 | 5 | Assassin, Living Muse, One and a Hundred Faceless Faces, Weapon Master, Space-Warping Magic |
 
+**Requirements** (2026-12-31)
+
+- **Most Knacks need ranks in a Skill, like FlagonQuest's Techniques.** It keeps the big ones part of who your character is. It isn't a tree where Knacks lead into each other.
+- **Trying out: the ranks match the Knack's Level.** A new character with 5 ranks in their best Skill can still start with a Level 5 Knack that fits them.
+- FlagonQuest gives nearly every Technique a Skill requirement, cheap ones too, so Levels 1 and 2 have them here. Rank 1 only costs 1 Experience.
+- About half of FlagonQuest's need a second Skill. **Claude:** we don't, since you start with 35 Experience to its 75.
+- **Needing another Knack stays rare,** because you pay twice. It's only Skin of Stone and Unshakeable Demeanor. **Claude:** those two need ranks as well, or a Level 4 Knack would only take a Level 1 one.
+- **No requirement if no Skill fits:** Always Prepared, Bloody Power, Force of Will, Guiding Hand, Mind and Body, Moral Support, On a Roll, One for the Road, Signature Move, and Trusty Follower.
+- **Open:** should One and a Hundred Faceless Faces need Master of Disguise too? **Claude:** probably, since it's the bigger version of it.
+
 **New ones, trying out** (2026-12-31)
 
 | Knack | Level | What it's for |
@@ -422,7 +432,7 @@ Things to watch for:
 
 - Strength could turn into the answer to every fight.
 - A strong character has the same numbers as a trained fighter, so a fighter should probably start with at least one Knack.
-- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 2 more for Tough It Out, which it requires. A cheaper fighting Knack or two would help.
+- That's pricey right now. At 2 Experience per Level, Weapon Master costs 10 of your starting 50. Skin of Stone costs 8, plus 2 more for Tough It Out, which it requires. Both need ranks in a Skill too. A cheaper fighting Knack or two would help.
 
 ## Names
 

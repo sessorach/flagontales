@@ -8,6 +8,7 @@
 //   rulebook/knacks.md and rulebook/items.md
 //                         text for the top of the page, then "## Type", then "### Name", then maybe a
 //                         "*Level 2, Multiple*" or "*Consumable*" line, the text, and "Requires: ..."
+//                         like "Tough It Out, (Strength or Grit) 4"
 // If one of those changes shape, the page says what's wrong and doesn't show an empty list.
 window.FT = (() => {
   const REPO = "https://github.com/sessorach/flagontales/blob/main/";
