@@ -15,7 +15,7 @@ Text copied straight from the archive isn't listed, and neither is anything that
 ## [Cards in Hand](../rulebook/02-cards-in-hand.md)
 
 - **The opening,** on each card being 1 Agency. New.
-- **Suits, Spending Agency on a Flip, and Outbidding.** New.
+- **Suits, Spending Agency on a Flip, and Outbidding.** New. That includes the lines about bidding with Agency from an Aspect, and only gaining it if you win.
 - **Example.** New.
 
 ## [Skills](../rulebook/03-skills.md)

@@ -38,6 +38,8 @@ Usually the party just agrees on who Spotlights. If two characters both want it 
 
 The winner takes the Spotlight and has to Burn all the Agency they bid, gaining Good Luck on their Spotlight flip that many times. The loser keeps theirs.
 
+If an Aspect gives you Agency for declaring the Spotlight, like Heroism does, you can use that Agency in your bid too. You only gain it if you win, since otherwise you didn't get to Spotlight.
+
 ## Jokers *(trying out)*
 
 Jokers are special wild cards. While in your hand, they count as any card you'd like. When you flip one from the deck, put it in your hand and flip another card to replace it.

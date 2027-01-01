@@ -213,7 +213,7 @@ Requires: Grit 2, Intuition 2
 
 *Level 2, trying out*
 
-When you're Supporting the Spotlight, they get +1 to their flip even if your Support fails.
+When you're Supporting the Spotlight and your Support fails, they still get +1 to their flip.
 
 It's the thought that counts.
 
@@ -467,7 +467,7 @@ Requires: Magic 3
 
 *Level 2*
 
-You can use Magic to Support anyone who's using a Clubs Skill.
+You can use Magic to Support anyone who's using a Clubs Skill. It works the same as any other Support.
 
 Requires: Magic 3
 

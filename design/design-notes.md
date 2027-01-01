@@ -211,7 +211,7 @@ The 2020 draft sorts them into Expression and Purpose, positive and negative. Th
 | 8 | Perfectionist | Windfall, for two successes in a row | A whole Scene without failing was about 1 in 10, and the best way to get it was to not do anything. |
 | 9 | Higher Purpose | Keep, and it can pay for the Spotlight you Call it on | Stepping up with an empty hand because it matters to you is a great moment. |
 | 10 | Bravado | It takes a success, not an Excel, and proving someone wrong counts (2026-12-28) | It only works when you Spotlight, so the condition should be more open. |
-| 11 | Heroism | It's for getting someone else out of trouble (2026-12-28) | Waiting for a failed Spotlight made it rare, since they only fail about 1 time in 8. The GM can usually arrange for somebody to need saving. |
+| 11 | Heroism | It's for getting someone else out of trouble (2026-12-28) | Waiting for a failed Spotlight made it rare, since they only fail about 1 time in 8. The GM can usually arrange for somebody to need saving. It can pay for a bid too (2027-01-01). |
 | 12 | Cynicism | Steady, for pointing out what's wrong with the plan and Supporting it anyway (2026-12-28) | The old one needed two Spotlights. This one's up to you, and it gives people something to do while they Support. |
 | 13 | Dedication | Keep, but somebody has to ask you to do it (2026-12-30) | Otherwise it pays for almost any Support. |
 | 14 | Inquisitive | Windfall, and spotting a weak point or a way out in a fight counts (2026-12-30) | It waits on a moment, so it should pay off when the moment comes. |
@@ -370,7 +370,7 @@ All 47 of the old Knacks are settled, in [`rulebook/knacks.md`](../rulebook/knac
 | **Tough It Out, Hardened Resolve** | 1 | Were Level 2 and Multiple. They only save about 0.6 value a Scene, but a few copies would make Spotlighting almost free. They don't work on what you choose to spend. |
 | **Mind and Body** | 2 | You pick between Stamina and Willpower every time you lose some. It was only Wounds, once a Chapter, and that's too rare to matter. Not Multiple anymore. |
 | **Medical Training** | 2 | Was Level 3. It also removes a Stamina Wound once a Chapter, because 1 Stamina isn't much healing. |
-| **Enhancement Magic** | 2 | Works on any Clubs Skill, since the Skills got shuffled around. |
+| **Enhancement Magic** | 2 | Works on any Clubs Skill, since the Skills got shuffled around. It's a normal Support with no extra bonus (2027-01-01). |
 | **Erudite Contemplation** | 2 | Was Level 4, and shorter. Catching Your Breath is only a backup now. |
 | **Skin of Stone, Bones of Iron** | 4 | Shorter, and it always gives you Good Luck when it directly helps. It used to be "likely enough" to. |
 
@@ -406,7 +406,7 @@ These 29 stay exactly how they are:
 | **One for the Road** | 1 | The one exception to losing all your Agency at the end of a Chapter |
 | **On a Roll** | 1 | What's left of the 2022 runs. It hits about 1 time in 10 with 4 cards, and 1 in 5 with 5, or about twice that if you count Jokers as wild. |
 | **Guiding Hand** | 3 | Spending a card on somebody else's flip. It was too strong as a rule for everyone. |
-| **Moral Support** | 2 | Supporting pays off even when it fails |
+| **Moral Support** | 2 | Supporting pays off even when it fails. There's no +1 if it succeeds (2027-01-01) |
 
 - **Claude:** Moral Support and Guiding Hand look too cheap in the [simulation](balance-details.md#knacks). Level 3 and Level 5 would be closer.
 - **Claude:** Bodyguard spreads Wounds around, so two or three in a party could make it a lot tougher.

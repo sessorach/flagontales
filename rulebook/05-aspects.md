@@ -172,7 +172,7 @@ For this, showing someone up can be in any kind of challenge, negotiation, game 
 
 Call this when you declare a Spotlight action to get someone else out of trouble. Gain X Agency.
 
-You gain this immediately, before the action is resolved, and it can be used for your Spotlight action.
+You gain this immediately, before the action is resolved, and it can be used for your Spotlight action, including to bid for it.
 
 - *Counts:* Browndog's flexing didn't work and now the guards have her, so you swoop in.
 - *Doesn't count:* you're the one in trouble.

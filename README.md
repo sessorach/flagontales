@@ -12,6 +12,10 @@ The site is at https://sessorach.github.io/flagontales/. You can read the rules 
 
 One entry per day, newest first. `git log` has the details.
 
+### 2027-01-01 - Fixes from the first playtest
+
+Cleared up three rules that came up at the table: Heroism can pay for a bid, Moral Support only gives its +1 when your Support fails, and Enhancement Magic is a normal Support.
+
 ### 2026-12-31 - New Knacks
 
 Added 7 new Knacks to try out: cheap ones for fighting, things to do with the cards in your hand, and ways to help when you're Supporting. Knacks need ranks in a Skill now, and the builder tells you what you're missing.
