@@ -89,6 +89,19 @@ These change how the game plays, so they're Stephen's call. The suggestion's the
 - **Spending Experience in the middle of a Scene.** The book says "at any time", and Crispin bought two ranks just before a flip. It was a great moment, and he still failed. *Suggestion: between Scenes only.*
 - **Carrying an advantage into the next Round.** The GM wanted to, and made it up. *Suggestion: a line in the GM guide saying you can give Good Luck for it.*
 
+### Left over from the earlier tests
+
+From the [barn, the circus](https://github.com/sessorach/biscuit/blob/claude/project-thread-sz0anu/projects/flagontales/CHAPTER.md) and [making characters](https://github.com/sessorach/biscuit/blob/claude/project-thread-sz0anu/projects/flagontales/sessions/2027-01-01-making-characters-2/README.md). These are still waiting too.
+
+- **Weapon Master at the start.** It's Level 5, and a new character can afford it if they buy nearly nothing else.
+- **Trusty Follower** needs Presence 2, and reads like it's only for people. Four players wanted an animal or a skeleton husband. In this story, Nance bought 2 ranks of Presence just to get it.
+- **Nobody can bid with exactly 3 Agency,** so there's no outbidding in the first Round of a Chapter.
+- **Rage's Bad Luck** is nearly free on a Support, and it isn't clear who decides when it applies.
+- **Inquisitive:** does it pay when your flip failed and the GM told you something anyway?
+- **Grenadier** gives Good Luck on nearly every Support.
+- **On a Roll** can take a Joker back.
+- **Enhancement Magic and Covert Operative** have hardly ever changed anything.
+
 ## Safe to ignore
 
 - **"The table bounced my command."** Most of the grumbling about timing and waiting was our text version of the table, and people can look at each other.
