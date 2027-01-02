@@ -5,12 +5,16 @@ A narrative tabletop RPG by Friendly Flagon Games.
 The site is at https://sessorach.github.io/flagontales/. You can read the rules there, look through the Aspects, Knacks and items, and make a character.
 
 - [`rulebook/`](rulebook/README.md) is the new version of the rules, rebuilt one mechanic at a time. It's a work in progress.
-- [`design/`](design/design-notes.md) is the running record of every choice we've made and why, plus balance notes, GM notes and a backlog of ideas.
+- [`design/`](design/design-notes.md) is the running record of every choice we've made and why, plus balance notes, GM notes, [playtest feedback](design/playtest-feedback.md) and a backlog of ideas.
 - [`archive/`](archive/README.md) is the original material: the text of the 2021 playtest site, and the rules documents the game was originally worked out in. It's kept as it was written, for reference.
 
 ## Changelog
 
 One entry per day, newest first. `git log` has the details.
+
+### 2027-01-02 - A whole story, start to finish
+
+Four AI players made new characters and played a four-session story, and what they ran into is sorted in the new [playtest feedback](design/playtest-feedback.md). No rules changed.
 
 ### 2027-01-01 - Fixes from the first playtest
 

@@ -16,6 +16,7 @@ This file is for Claude: where things are, what to update, and habits to keep. W
 | `design/balance.md` | What the numbers say | Designer | Short bullets |
 | `design/balance-details.md` | Tables, assumptions and working | Claude | As long as it needs to be |
 | `design/gm-guide.md` | Draft GM guide: what the game's balanced around, advice, and ideas for supporting secret Quests | Both | Short bullets and tables |
+| `design/playtest-feedback.md` | What the playtests turned up, sorted into fix, needs review and ignore | Both | Short bullets |
 | `design/backlog.md` | Ideas to keep for later | Both | A line or two each |
 | `design/review-queue.md` | Rules text the designer hasn't read yet | Designer | One line each |
 | `index.html`, `rulebook.html`, `assets/` | The site. It reads `rulebook/` when it loads, so there's no copy of the rules to update | Players | - |
